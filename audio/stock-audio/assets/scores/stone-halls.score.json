@@ -1,0 +1,101 @@
+{
+  "name": "Stone halls",
+  "description": "Brass and timpani over a slow procession: great carved halls under the mountain, built by stubborn hands.",
+  "mood": [
+    "grand",
+    "solemn",
+    "ancient"
+  ],
+  "suits": [
+    "underground",
+    "halls",
+    "mountain"
+  ],
+  "instruments": [
+    "brass",
+    "tuba",
+    "trombone",
+    "horn",
+    "tubular-bells",
+    "timpani",
+    "drums",
+    "contrabass"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "timing": {
+    "silence": [
+      30,
+      90
+    ]
+  },
+  "pieces": [
+    {
+      "file": "any-1.mid",
+      "title": "Carved kings",
+      "kind": "explore",
+      "when": "any"
+    },
+    {
+      "file": "any-2.mid",
+      "title": "Deep forge",
+      "kind": "explore",
+      "when": "any"
+    },
+    {
+      "file": "any-3.mid",
+      "title": "Anvils",
+      "kind": "explore",
+      "when": "any"
+    },
+    {
+      "file": "enter-1.mid",
+      "title": "Coming in 1",
+      "kind": "enter"
+    },
+    {
+      "file": "enter-2.mid",
+      "title": "Coming in 2",
+      "kind": "enter"
+    },
+    {
+      "file": "enter-3.mid",
+      "title": "Coming in 3",
+      "kind": "enter"
+    },
+    {
+      "file": "quest-done-1.mid",
+      "title": "Quest done 1",
+      "kind": "questDone"
+    },
+    {
+      "file": "quest-done-2.mid",
+      "title": "Quest done 2",
+      "kind": "questDone"
+    },
+    {
+      "file": "quest-done-3.mid",
+      "title": "Quest done 3",
+      "kind": "questDone"
+    },
+    {
+      "file": "level-up-1.mid",
+      "title": "Level up 1",
+      "kind": "levelUp"
+    },
+    {
+      "file": "level-up-2.mid",
+      "title": "Level up 2",
+      "kind": "levelUp"
+    },
+    {
+      "file": "death-1.mid",
+      "title": "Death 1",
+      "kind": "death"
+    },
+    {
+      "file": "death-2.mid",
+      "title": "Death 2",
+      "kind": "death"
+    }
+  ]
+}

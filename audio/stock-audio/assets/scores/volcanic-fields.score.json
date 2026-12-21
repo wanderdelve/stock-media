@@ -1,0 +1,118 @@
+{
+  "name": "Volcanic fields",
+  "description": "English horn over marimba and drums, with brass swells: black rock, steam vents and the ground rumbling.",
+  "mood": [
+    "hot",
+    "tense",
+    "wild"
+  ],
+  "suits": [
+    "volcano",
+    "badlands",
+    "fire"
+  ],
+  "instruments": [
+    "brass",
+    "contrabass",
+    "marimba",
+    "english-horn",
+    "tubular-bells",
+    "tuba",
+    "drums"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "timing": {
+    "silence": [
+      60,
+      150
+    ]
+  },
+  "pieces": [
+    {
+      "file": "day-1.mid",
+      "title": "Vents",
+      "kind": "explore",
+      "when": "day"
+    },
+    {
+      "file": "day-2.mid",
+      "title": "Black rock",
+      "kind": "explore",
+      "when": "day"
+    },
+    {
+      "file": "day-3.mid",
+      "title": "Steam",
+      "kind": "explore",
+      "when": "day"
+    },
+    {
+      "file": "day-4.mid",
+      "title": "Rumbling",
+      "kind": "explore",
+      "when": "day"
+    },
+    {
+      "file": "night-1.mid",
+      "title": "Red sky",
+      "kind": "explore",
+      "when": "night"
+    },
+    {
+      "file": "night-2.mid",
+      "title": "Lava glow",
+      "kind": "explore",
+      "when": "night"
+    },
+    {
+      "file": "enter-1.mid",
+      "title": "Coming in 1",
+      "kind": "enter"
+    },
+    {
+      "file": "enter-2.mid",
+      "title": "Coming in 2",
+      "kind": "enter"
+    },
+    {
+      "file": "enter-3.mid",
+      "title": "Coming in 3",
+      "kind": "enter"
+    },
+    {
+      "file": "quest-done-1.mid",
+      "title": "Quest done 1",
+      "kind": "questDone"
+    },
+    {
+      "file": "quest-done-2.mid",
+      "title": "Quest done 2",
+      "kind": "questDone"
+    },
+    {
+      "file": "quest-done-3.mid",
+      "title": "Quest done 3",
+      "kind": "questDone"
+    },
+    {
+      "file": "level-up-1.mid",
+      "title": "Level up 1",
+      "kind": "levelUp"
+    },
+    {
+      "file": "level-up-2.mid",
+      "title": "Level up 2",
+      "kind": "levelUp"
+    },
+    {
+      "file": "death-1.mid",
+      "title": "Death 1",
+      "kind": "death"
+    },
+    {
+      "file": "death-2.mid",
+      "title": "Death 2",
+      "kind": "death"
+    }
+  ]
+}

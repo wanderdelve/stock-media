@@ -1,0 +1,51 @@
+{
+  "name": "Thunderhead",
+  "description": "Tremolo, brass and crashing drums at a gallop: a giant of the storm.",
+  "mood": [
+    "stormy",
+    "grand",
+    "urgent"
+  ],
+  "suits": [
+    "giant",
+    "storm",
+    "sky",
+    "mountain"
+  ],
+  "instruments": [
+    "strings",
+    "contrabass",
+    "cello",
+    "horn",
+    "trombone",
+    "brass",
+    "choir"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 140,
+  "meter": [
+    4,
+    4
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    },
+    {
+      "loop": "phase-3.mid",
+      "bridge": "bridge-3.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "timpani-roll": "timpani-roll.mid",
+    "drum-hits": "drum-hits.mid",
+    "string-rise": "string-rise.mid"
+  }
+}

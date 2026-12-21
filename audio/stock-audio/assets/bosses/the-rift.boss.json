@@ -1,0 +1,56 @@
+{
+  "name": "The rift",
+  "description": "A storm in seven of synth brass, tremolo and drums: the world tearing open.",
+  "mood": [
+    "chaotic",
+    "urgent",
+    "alien"
+  ],
+  "suits": [
+    "void",
+    "portal",
+    "otherworld"
+  ],
+  "instruments": [
+    "halo-pad",
+    "fretless-bass",
+    "electric-piano",
+    "synth-voice",
+    "vibraphone",
+    "synth-brass",
+    "voice-pad",
+    "sweep-pad",
+    "crystal"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 132,
+  "meter": [
+    7,
+    4
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    },
+    {
+      "loop": "phase-3.mid",
+      "bridge": "bridge-3.mid"
+    },
+    {
+      "loop": "phase-4.mid",
+      "bridge": "bridge-4.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "cluster-hit": "cluster-hit.mid",
+    "drum-hits": "drum-hits.mid",
+    "string-rise": "string-rise.mid"
+  }
+}

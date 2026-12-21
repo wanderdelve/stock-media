@@ -1,0 +1,5 @@
+{
+  "name": "Tide pools",
+  "suits": ["coast", "beach", "shore"],
+  "file": "tide-pools.score.json"
+}

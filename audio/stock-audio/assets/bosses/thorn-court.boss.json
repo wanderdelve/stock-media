@@ -1,0 +1,50 @@
+{
+  "name": "Thorn court",
+  "description": "A lilting three of celesta, pan flute and pads in dorian: a fae queen, lovely and cruel.",
+  "mood": [
+    "magical",
+    "elegant",
+    "cruel"
+  ],
+  "suits": [
+    "fae",
+    "court",
+    "glade"
+  ],
+  "instruments": [
+    "halo-pad",
+    "fretless-bass",
+    "celesta",
+    "pan-flute",
+    "vibraphone",
+    "strings",
+    "voice-pad",
+    "tinkle-bell"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 132,
+  "meter": [
+    3,
+    4
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    },
+    {
+      "loop": "phase-3.mid",
+      "bridge": "bridge-3.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "shimmer": "shimmer.mid",
+    "choir-swell": "choir-swell.mid"
+  }
+}

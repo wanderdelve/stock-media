@@ -1,0 +1,50 @@
+{
+  "name": "Kettle and bones",
+  "description": "A skittering six of pizzicato, bassoon and kalimba: a witch at her pot.",
+  "mood": [
+    "crooked",
+    "playful",
+    "sinister"
+  ],
+  "suits": [
+    "witch",
+    "swamp",
+    "hut"
+  ],
+  "instruments": [
+    "slow-strings",
+    "contrabass",
+    "pizzicato",
+    "clarinet",
+    "bassoon",
+    "tuba",
+    "cello",
+    "kalimba"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 120,
+  "meter": [
+    6,
+    8
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    },
+    {
+      "loop": "phase-3.mid",
+      "bridge": "bridge-3.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "cluster-hit": "cluster-hit.mid",
+    "shimmer": "shimmer.mid"
+  }
+}

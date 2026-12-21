@@ -1,0 +1,46 @@
+{
+  "name": "Bad reaction",
+  "description": "Xylophone and bassoon ticking fast in phrygian: an alchemist and what they've made.",
+  "mood": [
+    "quirky",
+    "frantic",
+    "unstable"
+  ],
+  "suits": [
+    "alchemist",
+    "workshop",
+    "construct"
+  ],
+  "instruments": [
+    "strings",
+    "pizzicato",
+    "marimba",
+    "harpsichord",
+    "clarinet",
+    "bassoon",
+    "brass",
+    "xylophone"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 150,
+  "meter": [
+    4,
+    4
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "cluster-hit": "cluster-hit.mid",
+    "drum-hits": "drum-hits.mid"
+  }
+}

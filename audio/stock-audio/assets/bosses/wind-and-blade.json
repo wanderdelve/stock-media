@@ -1,0 +1,5 @@
+{
+  "name": "Wind and blade",
+  "suits": ["duel", "swordsman", "east"],
+  "file": "wind-and-blade.boss.json"
+}

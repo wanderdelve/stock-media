@@ -1,0 +1,5 @@
+{
+  "name": "Lowland fields",
+  "suits": ["farmland", "grassland", "plains"],
+  "file": "lowland-fields.score.json"
+}

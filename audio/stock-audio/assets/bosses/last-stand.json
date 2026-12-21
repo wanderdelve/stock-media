@@ -1,0 +1,5 @@
+{
+  "name": "Last stand",
+  "suits": ["final", "castle", "army"],
+  "file": "last-stand.boss.json"
+}

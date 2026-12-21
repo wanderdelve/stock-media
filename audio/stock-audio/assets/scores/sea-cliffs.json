@@ -1,0 +1,5 @@
+{
+  "name": "Sea cliffs",
+  "suits": ["coast", "cliffs", "headland"],
+  "file": "sea-cliffs.score.json"
+}

@@ -1,0 +1,117 @@
+{
+  "name": "Mountain road",
+  "description": "A lone horn over slow strings and harp: a road climbing to the snow line, thin air and a long view.",
+  "mood": [
+    "noble",
+    "lonely",
+    "open"
+  ],
+  "suits": [
+    "mountain",
+    "pass",
+    "highlands"
+  ],
+  "instruments": [
+    "slow-strings",
+    "contrabass",
+    "harp",
+    "horn",
+    "pan-flute",
+    "tubular-bells"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "timing": {
+    "silence": [
+      120,
+      240
+    ]
+  },
+  "pieces": [
+    {
+      "file": "day-1.mid",
+      "title": "Switchbacks",
+      "kind": "explore",
+      "when": "day"
+    },
+    {
+      "file": "day-2.mid",
+      "title": "Thin air",
+      "kind": "explore",
+      "when": "day"
+    },
+    {
+      "file": "day-3.mid",
+      "title": "Eagle",
+      "kind": "explore",
+      "when": "day"
+    },
+    {
+      "file": "day-4.mid",
+      "title": "Cairns",
+      "kind": "explore",
+      "when": "day"
+    },
+    {
+      "file": "night-1.mid",
+      "title": "Cold stars",
+      "kind": "explore",
+      "when": "night"
+    },
+    {
+      "file": "night-2.mid",
+      "title": "Shelter stones",
+      "kind": "explore",
+      "when": "night"
+    },
+    {
+      "file": "enter-1.mid",
+      "title": "Coming in 1",
+      "kind": "enter"
+    },
+    {
+      "file": "enter-2.mid",
+      "title": "Coming in 2",
+      "kind": "enter"
+    },
+    {
+      "file": "enter-3.mid",
+      "title": "Coming in 3",
+      "kind": "enter"
+    },
+    {
+      "file": "quest-done-1.mid",
+      "title": "Quest done 1",
+      "kind": "questDone"
+    },
+    {
+      "file": "quest-done-2.mid",
+      "title": "Quest done 2",
+      "kind": "questDone"
+    },
+    {
+      "file": "quest-done-3.mid",
+      "title": "Quest done 3",
+      "kind": "questDone"
+    },
+    {
+      "file": "level-up-1.mid",
+      "title": "Level up 1",
+      "kind": "levelUp"
+    },
+    {
+      "file": "level-up-2.mid",
+      "title": "Level up 2",
+      "kind": "levelUp"
+    },
+    {
+      "file": "death-1.mid",
+      "title": "Death 1",
+      "kind": "death"
+    },
+    {
+      "file": "death-2.mid",
+      "title": "Death 2",
+      "kind": "death"
+    }
+  ]
+}

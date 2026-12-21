@@ -1,0 +1,45 @@
+{
+  "name": "Hill giant",
+  "description": "A lumbering mixolydian march of brass and timpani: big, dim and very strong.",
+  "mood": [
+    "heavy",
+    "brutish",
+    "bold"
+  ],
+  "suits": [
+    "giant",
+    "hills",
+    "ogre"
+  ],
+  "instruments": [
+    "brass",
+    "tuba",
+    "cello",
+    "trombone",
+    "horn",
+    "choir",
+    "contrabass"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 92,
+  "meter": [
+    4,
+    4
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "low-boom": "low-boom.mid",
+    "drum-hits": "drum-hits.mid"
+  }
+}

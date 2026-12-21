@@ -1,0 +1,5 @@
+{
+  "name": "Goblin king",
+  "suits": ["goblin", "warrens", "savage"],
+  "file": "goblin-king.boss.json"
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Great hall",
+  "suits": ["hall", "castle", "court"],
+  "file": "great-hall.score.json"
+}

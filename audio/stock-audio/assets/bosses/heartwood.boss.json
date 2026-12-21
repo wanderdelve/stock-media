@@ -1,0 +1,46 @@
+{
+  "name": "Heartwood",
+  "description": "Slow horns and cellos over a held note: an ancient tree that's had enough.",
+  "mood": [
+    "ancient",
+    "sad",
+    "heavy"
+  ],
+  "suits": [
+    "forest",
+    "nature",
+    "guardian"
+  ],
+  "instruments": [
+    "slow-strings",
+    "contrabass",
+    "harp",
+    "english-horn",
+    "horn",
+    "oohs",
+    "cello",
+    "celesta"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 80,
+  "meter": [
+    4,
+    4
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "low-boom": "low-boom.mid",
+    "choir-swell": "choir-swell.mid"
+  }
+}

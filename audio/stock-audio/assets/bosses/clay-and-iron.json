@@ -1,0 +1,5 @@
+{
+  "name": "Clay and iron",
+  "suits": ["construct", "golem", "dungeon"],
+  "file": "clay-and-iron.boss.json"
+}

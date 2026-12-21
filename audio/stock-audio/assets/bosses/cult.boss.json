@@ -1,0 +1,49 @@
+{
+  "name": "Cult",
+  "description": "Tom drums and organ chanting in a slow five: a cult's leader at its altar.",
+  "mood": [
+    "sinister",
+    "ritual",
+    "dark"
+  ],
+  "suits": [
+    "cult",
+    "temple",
+    "dungeon"
+  ],
+  "instruments": [
+    "church-organ",
+    "contrabass",
+    "harpsichord",
+    "oohs",
+    "trombone",
+    "brass"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 104,
+  "meter": [
+    5,
+    4
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    },
+    {
+      "loop": "phase-3.mid",
+      "bridge": "bridge-3.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "choir-swell": "choir-swell.mid",
+    "bell-toll": "bell-toll.mid",
+    "gong-wash": "gong-wash.mid"
+  }
+}

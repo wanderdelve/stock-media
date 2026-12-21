@@ -1,0 +1,51 @@
+{
+  "name": "Champion",
+  "description": "A bold dorian of trumpet, horns and choir: a fight with someone worthy.",
+  "mood": [
+    "heroic",
+    "bold",
+    "grand"
+  ],
+  "suits": [
+    "champion",
+    "knight",
+    "arena"
+  ],
+  "instruments": [
+    "strings",
+    "contrabass",
+    "cello",
+    "trumpet",
+    "horn",
+    "brass",
+    "choir",
+    "glockenspiel"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 124,
+  "meter": [
+    4,
+    4
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    },
+    {
+      "loop": "phase-3.mid",
+      "bridge": "bridge-3.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "brass-stabs": "brass-stabs.mid",
+    "choir-swell": "choir-swell.mid",
+    "timpani-roll": "timpani-roll.mid"
+  }
+}

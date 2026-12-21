@@ -1,0 +1,117 @@
+{
+  "name": "Sky islands",
+  "description": "Choir, harp and flute in a soaring lydian: islands of rock floating in open sky.",
+  "mood": [
+    "wondrous",
+    "open",
+    "bright"
+  ],
+  "suits": [
+    "sky",
+    "floating",
+    "otherworld"
+  ],
+  "instruments": [
+    "choir",
+    "cello",
+    "harp",
+    "flute",
+    "horn",
+    "celesta"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "timing": {
+    "silence": [
+      120,
+      240
+    ]
+  },
+  "pieces": [
+    {
+      "file": "day-1.mid",
+      "title": "Updraft",
+      "kind": "explore",
+      "when": "day"
+    },
+    {
+      "file": "day-2.mid",
+      "title": "Drifting stone",
+      "kind": "explore",
+      "when": "day"
+    },
+    {
+      "file": "day-3.mid",
+      "title": "Cloud sea",
+      "kind": "explore",
+      "when": "day"
+    },
+    {
+      "file": "day-4.mid",
+      "title": "Falling water",
+      "kind": "explore",
+      "when": "day"
+    },
+    {
+      "file": "night-1.mid",
+      "title": "Under the stars",
+      "kind": "explore",
+      "when": "night"
+    },
+    {
+      "file": "night-2.mid",
+      "title": "Thin cloud",
+      "kind": "explore",
+      "when": "night"
+    },
+    {
+      "file": "enter-1.mid",
+      "title": "Coming in 1",
+      "kind": "enter"
+    },
+    {
+      "file": "enter-2.mid",
+      "title": "Coming in 2",
+      "kind": "enter"
+    },
+    {
+      "file": "enter-3.mid",
+      "title": "Coming in 3",
+      "kind": "enter"
+    },
+    {
+      "file": "quest-done-1.mid",
+      "title": "Quest done 1",
+      "kind": "questDone"
+    },
+    {
+      "file": "quest-done-2.mid",
+      "title": "Quest done 2",
+      "kind": "questDone"
+    },
+    {
+      "file": "quest-done-3.mid",
+      "title": "Quest done 3",
+      "kind": "questDone"
+    },
+    {
+      "file": "level-up-1.mid",
+      "title": "Level up 1",
+      "kind": "levelUp"
+    },
+    {
+      "file": "level-up-2.mid",
+      "title": "Level up 2",
+      "kind": "levelUp"
+    },
+    {
+      "file": "death-1.mid",
+      "title": "Death 1",
+      "kind": "death"
+    },
+    {
+      "file": "death-2.mid",
+      "title": "Death 2",
+      "kind": "death"
+    }
+  ]
+}

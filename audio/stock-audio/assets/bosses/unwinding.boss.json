@@ -1,0 +1,50 @@
+{
+  "name": "Unwinding",
+  "description": "A ticking five of harpsichord and pads in phrygian: something that eats time.",
+  "mood": [
+    "strange",
+    "tense",
+    "arcane"
+  ],
+  "suits": [
+    "time",
+    "arcane",
+    "otherworld"
+  ],
+  "instruments": [
+    "bowed-pad",
+    "pizzicato",
+    "marimba",
+    "harpsichord",
+    "synth-voice",
+    "bassoon",
+    "brass",
+    "xylophone"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 100,
+  "meter": [
+    5,
+    4
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    },
+    {
+      "loop": "phase-3.mid",
+      "bridge": "bridge-3.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "shimmer": "shimmer.mid",
+    "bell-toll": "bell-toll.mid"
+  }
+}

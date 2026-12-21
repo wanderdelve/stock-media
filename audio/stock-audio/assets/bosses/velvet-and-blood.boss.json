@@ -1,0 +1,51 @@
+{
+  "name": "Velvet and blood",
+  "description": "A harpsichord waltz with organ and violin in harmonic minor: an elegant, hungry host.",
+  "mood": [
+    "elegant",
+    "sinister",
+    "macabre"
+  ],
+  "suits": [
+    "vampire",
+    "undead",
+    "manor",
+    "court"
+  ],
+  "instruments": [
+    "church-organ",
+    "cello",
+    "harpsichord",
+    "violin",
+    "viola",
+    "strings",
+    "oohs",
+    "glockenspiel"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 138,
+  "meter": [
+    3,
+    4
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    },
+    {
+      "loop": "phase-3.mid",
+      "bridge": "bridge-3.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "bell-toll": "bell-toll.mid",
+    "string-rise": "string-rise.mid"
+  }
+}

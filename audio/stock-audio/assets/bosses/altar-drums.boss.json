@@ -1,0 +1,49 @@
+{
+  "name": "Altar drums",
+  "description": "Marimba and ocarina over pounding toms in dorian: a jungle priest at a stone altar.",
+  "mood": [
+    "primal",
+    "ritual",
+    "lush"
+  ],
+  "suits": [
+    "jungle",
+    "temple",
+    "cult"
+  ],
+  "instruments": [
+    "warm-pad",
+    "fingered-bass",
+    "marimba",
+    "ocarina",
+    "pan-flute",
+    "brass",
+    "kalimba"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 120,
+  "meter": [
+    4,
+    4
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    },
+    {
+      "loop": "phase-3.mid",
+      "bridge": "bridge-3.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "taiko-burst": "taiko-burst.mid",
+    "gong-wash": "gong-wash.mid"
+  }
+}

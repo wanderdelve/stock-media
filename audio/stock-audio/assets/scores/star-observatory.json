@@ -1,0 +1,5 @@
+{
+  "name": "Star observatory",
+  "suits": ["observatory", "tower", "night"],
+  "file": "star-observatory.score.json"
+}

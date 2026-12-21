@@ -1,0 +1,5 @@
+{
+  "name": "Coils",
+  "suits": ["beast", "serpent", "desert", "temple"],
+  "file": "coils.boss.json"
+}

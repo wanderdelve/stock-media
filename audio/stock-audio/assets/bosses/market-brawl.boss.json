@@ -1,0 +1,44 @@
+{
+  "name": "Market brawl",
+  "description": "A quick folk reel of fiddle, whistle and drums: a fight that started over a cabbage.",
+  "mood": [
+    "rowdy",
+    "playful",
+    "quick"
+  ],
+  "suits": [
+    "town",
+    "bandit",
+    "brawl"
+  ],
+  "instruments": [
+    "accordion",
+    "acoustic-bass",
+    "guitar",
+    "fiddle",
+    "whistle",
+    "strings",
+    "dulcimer"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 152,
+  "meter": [
+    4,
+    4
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "drum-hits": "drum-hits.mid"
+  }
+}

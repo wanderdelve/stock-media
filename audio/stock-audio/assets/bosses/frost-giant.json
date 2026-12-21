@@ -1,0 +1,5 @@
+{
+  "name": "Frost giant",
+  "suits": ["giant", "ice", "tundra"],
+  "file": "frost-giant.boss.json"
+}

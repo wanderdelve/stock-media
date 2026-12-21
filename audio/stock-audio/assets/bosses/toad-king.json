@@ -1,0 +1,5 @@
+{
+  "name": "Toad king",
+  "suits": ["swamp", "beastfolk", "bog"],
+  "file": "toad-king.boss.json"
+}

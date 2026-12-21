@@ -1,0 +1,49 @@
+{
+  "name": "Thunder hooves",
+  "description": "A galloping six with horns over driving cellos: something huge and running at you.",
+  "mood": [
+    "wild",
+    "urgent",
+    "primal"
+  ],
+  "suits": [
+    "beast",
+    "stampede",
+    "plains"
+  ],
+  "instruments": [
+    "strings",
+    "contrabass",
+    "cello",
+    "horn",
+    "trombone",
+    "brass",
+    "choir"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 132,
+  "meter": [
+    6,
+    8
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    },
+    {
+      "loop": "phase-3.mid",
+      "bridge": "bridge-3.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "drum-hits": "drum-hits.mid",
+    "brass-stabs": "brass-stabs.mid"
+  }
+}

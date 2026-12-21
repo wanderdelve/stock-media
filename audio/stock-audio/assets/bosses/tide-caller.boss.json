@@ -1,0 +1,51 @@
+{
+  "name": "Tide caller",
+  "description": "A rolling six of horns and cellos in dorian: water rising when it's told to.",
+  "mood": [
+    "heaving",
+    "vast",
+    "tense"
+  ],
+  "suits": [
+    "elemental",
+    "water",
+    "sea",
+    "coast"
+  ],
+  "instruments": [
+    "strings",
+    "contrabass",
+    "cello",
+    "horn",
+    "trombone",
+    "brass",
+    "oohs",
+    "tubular-bells"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 104,
+  "meter": [
+    6,
+    8
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    },
+    {
+      "loop": "phase-3.mid",
+      "bridge": "bridge-3.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "choir-swell": "choir-swell.mid",
+    "timpani-roll": "timpani-roll.mid"
+  }
+}

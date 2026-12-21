@@ -1,0 +1,45 @@
+{
+  "name": "Clay and iron",
+  "description": "A stamping march of tuba, brass and drums: a golem doing what it was made for.",
+  "mood": [
+    "heavy",
+    "mechanical",
+    "relentless"
+  ],
+  "suits": [
+    "construct",
+    "golem",
+    "dungeon"
+  ],
+  "instruments": [
+    "brass",
+    "tuba",
+    "cello",
+    "trombone",
+    "horn",
+    "choir",
+    "contrabass"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 96,
+  "meter": [
+    4,
+    4
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "low-boom": "low-boom.mid",
+    "drum-hits": "drum-hits.mid"
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Fungal depths",
+  "suits": ["cave", "fungus", "underground"],
+  "file": "fungal-depths.score.json"
+}

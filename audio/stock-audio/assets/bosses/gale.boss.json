@@ -1,0 +1,50 @@
+{
+  "name": "Gale",
+  "description": "Flutes, harp and choir whirling in a quick six: wind with a face.",
+  "mood": [
+    "airy",
+    "wild",
+    "bright"
+  ],
+  "suits": [
+    "elemental",
+    "air",
+    "sky"
+  ],
+  "instruments": [
+    "strings",
+    "cello",
+    "harp",
+    "flute",
+    "horn",
+    "brass",
+    "choir",
+    "celesta"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 144,
+  "meter": [
+    6,
+    8
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    },
+    {
+      "loop": "phase-3.mid",
+      "bridge": "bridge-3.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "shimmer": "shimmer.mid",
+    "choir-swell": "choir-swell.mid"
+  }
+}

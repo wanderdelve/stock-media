@@ -1,0 +1,5 @@
+{
+  "name": "Something in the mine",
+  "suits": ["mine", "cave", "aberration"],
+  "file": "something-in-the-mine.boss.json"
+}

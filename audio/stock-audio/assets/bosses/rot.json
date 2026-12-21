@@ -1,0 +1,5 @@
+{
+  "name": "Rot",
+  "suits": ["undead", "plague", "swamp"],
+  "file": "rot.boss.json"
+}

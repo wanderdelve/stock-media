@@ -1,0 +1,5 @@
+{
+  "name": "Sunken ruins",
+  "suits": ["underwater", "ruins", "lake"],
+  "file": "sunken-ruins.score.json"
+}

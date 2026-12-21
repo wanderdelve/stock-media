@@ -1,0 +1,5 @@
+{
+  "name": "Wailing",
+  "suits": ["ghost", "undead", "haunted"],
+  "file": "wailing.boss.json"
+}

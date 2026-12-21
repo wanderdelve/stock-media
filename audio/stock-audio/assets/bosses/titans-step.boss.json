@@ -1,0 +1,50 @@
+{
+  "name": "Titan's step",
+  "description": "A grinding five of brass and drums in phrygian: stone made to walk.",
+  "mood": [
+    "heavy",
+    "ancient",
+    "relentless"
+  ],
+  "suits": [
+    "giant",
+    "golem",
+    "earth",
+    "mountain"
+  ],
+  "instruments": [
+    "brass",
+    "tuba",
+    "cello",
+    "trombone",
+    "horn",
+    "choir",
+    "contrabass"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 80,
+  "meter": [
+    5,
+    4
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    },
+    {
+      "loop": "phase-3.mid",
+      "bridge": "bridge-3.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "low-boom": "low-boom.mid",
+    "timpani-roll": "timpani-roll.mid"
+  }
+}

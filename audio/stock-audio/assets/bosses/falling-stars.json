@@ -1,0 +1,5 @@
+{
+  "name": "Falling stars",
+  "suits": ["sorcerer", "observatory", "sky"],
+  "file": "falling-stars.boss.json"
+}

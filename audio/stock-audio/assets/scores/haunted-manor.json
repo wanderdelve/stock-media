@@ -1,0 +1,5 @@
+{
+  "name": "Haunted manor",
+  "suits": ["manor", "haunted", "undead"],
+  "file": "haunted-manor.score.json"
+}

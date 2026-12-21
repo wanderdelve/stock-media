@@ -1,0 +1,50 @@
+{
+  "name": "Deep jaws",
+  "description": "Horn and trombone over a heaving six: something rising under the boat.",
+  "mood": [
+    "vast",
+    "dread",
+    "heaving"
+  ],
+  "suits": [
+    "sea-monster",
+    "sea",
+    "coast"
+  ],
+  "instruments": [
+    "strings",
+    "contrabass",
+    "cello",
+    "horn",
+    "trombone",
+    "brass",
+    "oohs",
+    "tubular-bells"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 112,
+  "meter": [
+    6,
+    8
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    },
+    {
+      "loop": "phase-3.mid",
+      "bridge": "bridge-3.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "low-boom": "low-boom.mid",
+    "timpani-roll": "timpani-roll.mid"
+  }
+}

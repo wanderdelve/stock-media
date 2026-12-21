@@ -1,0 +1,5 @@
+{
+  "name": "Flower garden",
+  "suits": ["garden", "manor", "settlement"],
+  "file": "flower-garden.score.json"
+}

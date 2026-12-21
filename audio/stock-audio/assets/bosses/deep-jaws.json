@@ -1,0 +1,5 @@
+{
+  "name": "Deep jaws",
+  "suits": ["sea-monster", "sea", "coast"],
+  "file": "deep-jaws.boss.json"
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Ancient forest",
+  "suits": ["forest", "old-growth", "sacred-grove"],
+  "file": "ancient-forest.score.json"
+}

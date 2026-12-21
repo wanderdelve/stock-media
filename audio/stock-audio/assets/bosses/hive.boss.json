@@ -1,0 +1,51 @@
+{
+  "name": "Hive",
+  "description": "Skittering pizzicato and woodblocks with a buzzing clarinet: a swarm and its queen.",
+  "mood": [
+    "frantic",
+    "creepy",
+    "busy"
+  ],
+  "suits": [
+    "insect",
+    "hive",
+    "swamp",
+    "cave"
+  ],
+  "instruments": [
+    "slow-strings",
+    "contrabass",
+    "pizzicato",
+    "clarinet",
+    "bassoon",
+    "tuba",
+    "cello",
+    "kalimba"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 150,
+  "meter": [
+    4,
+    4
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    },
+    {
+      "loop": "phase-3.mid",
+      "bridge": "bridge-3.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "string-rise": "string-rise.mid",
+    "cluster-hit": "cluster-hit.mid"
+  }
+}

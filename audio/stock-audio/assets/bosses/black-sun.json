@@ -1,0 +1,5 @@
+{
+  "name": "Black sun",
+  "suits": ["final", "demon", "void", "fire"],
+  "file": "black-sun.boss.json"
+}

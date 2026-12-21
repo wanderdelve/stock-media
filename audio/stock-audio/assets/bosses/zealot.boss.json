@@ -1,0 +1,49 @@
+{
+  "name": "Zealot",
+  "description": "A hard phrygian march of organ, brass and snare: a fanatic and their burning faith.",
+  "mood": [
+    "fanatical",
+    "martial",
+    "urgent"
+  ],
+  "suits": [
+    "cult",
+    "temple",
+    "inquisitor"
+  ],
+  "instruments": [
+    "church-organ",
+    "contrabass",
+    "harpsichord",
+    "choir",
+    "trombone",
+    "brass",
+    "oohs"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 120,
+  "meter": [
+    4,
+    4
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    },
+    {
+      "loop": "phase-3.mid",
+      "bridge": "bridge-3.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "bell-toll": "bell-toll.mid",
+    "brass-stabs": "brass-stabs.mid"
+  }
+}

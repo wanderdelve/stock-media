@@ -1,0 +1,5 @@
+{
+  "name": "Sun guardian",
+  "suits": ["guardian", "temple", "celestial"],
+  "file": "sun-guardian.boss.json"
+}

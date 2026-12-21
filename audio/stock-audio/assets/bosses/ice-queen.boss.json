@@ -1,0 +1,51 @@
+{
+  "name": "Ice queen",
+  "description": "A cold, stately three of celesta, harp and choir in harmonic minor: a ruler of winter.",
+  "mood": [
+    "cold",
+    "elegant",
+    "grand"
+  ],
+  "suits": [
+    "ice",
+    "court",
+    "castle"
+  ],
+  "instruments": [
+    "slow-strings",
+    "fretless-bass",
+    "pizzicato",
+    "celesta",
+    "flute",
+    "horn",
+    "choir",
+    "glockenspiel"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 112,
+  "meter": [
+    3,
+    4
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    },
+    {
+      "loop": "phase-3.mid",
+      "bridge": "bridge-3.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "shimmer": "shimmer.mid",
+    "choir-swell": "choir-swell.mid",
+    "timpani-roll": "timpani-roll.mid"
+  }
+}

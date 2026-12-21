@@ -1,0 +1,5 @@
+{
+  "name": "Hoard",
+  "suits": ["dragon", "lair", "treasure"],
+  "file": "hoard.boss.json"
+}

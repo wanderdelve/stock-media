@@ -1,0 +1,5 @@
+{
+  "name": "Heartwood",
+  "suits": ["forest", "nature", "guardian"],
+  "file": "heartwood.boss.json"
+}

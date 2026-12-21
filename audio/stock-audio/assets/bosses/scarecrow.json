@@ -1,0 +1,5 @@
+{
+  "name": "Scarecrow",
+  "suits": ["farm", "construct", "haunted"],
+  "file": "scarecrow.boss.json"
+}

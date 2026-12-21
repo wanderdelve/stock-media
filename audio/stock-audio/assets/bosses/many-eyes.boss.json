@@ -1,0 +1,50 @@
+{
+  "name": "Many eyes",
+  "description": "Whirling celesta and pads in five over a tuba: a thing with too many eyes.",
+  "mood": [
+    "alien",
+    "unsettling",
+    "arcane"
+  ],
+  "suits": [
+    "aberration",
+    "void",
+    "cave"
+  ],
+  "instruments": [
+    "bowed-pad",
+    "contrabass",
+    "celesta",
+    "synth-voice",
+    "tuba",
+    "voice-pad",
+    "sweep-pad",
+    "echoes"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 100,
+  "meter": [
+    5,
+    4
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    },
+    {
+      "loop": "phase-3.mid",
+      "bridge": "bridge-3.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "cluster-hit": "cluster-hit.mid",
+    "low-boom": "low-boom.mid"
+  }
+}

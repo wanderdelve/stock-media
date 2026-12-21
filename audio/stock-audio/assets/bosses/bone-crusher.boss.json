@@ -1,0 +1,45 @@
+{
+  "name": "Bone crusher",
+  "description": "A slow, heavy dread of tuba and drums: a beast so big each step is an event.",
+  "mood": [
+    "heavy",
+    "dread",
+    "primal"
+  ],
+  "suits": [
+    "beast",
+    "giant",
+    "cave"
+  ],
+  "instruments": [
+    "brass",
+    "tuba",
+    "cello",
+    "trombone",
+    "horn",
+    "choir",
+    "contrabass"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 76,
+  "meter": [
+    4,
+    4
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "low-boom": "low-boom.mid",
+    "drum-hits": "drum-hits.mid"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "name": "Arms from the deep",
+  "description": "A slow heaving six of brass and choir in phrygian, four phases: something huge pulling the ship down.",
+  "mood": [
+    "vast",
+    "dread",
+    "heaving"
+  ],
+  "suits": [
+    "sea-monster",
+    "sea",
+    "ship"
+  ],
+  "instruments": [
+    "strings",
+    "contrabass",
+    "cello",
+    "horn",
+    "trombone",
+    "brass",
+    "oohs",
+    "tubular-bells"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 96,
+  "meter": [
+    6,
+    8
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    },
+    {
+      "loop": "phase-3.mid",
+      "bridge": "bridge-3.mid"
+    },
+    {
+      "loop": "phase-4.mid",
+      "bridge": "bridge-4.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "low-boom": "low-boom.mid",
+    "choir-swell": "choir-swell.mid",
+    "bell-toll": "bell-toll.mid"
+  }
+}

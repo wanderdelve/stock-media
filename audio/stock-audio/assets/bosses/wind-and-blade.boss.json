@@ -1,0 +1,49 @@
+{
+  "name": "Wind and blade",
+  "description": "A quicker duel of shamisen and koto in hirajoshi over taiko: a masterless sword.",
+  "mood": [
+    "urgent",
+    "focused",
+    "proud"
+  ],
+  "suits": [
+    "duel",
+    "swordsman",
+    "east"
+  ],
+  "instruments": [
+    "slow-strings",
+    "contrabass",
+    "koto",
+    "shakuhachi",
+    "shamisen",
+    "strings",
+    "oohs"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 132,
+  "meter": [
+    4,
+    4
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    },
+    {
+      "loop": "phase-3.mid",
+      "bridge": "bridge-3.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "taiko-burst": "taiko-burst.mid",
+    "string-rise": "string-rise.mid"
+  }
+}

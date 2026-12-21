@@ -1,0 +1,119 @@
+{
+  "name": "Nomad steppe",
+  "description": "Shamisen, whistle and drums over a cello drone: wide grass, horses and a moving camp.",
+  "mood": [
+    "open",
+    "wild",
+    "proud"
+  ],
+  "suits": [
+    "steppe",
+    "grassland",
+    "nomads"
+  ],
+  "instruments": [
+    "slow-strings",
+    "contrabass",
+    "shamisen",
+    "whistle",
+    "viola",
+    "agogo",
+    "drums",
+    "cello"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "timing": {
+    "silence": [
+      120,
+      240
+    ]
+  },
+  "pieces": [
+    {
+      "file": "day-1.mid",
+      "title": "Horse herds",
+      "kind": "explore",
+      "when": "day"
+    },
+    {
+      "file": "day-2.mid",
+      "title": "Endless grass",
+      "kind": "explore",
+      "when": "day"
+    },
+    {
+      "file": "day-3.mid",
+      "title": "Gallop",
+      "kind": "explore",
+      "when": "day"
+    },
+    {
+      "file": "day-4.mid",
+      "title": "Yurts",
+      "kind": "explore",
+      "when": "day"
+    },
+    {
+      "file": "night-1.mid",
+      "title": "Throat of the wind",
+      "kind": "explore",
+      "when": "night"
+    },
+    {
+      "file": "night-2.mid",
+      "title": "Felt walls",
+      "kind": "explore",
+      "when": "night"
+    },
+    {
+      "file": "enter-1.mid",
+      "title": "Coming in 1",
+      "kind": "enter"
+    },
+    {
+      "file": "enter-2.mid",
+      "title": "Coming in 2",
+      "kind": "enter"
+    },
+    {
+      "file": "enter-3.mid",
+      "title": "Coming in 3",
+      "kind": "enter"
+    },
+    {
+      "file": "quest-done-1.mid",
+      "title": "Quest done 1",
+      "kind": "questDone"
+    },
+    {
+      "file": "quest-done-2.mid",
+      "title": "Quest done 2",
+      "kind": "questDone"
+    },
+    {
+      "file": "quest-done-3.mid",
+      "title": "Quest done 3",
+      "kind": "questDone"
+    },
+    {
+      "file": "level-up-1.mid",
+      "title": "Level up 1",
+      "kind": "levelUp"
+    },
+    {
+      "file": "level-up-2.mid",
+      "title": "Level up 2",
+      "kind": "levelUp"
+    },
+    {
+      "file": "death-1.mid",
+      "title": "Death 1",
+      "kind": "death"
+    },
+    {
+      "file": "death-2.mid",
+      "title": "Death 2",
+      "kind": "death"
+    }
+  ]
+}

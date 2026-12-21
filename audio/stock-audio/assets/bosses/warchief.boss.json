@@ -1,0 +1,49 @@
+{
+  "name": "Warchief",
+  "description": "Taiko, toms and low flutes in phrygian with trombones: the chief of a savage horde's camp.",
+  "mood": [
+    "savage",
+    "primal",
+    "violent"
+  ],
+  "suits": [
+    "savage",
+    "orc",
+    "camp"
+  ],
+  "instruments": [
+    "slow-strings",
+    "contrabass",
+    "pan-flute",
+    "blown-bottle",
+    "trombone",
+    "choir",
+    "cello"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 112,
+  "meter": [
+    4,
+    4
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    },
+    {
+      "loop": "phase-3.mid",
+      "bridge": "bridge-3.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "taiko-burst": "taiko-burst.mid",
+    "low-boom": "low-boom.mid"
+  }
+}

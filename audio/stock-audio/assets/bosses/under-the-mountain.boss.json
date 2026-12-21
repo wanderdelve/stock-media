@@ -1,0 +1,50 @@
+{
+  "name": "Under the mountain",
+  "description": "Brass and choir, grand and heavy in minor: the lord of a deep hall.",
+  "mood": [
+    "grand",
+    "ancient",
+    "heavy"
+  ],
+  "suits": [
+    "underground",
+    "halls",
+    "dwarf"
+  ],
+  "instruments": [
+    "brass",
+    "tuba",
+    "cello",
+    "trombone",
+    "horn",
+    "choir",
+    "contrabass"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 108,
+  "meter": [
+    4,
+    4
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    },
+    {
+      "loop": "phase-3.mid",
+      "bridge": "bridge-3.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "choir-swell": "choir-swell.mid",
+    "brass-stabs": "brass-stabs.mid",
+    "timpani-roll": "timpani-roll.mid"
+  }
+}

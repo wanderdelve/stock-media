@@ -1,0 +1,5 @@
+{
+  "name": "Spice bazaar",
+  "suits": ["market", "desert-town", "settlement"],
+  "file": "spice-bazaar.score.json"
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Clockwork district",
+  "suits": ["city", "workshop", "settlement"],
+  "file": "clockwork-district.score.json"
+}

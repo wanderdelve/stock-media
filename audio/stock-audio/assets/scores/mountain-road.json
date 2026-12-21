@@ -1,0 +1,5 @@
+{
+  "name": "Mountain road",
+  "suits": ["mountain", "pass", "highlands"],
+  "file": "mountain-road.score.json"
+}

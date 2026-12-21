@@ -1,0 +1,45 @@
+{
+  "name": "Drowned bells",
+  "description": "Organ, choir and bells under water, very slow: a sunken temple's keeper.",
+  "mood": [
+    "dread",
+    "holy",
+    "cold"
+  ],
+  "suits": [
+    "underwater",
+    "temple",
+    "ruins"
+  ],
+  "instruments": [
+    "church-organ",
+    "contrabass",
+    "harpsichord",
+    "choir",
+    "trombone",
+    "brass",
+    "oohs"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 72,
+  "meter": [
+    4,
+    4
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "bell-toll": "bell-toll.mid",
+    "choir-swell": "choir-swell.mid"
+  }
+}

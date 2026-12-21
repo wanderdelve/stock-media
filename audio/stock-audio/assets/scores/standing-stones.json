@@ -1,0 +1,5 @@
+{
+  "name": "Standing stones",
+  "suits": ["stones", "druid", "sacred-grove"],
+  "file": "standing-stones.score.json"
+}

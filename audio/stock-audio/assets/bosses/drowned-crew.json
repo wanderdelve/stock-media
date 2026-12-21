@@ -1,0 +1,5 @@
+{
+  "name": "Drowned crew",
+  "suits": ["undead", "ghost", "ship", "sea"],
+  "file": "drowned-crew.boss.json"
+}

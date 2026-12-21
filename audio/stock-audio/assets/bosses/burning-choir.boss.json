@@ -1,0 +1,50 @@
+{
+  "name": "Burning choir",
+  "description": "Organ and choir at full voice over brass in phrygian: a dark cathedral's master.",
+  "mood": [
+    "grand",
+    "infernal",
+    "holy"
+  ],
+  "suits": [
+    "demon",
+    "cult",
+    "cathedral"
+  ],
+  "instruments": [
+    "church-organ",
+    "contrabass",
+    "harpsichord",
+    "choir",
+    "trombone",
+    "brass",
+    "oohs"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 116,
+  "meter": [
+    4,
+    4
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    },
+    {
+      "loop": "phase-3.mid",
+      "bridge": "bridge-3.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "choir-swell": "choir-swell.mid",
+    "bell-toll": "bell-toll.mid",
+    "brass-stabs": "brass-stabs.mid"
+  }
+}

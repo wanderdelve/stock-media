@@ -1,0 +1,55 @@
+{
+  "name": "Star eater",
+  "description": "Synth voices and bowed pads in a slow five with choir: something from beyond the sky, hungry.",
+  "mood": [
+    "alien",
+    "vast",
+    "dread"
+  ],
+  "suits": [
+    "final",
+    "void",
+    "otherworld"
+  ],
+  "instruments": [
+    "bowed-pad",
+    "contrabass",
+    "celesta",
+    "synth-voice",
+    "tuba",
+    "choir",
+    "sweep-pad",
+    "echoes"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 92,
+  "meter": [
+    5,
+    4
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    },
+    {
+      "loop": "phase-3.mid",
+      "bridge": "bridge-3.mid"
+    },
+    {
+      "loop": "phase-4.mid",
+      "bridge": "bridge-4.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "cluster-hit": "cluster-hit.mid",
+    "choir-swell": "choir-swell.mid",
+    "low-boom": "low-boom.mid"
+  }
+}

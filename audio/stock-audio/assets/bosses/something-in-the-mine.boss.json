@@ -1,0 +1,50 @@
+{
+  "name": "Something in the mine",
+  "description": "Skittering pizzicato and woodblocks with a tuba underneath: what the miners dug into.",
+  "mood": [
+    "creepy",
+    "tense",
+    "close"
+  ],
+  "suits": [
+    "mine",
+    "cave",
+    "aberration"
+  ],
+  "instruments": [
+    "slow-strings",
+    "contrabass",
+    "pizzicato",
+    "clarinet",
+    "bassoon",
+    "tuba",
+    "cello",
+    "glockenspiel"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 120,
+  "meter": [
+    4,
+    4
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    },
+    {
+      "loop": "phase-3.mid",
+      "bridge": "bridge-3.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "low-boom": "low-boom.mid",
+    "cluster-hit": "cluster-hit.mid"
+  }
+}

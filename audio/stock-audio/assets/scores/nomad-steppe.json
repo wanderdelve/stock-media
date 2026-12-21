@@ -1,0 +1,5 @@
+{
+  "name": "Nomad steppe",
+  "suits": ["steppe", "grassland", "nomads"],
+  "file": "nomad-steppe.score.json"
+}

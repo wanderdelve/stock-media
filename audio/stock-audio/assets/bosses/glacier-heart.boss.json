@@ -1,0 +1,50 @@
+{
+  "name": "Glacier heart",
+  "description": "Celesta and pizzicato whirling in a cold three: ice that thinks.",
+  "mood": [
+    "cold",
+    "glittering",
+    "tense"
+  ],
+  "suits": [
+    "elemental",
+    "ice",
+    "glacier"
+  ],
+  "instruments": [
+    "slow-strings",
+    "fretless-bass",
+    "pizzicato",
+    "celesta",
+    "flute",
+    "horn",
+    "oohs",
+    "glockenspiel"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 100,
+  "meter": [
+    3,
+    4
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    },
+    {
+      "loop": "phase-3.mid",
+      "bridge": "bridge-3.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "shimmer": "shimmer.mid",
+    "string-rise": "string-rise.mid"
+  }
+}

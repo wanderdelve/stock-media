@@ -1,0 +1,5 @@
+{
+  "name": "Broken tower",
+  "suits": ["tower", "ruin", "dungeon", "cultists"],
+  "file": "broken-tower.score.json"
+}

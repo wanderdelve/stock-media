@@ -1,0 +1,5 @@
+{
+  "name": "Sun king's tomb",
+  "suits": ["undead", "tomb", "desert"],
+  "file": "sun-kings-tomb.boss.json"
+}

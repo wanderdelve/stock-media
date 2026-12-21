@@ -1,0 +1,51 @@
+{
+  "name": "Talons",
+  "description": "Storming strings and a high flute over crashing drums: a great bird striking from the wind.",
+  "mood": [
+    "wild",
+    "soaring",
+    "urgent"
+  ],
+  "suits": [
+    "beast",
+    "bird",
+    "sky",
+    "mountain"
+  ],
+  "instruments": [
+    "strings",
+    "cello",
+    "harp",
+    "flute",
+    "horn",
+    "brass",
+    "choir",
+    "celesta"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 138,
+  "meter": [
+    4,
+    4
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    },
+    {
+      "loop": "phase-3.mid",
+      "bridge": "bridge-3.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "choir-swell": "choir-swell.mid",
+    "drum-hits": "drum-hits.mid"
+  }
+}

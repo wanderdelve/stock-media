@@ -1,0 +1,5 @@
+{
+  "name": "Lake country",
+  "suits": ["lake", "valley", "hills"],
+  "file": "lake-country.score.json"
+}

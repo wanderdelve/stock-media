@@ -1,0 +1,5 @@
+{
+  "name": "Hearth village",
+  "suits": ["village", "settlement", "town"],
+  "file": "hearth-village.score.json"
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Canal city",
+  "suits": ["city", "canal", "settlement"],
+  "file": "canal-city.score.json"
+}

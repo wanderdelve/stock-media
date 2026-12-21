@@ -1,0 +1,50 @@
+{
+  "name": "Silver moon",
+  "description": "A stalking pulse with pan flute and celesta in minor: a moon-beast hunting.",
+  "mood": [
+    "wild",
+    "magical",
+    "tense"
+  ],
+  "suits": [
+    "beast",
+    "fae",
+    "night"
+  ],
+  "instruments": [
+    "halo-pad",
+    "fretless-bass",
+    "celesta",
+    "pan-flute",
+    "vibraphone",
+    "strings",
+    "voice-pad",
+    "tinkle-bell"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 124,
+  "meter": [
+    4,
+    4
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    },
+    {
+      "loop": "phase-3.mid",
+      "bridge": "bridge-3.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "shimmer": "shimmer.mid",
+    "drum-hits": "drum-hits.mid"
+  }
+}

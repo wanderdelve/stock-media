@@ -1,0 +1,49 @@
+{
+  "name": "Bone waltz",
+  "description": "A quick, grinning waltz of violin and music box over tremolo: the dead dancing.",
+  "mood": [
+    "macabre",
+    "playful",
+    "eerie"
+  ],
+  "suits": [
+    "undead",
+    "crypt",
+    "graveyard"
+  ],
+  "instruments": [
+    "tremolo",
+    "cello",
+    "music-box",
+    "violin",
+    "viola",
+    "strings",
+    "voice-pad"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 150,
+  "meter": [
+    3,
+    4
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    },
+    {
+      "loop": "phase-3.mid",
+      "bridge": "bridge-3.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "bell-toll": "bell-toll.mid",
+    "string-rise": "string-rise.mid"
+  }
+}

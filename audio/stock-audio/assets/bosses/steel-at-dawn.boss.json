@@ -1,0 +1,46 @@
+{
+  "name": "Steel at dawn",
+  "description": "Shakuhachi and koto over sparse drums in in-sen: a duel, two blades and quiet.",
+  "mood": [
+    "tense",
+    "austere",
+    "focused"
+  ],
+  "suits": [
+    "duel",
+    "swordsman",
+    "temple",
+    "east"
+  ],
+  "instruments": [
+    "slow-strings",
+    "contrabass",
+    "koto",
+    "shakuhachi",
+    "shamisen",
+    "strings",
+    "oohs"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 100,
+  "meter": [
+    4,
+    4
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "taiko-burst": "taiko-burst.mid",
+    "gong-wash": "gong-wash.mid"
+  }
+}

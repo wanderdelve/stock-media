@@ -1,0 +1,51 @@
+{
+  "name": "The hunt rides",
+  "description": "Horns calling over a galloping six of cellos and drums: a spectral hunt in the woods.",
+  "mood": [
+    "wild",
+    "urgent",
+    "eerie"
+  ],
+  "suits": [
+    "fae",
+    "hunt",
+    "forest",
+    "night"
+  ],
+  "instruments": [
+    "slow-strings",
+    "contrabass",
+    "harp",
+    "english-horn",
+    "horn",
+    "oohs",
+    "cello",
+    "celesta"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 138,
+  "meter": [
+    6,
+    8
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    },
+    {
+      "loop": "phase-3.mid",
+      "bridge": "bridge-3.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "brass-stabs": "brass-stabs.mid",
+    "drum-hits": "drum-hits.mid"
+  }
+}

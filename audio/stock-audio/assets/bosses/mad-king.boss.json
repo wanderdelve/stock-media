@@ -1,0 +1,50 @@
+{
+  "name": "Mad king",
+  "description": "A lurching harpsichord waltz in harmonic minor with brass: a king gone wrong in the head.",
+  "mood": [
+    "unhinged",
+    "grand",
+    "sinister"
+  ],
+  "suits": [
+    "king",
+    "castle",
+    "court"
+  ],
+  "instruments": [
+    "strings",
+    "cello",
+    "harpsichord",
+    "violin",
+    "viola",
+    "brass",
+    "oohs",
+    "glockenspiel"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 108,
+  "meter": [
+    3,
+    4
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    },
+    {
+      "loop": "phase-3.mid",
+      "bridge": "bridge-3.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "brass-stabs": "brass-stabs.mid",
+    "string-rise": "string-rise.mid"
+  }
+}

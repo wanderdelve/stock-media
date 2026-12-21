@@ -1,0 +1,5 @@
+{
+  "name": "Druid circle",
+  "suits": ["druid", "sacred-grove", "forest"],
+  "file": "druid-circle.score.json"
+}

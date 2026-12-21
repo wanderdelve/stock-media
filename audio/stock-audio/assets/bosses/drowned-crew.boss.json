@@ -1,0 +1,50 @@
+{
+  "name": "Drowned crew",
+  "description": "A sea six with tremolo, voice pads and a violin: a ship's dead crew, still sailing.",
+  "mood": [
+    "eerie",
+    "heaving",
+    "grim"
+  ],
+  "suits": [
+    "undead",
+    "ghost",
+    "ship",
+    "sea"
+  ],
+  "instruments": [
+    "tremolo",
+    "cello",
+    "music-box",
+    "violin",
+    "viola",
+    "strings",
+    "voice-pad"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 120,
+  "meter": [
+    6,
+    8
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    },
+    {
+      "loop": "phase-3.mid",
+      "bridge": "bridge-3.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "bell-toll": "bell-toll.mid",
+    "choir-swell": "choir-swell.mid"
+  }
+}

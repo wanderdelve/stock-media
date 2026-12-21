@@ -1,0 +1,5 @@
+{
+  "name": "Deep crypt",
+  "suits": ["crypt", "tomb", "undead"],
+  "file": "deep-crypt.score.json"
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Old mine",
+  "suits": ["mine", "cave", "underground"],
+  "file": "old-mine.score.json"
+}

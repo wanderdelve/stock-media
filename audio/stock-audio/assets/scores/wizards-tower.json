@@ -1,0 +1,5 @@
+{
+  "name": "Wizard's tower",
+  "suits": ["tower", "arcane", "academy"],
+  "file": "wizards-tower.score.json"
+}

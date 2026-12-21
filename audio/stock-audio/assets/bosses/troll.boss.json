@@ -1,0 +1,44 @@
+{
+  "name": "Troll",
+  "description": "A heavy minor march of brass, low strings and toms: a troll under the bridge or in the cave.",
+  "mood": [
+    "brutish",
+    "heavy",
+    "wild"
+  ],
+  "suits": [
+    "troll",
+    "cave",
+    "bridge"
+  ],
+  "instruments": [
+    "brass",
+    "tuba",
+    "cello",
+    "horn",
+    "choir",
+    "contrabass"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 100,
+  "meter": [
+    4,
+    4
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "low-boom": "low-boom.mid",
+    "drum-hits": "drum-hits.mid"
+  }
+}

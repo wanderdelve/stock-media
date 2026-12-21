@@ -1,0 +1,46 @@
+{
+  "name": "Lantern ghosts",
+  "description": "Koto and voice pads in a quick in-sen three: lantern spirits whirling round you.",
+  "mood": [
+    "eerie",
+    "magical",
+    "quick"
+  ],
+  "suits": [
+    "ghost",
+    "east",
+    "festival"
+  ],
+  "instruments": [
+    "slow-strings",
+    "contrabass",
+    "koto",
+    "shakuhachi",
+    "shamisen",
+    "strings",
+    "oohs",
+    "kalimba"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 138,
+  "meter": [
+    3,
+    4
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "shimmer": "shimmer.mid",
+    "gong-wash": "gong-wash.mid"
+  }
+}

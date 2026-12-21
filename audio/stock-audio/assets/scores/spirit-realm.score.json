@@ -1,0 +1,99 @@
+{
+  "name": "Spirit realm",
+  "description": "Shakuhachi and voice pads over harp and crystal: the other side, pale and kind and far away.",
+  "mood": [
+    "serene",
+    "ethereal",
+    "strange"
+  ],
+  "suits": [
+    "spirit",
+    "otherworld",
+    "afterlife"
+  ],
+  "instruments": [
+    "voice-pad",
+    "fretless-bass",
+    "harp",
+    "shakuhachi",
+    "crystal",
+    "halo-pad"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "timing": {
+    "silence": [
+      60,
+      150
+    ]
+  },
+  "pieces": [
+    {
+      "file": "any-1.mid",
+      "title": "Pale fields",
+      "kind": "explore",
+      "when": "any"
+    },
+    {
+      "file": "any-2.mid",
+      "title": "Gone ahead",
+      "kind": "explore",
+      "when": "any"
+    },
+    {
+      "file": "any-3.mid",
+      "title": "Lanterns crossing",
+      "kind": "explore",
+      "when": "any"
+    },
+    {
+      "file": "enter-1.mid",
+      "title": "Coming in 1",
+      "kind": "enter"
+    },
+    {
+      "file": "enter-2.mid",
+      "title": "Coming in 2",
+      "kind": "enter"
+    },
+    {
+      "file": "enter-3.mid",
+      "title": "Coming in 3",
+      "kind": "enter"
+    },
+    {
+      "file": "quest-done-1.mid",
+      "title": "Quest done 1",
+      "kind": "questDone"
+    },
+    {
+      "file": "quest-done-2.mid",
+      "title": "Quest done 2",
+      "kind": "questDone"
+    },
+    {
+      "file": "quest-done-3.mid",
+      "title": "Quest done 3",
+      "kind": "questDone"
+    },
+    {
+      "file": "level-up-1.mid",
+      "title": "Level up 1",
+      "kind": "levelUp"
+    },
+    {
+      "file": "level-up-2.mid",
+      "title": "Level up 2",
+      "kind": "levelUp"
+    },
+    {
+      "file": "death-1.mid",
+      "title": "Death 1",
+      "kind": "death"
+    },
+    {
+      "file": "death-2.mid",
+      "title": "Death 2",
+      "kind": "death"
+    }
+  ]
+}

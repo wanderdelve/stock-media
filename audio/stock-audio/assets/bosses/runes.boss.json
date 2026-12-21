@@ -1,0 +1,52 @@
+{
+  "name": "Runes",
+  "description": "Tom drums and choir with electric piano in dorian: a guardian carved with old marks.",
+  "mood": [
+    "ancient",
+    "arcane",
+    "steady"
+  ],
+  "suits": [
+    "construct",
+    "guardian",
+    "ruins",
+    "temple"
+  ],
+  "instruments": [
+    "halo-pad",
+    "fretless-bass",
+    "electric-piano",
+    "synth-voice",
+    "vibraphone",
+    "synth-brass",
+    "choir",
+    "sweep-pad",
+    "crystal"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 108,
+  "meter": [
+    4,
+    4
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    },
+    {
+      "loop": "phase-3.mid",
+      "bridge": "bridge-3.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "shimmer": "shimmer.mid",
+    "gong-wash": "gong-wash.mid"
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Plane of water",
+  "suits": ["water", "elemental", "otherworld"],
+  "file": "elemental-water.score.json"
+}

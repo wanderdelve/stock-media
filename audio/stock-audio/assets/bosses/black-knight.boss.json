@@ -1,0 +1,50 @@
+{
+  "name": "Black knight",
+  "description": "A heavy phrygian march of brass and drums: a dead champion still wearing their armor.",
+  "mood": [
+    "grim",
+    "martial",
+    "menacing"
+  ],
+  "suits": [
+    "undead",
+    "knight",
+    "castle"
+  ],
+  "instruments": [
+    "brass",
+    "tuba",
+    "cello",
+    "trombone",
+    "horn",
+    "choir",
+    "contrabass"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 112,
+  "meter": [
+    4,
+    4
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    },
+    {
+      "loop": "phase-3.mid",
+      "bridge": "bridge-3.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "brass-stabs": "brass-stabs.mid",
+    "drum-hits": "drum-hits.mid",
+    "bell-toll": "bell-toll.mid"
+  }
+}

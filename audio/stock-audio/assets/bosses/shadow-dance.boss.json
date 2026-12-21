@@ -1,0 +1,51 @@
+{
+  "name": "Shadow dance",
+  "description": "A fast three of electric piano, synth voice and pads: something that moves like smoke.",
+  "mood": [
+    "arcane",
+    "playful",
+    "menacing"
+  ],
+  "suits": [
+    "shadow",
+    "demon",
+    "otherworld"
+  ],
+  "instruments": [
+    "halo-pad",
+    "fretless-bass",
+    "electric-piano",
+    "synth-voice",
+    "vibraphone",
+    "synth-brass",
+    "voice-pad",
+    "sweep-pad",
+    "crystal"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 160,
+  "meter": [
+    3,
+    4
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    },
+    {
+      "loop": "phase-3.mid",
+      "bridge": "bridge-3.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "shimmer": "shimmer.mid",
+    "cluster-hit": "cluster-hit.mid"
+  }
+}

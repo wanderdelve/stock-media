@@ -1,0 +1,51 @@
+{
+  "name": "Tower top",
+  "description": "A driving minor of strings, horns and electric piano: a fight at the top of a mage's tower.",
+  "mood": [
+    "urgent",
+    "arcane",
+    "epic"
+  ],
+  "suits": [
+    "sorcerer",
+    "tower",
+    "arcane"
+  ],
+  "instruments": [
+    "strings",
+    "contrabass",
+    "cello",
+    "horn",
+    "trombone",
+    "brass",
+    "choir",
+    "electric-piano"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 132,
+  "meter": [
+    4,
+    4
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    },
+    {
+      "loop": "phase-3.mid",
+      "bridge": "bridge-3.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "brass-stabs": "brass-stabs.mid",
+    "shimmer": "shimmer.mid",
+    "timpani-roll": "timpani-roll.mid"
+  }
+}

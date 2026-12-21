@@ -1,0 +1,46 @@
+{
+  "name": "Headsman",
+  "description": "A slow phrygian march of tuba and tolling bells: an executioner at work.",
+  "mood": [
+    "grim",
+    "heavy",
+    "dread"
+  ],
+  "suits": [
+    "executioner",
+    "dungeon",
+    "castle"
+  ],
+  "instruments": [
+    "tremolo",
+    "contrabass",
+    "cello",
+    "bassoon",
+    "tuba",
+    "oohs",
+    "church-organ",
+    "celesta"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 80,
+  "meter": [
+    4,
+    4
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "bell-toll": "bell-toll.mid",
+    "low-boom": "low-boom.mid"
+  }
+}

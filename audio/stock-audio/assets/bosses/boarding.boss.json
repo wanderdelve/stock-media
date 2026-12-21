@@ -1,0 +1,49 @@
+{
+  "name": "Boarding",
+  "description": "A rolling six of fiddle, accordion and horns: a fight on a pirate's deck.",
+  "mood": [
+    "rowdy",
+    "heaving",
+    "bold"
+  ],
+  "suits": [
+    "pirate",
+    "ship",
+    "sea"
+  ],
+  "instruments": [
+    "accordion",
+    "acoustic-bass",
+    "guitar",
+    "fiddle",
+    "whistle",
+    "brass",
+    "dulcimer"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 132,
+  "meter": [
+    6,
+    8
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    },
+    {
+      "loop": "phase-3.mid",
+      "bridge": "bridge-3.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "brass-stabs": "brass-stabs.mid",
+    "drum-hits": "drum-hits.mid"
+  }
+}

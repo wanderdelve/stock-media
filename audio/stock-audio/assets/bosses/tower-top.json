@@ -1,0 +1,5 @@
+{
+  "name": "Tower top",
+  "suits": ["sorcerer", "tower", "arcane"],
+  "file": "tower-top.boss.json"
+}

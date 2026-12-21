@@ -1,0 +1,5 @@
+{
+  "name": "Cold light",
+  "suits": ["undead", "sorcerer", "crypt", "tower"],
+  "file": "cold-light.boss.json"
+}

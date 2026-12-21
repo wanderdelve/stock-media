@@ -1,0 +1,49 @@
+{
+  "name": "Silk voice",
+  "description": "A swaying six of harpsichord, violin and voices in harmonic minor: a charming devil.",
+  "mood": [
+    "seductive",
+    "sinister",
+    "elegant"
+  ],
+  "suits": [
+    "demon",
+    "court",
+    "manor"
+  ],
+  "instruments": [
+    "strings",
+    "cello",
+    "harpsichord",
+    "violin",
+    "viola",
+    "oohs",
+    "glockenspiel"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 96,
+  "meter": [
+    6,
+    8
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    },
+    {
+      "loop": "phase-3.mid",
+      "bridge": "bridge-3.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "string-rise": "string-rise.mid",
+    "choir-swell": "choir-swell.mid"
+  }
+}

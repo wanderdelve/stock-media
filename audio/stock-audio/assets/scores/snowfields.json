@@ -1,0 +1,5 @@
+{
+  "name": "Snowfields",
+  "suits": ["snow", "tundra", "mountain"],
+  "file": "snowfields.score.json"
+}

@@ -1,0 +1,50 @@
+{
+  "name": "Sandstorm",
+  "description": "Congas and shanai in hijaz over pizzicato: a storm of sand that hunts you.",
+  "mood": [
+    "hot",
+    "wild",
+    "urgent"
+  ],
+  "suits": [
+    "elemental",
+    "desert",
+    "storm"
+  ],
+  "instruments": [
+    "slow-strings",
+    "contrabass",
+    "pizzicato",
+    "shanai",
+    "oboe",
+    "brass",
+    "cello",
+    "tinkle-bell"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 132,
+  "meter": [
+    4,
+    4
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    },
+    {
+      "loop": "phase-3.mid",
+      "bridge": "bridge-3.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "gong-wash": "gong-wash.mid",
+    "drum-hits": "drum-hits.mid"
+  }
+}

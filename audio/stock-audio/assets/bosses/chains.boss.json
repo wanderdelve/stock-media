@@ -1,0 +1,49 @@
+{
+  "name": "Chains",
+  "description": "A dragging march of brass and cellos with a clanking beat: a bound thing breaking loose.",
+  "mood": [
+    "heavy",
+    "violent",
+    "dark"
+  ],
+  "suits": [
+    "demon",
+    "prison",
+    "dungeon"
+  ],
+  "instruments": [
+    "brass",
+    "tuba",
+    "cello",
+    "trombone",
+    "horn",
+    "choir",
+    "contrabass"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 104,
+  "meter": [
+    4,
+    4
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    },
+    {
+      "loop": "phase-3.mid",
+      "bridge": "bridge-3.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "low-boom": "low-boom.mid",
+    "drum-hits": "drum-hits.mid"
+  }
+}

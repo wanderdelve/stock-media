@@ -1,0 +1,112 @@
+{
+  "name": "Black bog",
+  "description": "Bassoon and contrabass in the mud, a cello drone and odd plucks: a dark bog where the ground lies.",
+  "mood": [
+    "murky",
+    "eerie",
+    "uneasy"
+  ],
+  "suits": [
+    "swamp",
+    "bog",
+    "beastfolk"
+  ],
+  "instruments": [
+    "slow-strings",
+    "contrabass",
+    "marimba",
+    "bassoon",
+    "kalimba",
+    "cello",
+    "pizzicato"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "timing": {
+    "silence": [
+      60,
+      150
+    ]
+  },
+  "pieces": [
+    {
+      "file": "day-1.mid",
+      "title": "Sucking mud",
+      "kind": "explore",
+      "when": "day"
+    },
+    {
+      "file": "day-2.mid",
+      "title": "Bog oak",
+      "kind": "explore",
+      "when": "day"
+    },
+    {
+      "file": "day-3.mid",
+      "title": "Peat water",
+      "kind": "explore",
+      "when": "day"
+    },
+    {
+      "file": "night-1.mid",
+      "title": "Something rises",
+      "kind": "explore",
+      "when": "night"
+    },
+    {
+      "file": "night-2.mid",
+      "title": "Corpse candles",
+      "kind": "explore",
+      "when": "night"
+    },
+    {
+      "file": "enter-1.mid",
+      "title": "Coming in 1",
+      "kind": "enter"
+    },
+    {
+      "file": "enter-2.mid",
+      "title": "Coming in 2",
+      "kind": "enter"
+    },
+    {
+      "file": "enter-3.mid",
+      "title": "Coming in 3",
+      "kind": "enter"
+    },
+    {
+      "file": "quest-done-1.mid",
+      "title": "Quest done 1",
+      "kind": "questDone"
+    },
+    {
+      "file": "quest-done-2.mid",
+      "title": "Quest done 2",
+      "kind": "questDone"
+    },
+    {
+      "file": "quest-done-3.mid",
+      "title": "Quest done 3",
+      "kind": "questDone"
+    },
+    {
+      "file": "level-up-1.mid",
+      "title": "Level up 1",
+      "kind": "levelUp"
+    },
+    {
+      "file": "level-up-2.mid",
+      "title": "Level up 2",
+      "kind": "levelUp"
+    },
+    {
+      "file": "death-1.mid",
+      "title": "Death 1",
+      "kind": "death"
+    },
+    {
+      "file": "death-2.mid",
+      "title": "Death 2",
+      "kind": "death"
+    }
+  ]
+}

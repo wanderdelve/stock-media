@@ -1,0 +1,5 @@
+{
+  "name": "Lighthouse",
+  "suits": ["lighthouse", "coast", "tower"],
+  "file": "lighthouse.score.json"
+}

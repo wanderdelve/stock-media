@@ -1,0 +1,5 @@
+{
+  "name": "Raised",
+  "suits": ["undead", "necromancer", "crypt"],
+  "file": "raised.boss.json"
+}

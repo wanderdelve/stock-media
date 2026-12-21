@@ -1,0 +1,5 @@
+{
+  "name": "Boarding",
+  "suits": ["pirate", "ship", "sea"],
+  "file": "boarding.boss.json"
+}

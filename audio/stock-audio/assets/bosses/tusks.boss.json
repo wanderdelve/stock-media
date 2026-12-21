@@ -1,0 +1,45 @@
+{
+  "name": "Tusks",
+  "description": "A fast hammering drive with marimba and brass: a charge, then another.",
+  "mood": [
+    "urgent",
+    "wild",
+    "savage"
+  ],
+  "suits": [
+    "beast",
+    "boar",
+    "jungle"
+  ],
+  "instruments": [
+    "warm-pad",
+    "fingered-bass",
+    "marimba",
+    "ocarina",
+    "pan-flute",
+    "brass",
+    "kalimba"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 144,
+  "meter": [
+    4,
+    4
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "drum-hits": "drum-hits.mid",
+    "brass-stabs": "brass-stabs.mid"
+  }
+}

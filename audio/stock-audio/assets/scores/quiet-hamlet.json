@@ -1,0 +1,5 @@
+{
+  "name": "Quiet hamlet",
+  "suits": ["village", "hamlet", "settlement"],
+  "file": "quiet-hamlet.score.json"
+}

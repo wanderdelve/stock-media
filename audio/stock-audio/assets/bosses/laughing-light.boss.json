@@ -1,0 +1,46 @@
+{
+  "name": "Laughing light",
+  "description": "A quick mixolydian reel of pan flute and celesta: a trickster who thinks this is fun.",
+  "mood": [
+    "playful",
+    "magical",
+    "quick"
+  ],
+  "suits": [
+    "fae",
+    "trickster",
+    "glade"
+  ],
+  "instruments": [
+    "halo-pad",
+    "fretless-bass",
+    "celesta",
+    "pan-flute",
+    "vibraphone",
+    "strings",
+    "voice-pad",
+    "tinkle-bell"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 150,
+  "meter": [
+    6,
+    8
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "shimmer": "shimmer.mid",
+    "string-rise": "string-rise.mid"
+  }
+}

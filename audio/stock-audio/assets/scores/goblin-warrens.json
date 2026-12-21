@@ -1,0 +1,5 @@
+{
+  "name": "Goblin warrens",
+  "suits": ["warrens", "caves", "savage"],
+  "file": "goblin-warrens.score.json"
+}

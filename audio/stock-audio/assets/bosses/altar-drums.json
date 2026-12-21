@@ -1,0 +1,5 @@
+{
+  "name": "Altar drums",
+  "suits": ["jungle", "temple", "cult"],
+  "file": "altar-drums.boss.json"
+}

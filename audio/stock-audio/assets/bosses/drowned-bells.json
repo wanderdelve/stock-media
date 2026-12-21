@@ -1,0 +1,5 @@
+{
+  "name": "Drowned bells",
+  "suits": ["underwater", "temple", "ruins"],
+  "file": "drowned-bells.boss.json"
+}

@@ -1,0 +1,49 @@
+{
+  "name": "Hoard",
+  "description": "Brass marching over cellos in minor: a dragon on its gold, angry it's been found.",
+  "mood": [
+    "greedy",
+    "grand",
+    "menacing"
+  ],
+  "suits": [
+    "dragon",
+    "lair",
+    "treasure"
+  ],
+  "instruments": [
+    "brass",
+    "tuba",
+    "cello",
+    "trombone",
+    "horn",
+    "choir",
+    "contrabass"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 100,
+  "meter": [
+    4,
+    4
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    },
+    {
+      "loop": "phase-3.mid",
+      "bridge": "bridge-3.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "brass-stabs": "brass-stabs.mid",
+    "low-boom": "low-boom.mid"
+  }
+}

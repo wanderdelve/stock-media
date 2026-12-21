@@ -1,0 +1,5 @@
+{
+  "name": "Rider in the fog",
+  "suits": ["undead", "ghost", "road", "forest"],
+  "file": "rider-in-the-fog.boss.json"
+}

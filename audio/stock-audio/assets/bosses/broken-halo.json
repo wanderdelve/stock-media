@@ -1,0 +1,5 @@
+{
+  "name": "Broken halo",
+  "suits": ["fallen", "cathedral", "celestial"],
+  "file": "broken-halo.boss.json"
+}

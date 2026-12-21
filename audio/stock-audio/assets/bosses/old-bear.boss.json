@@ -1,0 +1,46 @@
+{
+  "name": "Old bear",
+  "description": "Low brass marching heavily in dorian: a great old beast that will not move aside.",
+  "mood": [
+    "heavy",
+    "primal",
+    "stubborn"
+  ],
+  "suits": [
+    "beast",
+    "bear",
+    "forest",
+    "mountain"
+  ],
+  "instruments": [
+    "brass",
+    "tuba",
+    "cello",
+    "trombone",
+    "horn",
+    "choir",
+    "contrabass"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 96,
+  "meter": [
+    4,
+    4
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "low-boom": "low-boom.mid",
+    "timpani-roll": "timpani-roll.mid"
+  }
+}

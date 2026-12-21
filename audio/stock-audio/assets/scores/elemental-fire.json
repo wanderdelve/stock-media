@@ -1,0 +1,5 @@
+{
+  "name": "Plane of fire",
+  "suits": ["fire", "elemental", "otherworld"],
+  "file": "elemental-fire.score.json"
+}

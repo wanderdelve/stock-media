@@ -1,0 +1,45 @@
+{
+  "name": "Wailing",
+  "description": "A slow three of voice pads and a crying violin: a spirit full of grief.",
+  "mood": [
+    "sad",
+    "eerie",
+    "haunting"
+  ],
+  "suits": [
+    "ghost",
+    "undead",
+    "haunted"
+  ],
+  "instruments": [
+    "tremolo",
+    "cello",
+    "music-box",
+    "violin",
+    "viola",
+    "strings",
+    "voice-pad"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 66,
+  "meter": [
+    3,
+    4
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "string-rise": "string-rise.mid",
+    "choir-swell": "choir-swell.mid"
+  }
+}

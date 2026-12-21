@@ -1,0 +1,5 @@
+{
+  "name": "Travelers' camp",
+  "suits": ["camp", "road", "caravan"],
+  "file": "travelers-camp.score.json"
+}

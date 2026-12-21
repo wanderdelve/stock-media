@@ -1,0 +1,5 @@
+{
+  "name": "Moon shrine",
+  "suits": ["shrine", "temple", "night"],
+  "file": "moon-shrine.score.json"
+}

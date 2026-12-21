@@ -1,0 +1,49 @@
+{
+  "name": "Fallen champion",
+  "description": "A broad, grieving three of horns and choir: a hero turned, and it's a shame.",
+  "mood": [
+    "tragic",
+    "grand",
+    "sad"
+  ],
+  "suits": [
+    "knight",
+    "corrupted",
+    "castle"
+  ],
+  "instruments": [
+    "strings",
+    "contrabass",
+    "cello",
+    "horn",
+    "trombone",
+    "brass",
+    "choir"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 96,
+  "meter": [
+    3,
+    4
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    },
+    {
+      "loop": "phase-3.mid",
+      "bridge": "bridge-3.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "choir-swell": "choir-swell.mid",
+    "timpani-roll": "timpani-roll.mid"
+  }
+}

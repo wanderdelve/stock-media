@@ -1,0 +1,50 @@
+{
+  "name": "Raiders",
+  "description": "A hunting six of congas, shanai and brass in phrygian dominant: desert riders at the gallop.",
+  "mood": [
+    "wild",
+    "urgent",
+    "hot"
+  ],
+  "suits": [
+    "bandit",
+    "desert",
+    "nomads"
+  ],
+  "instruments": [
+    "slow-strings",
+    "contrabass",
+    "pizzicato",
+    "shanai",
+    "oboe",
+    "brass",
+    "cello",
+    "tinkle-bell"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 140,
+  "meter": [
+    6,
+    8
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    },
+    {
+      "loop": "phase-3.mid",
+      "bridge": "bridge-3.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "drum-hits": "drum-hits.mid",
+    "brass-stabs": "brass-stabs.mid"
+  }
+}

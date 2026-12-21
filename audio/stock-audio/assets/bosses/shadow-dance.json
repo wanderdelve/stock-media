@@ -1,0 +1,5 @@
+{
+  "name": "Shadow dance",
+  "suits": ["shadow", "demon", "otherworld"],
+  "file": "shadow-dance.boss.json"
+}

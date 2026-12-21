@@ -1,0 +1,50 @@
+{
+  "name": "Broken halo",
+  "description": "A grand three of organ and choir in harmonic minor: a holy being gone dark.",
+  "mood": [
+    "tragic",
+    "holy",
+    "grand"
+  ],
+  "suits": [
+    "fallen",
+    "cathedral",
+    "celestial"
+  ],
+  "instruments": [
+    "church-organ",
+    "contrabass",
+    "harpsichord",
+    "choir",
+    "trombone",
+    "brass",
+    "oohs"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 108,
+  "meter": [
+    3,
+    4
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    },
+    {
+      "loop": "phase-3.mid",
+      "bridge": "bridge-3.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "choir-swell": "choir-swell.mid",
+    "bell-toll": "bell-toll.mid",
+    "timpani-roll": "timpani-roll.mid"
+  }
+}

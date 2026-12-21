@@ -1,0 +1,5 @@
+{
+  "name": "Plane of air",
+  "suits": ["air", "elemental", "sky"],
+  "file": "elemental-air.score.json"
+}

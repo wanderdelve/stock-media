@@ -1,0 +1,5 @@
+{
+  "name": "Hermit's hut",
+  "suits": ["hut", "forest", "camp"],
+  "file": "hermits-hut.score.json"
+}

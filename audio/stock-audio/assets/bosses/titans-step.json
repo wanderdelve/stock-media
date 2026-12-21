@@ -1,0 +1,5 @@
+{
+  "name": "Titan's step",
+  "suits": ["giant", "golem", "earth", "mountain"],
+  "file": "titans-step.boss.json"
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Glacier heart",
+  "suits": ["elemental", "ice", "glacier"],
+  "file": "glacier-heart.boss.json"
+}

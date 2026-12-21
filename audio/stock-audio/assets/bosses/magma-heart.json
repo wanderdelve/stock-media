@@ -1,0 +1,5 @@
+{
+  "name": "Magma heart",
+  "suits": ["elemental", "fire", "volcano"],
+  "file": "magma-heart.boss.json"
+}

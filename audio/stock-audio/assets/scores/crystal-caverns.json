@@ -1,0 +1,5 @@
+{
+  "name": "Crystal caverns",
+  "suits": ["cave", "crystal", "underground"],
+  "file": "crystal-caverns.score.json"
+}

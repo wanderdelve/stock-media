@@ -1,0 +1,5 @@
+{
+  "name": "Warlord",
+  "suits": ["warlord", "army", "fort", "castle"],
+  "file": "warlord.boss.json"
+}

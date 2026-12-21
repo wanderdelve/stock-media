@@ -1,0 +1,5 @@
+{
+  "name": "Alchemists' row",
+  "suits": ["workshop", "town", "academy"],
+  "file": "alchemists-row.score.json"
+}

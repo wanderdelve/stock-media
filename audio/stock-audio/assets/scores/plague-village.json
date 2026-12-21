@@ -1,0 +1,5 @@
+{
+  "name": "Plague village",
+  "suits": ["village", "plague", "cursed"],
+  "file": "plague-village.score.json"
+}

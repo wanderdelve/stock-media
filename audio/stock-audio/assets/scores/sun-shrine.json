@@ -1,0 +1,5 @@
+{
+  "name": "Sun shrine",
+  "suits": ["shrine", "temple", "ruins"],
+  "file": "sun-shrine.score.json"
+}

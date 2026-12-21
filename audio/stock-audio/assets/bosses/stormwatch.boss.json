@@ -1,0 +1,51 @@
+{
+  "name": "Stormwatch",
+  "description": "A sea storm of tremolo, horns and crashing drums in dorian: a fight on a lighthouse rock.",
+  "mood": [
+    "stormy",
+    "heaving",
+    "bold"
+  ],
+  "suits": [
+    "coast",
+    "storm",
+    "lighthouse"
+  ],
+  "instruments": [
+    "strings",
+    "contrabass",
+    "cello",
+    "horn",
+    "trombone",
+    "brass",
+    "oohs",
+    "tubular-bells"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 136,
+  "meter": [
+    6,
+    8
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    },
+    {
+      "loop": "phase-3.mid",
+      "bridge": "bridge-3.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "timpani-roll": "timpani-roll.mid",
+    "bell-toll": "bell-toll.mid",
+    "string-rise": "string-rise.mid"
+  }
+}

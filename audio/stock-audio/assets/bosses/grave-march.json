@@ -1,0 +1,5 @@
+{
+  "name": "Grave march",
+  "suits": ["undead", "graveyard", "army"],
+  "file": "grave-march.boss.json"
+}

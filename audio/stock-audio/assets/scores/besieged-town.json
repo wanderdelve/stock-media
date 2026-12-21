@@ -1,0 +1,5 @@
+{
+  "name": "Besieged town",
+  "suits": ["town", "siege", "war"],
+  "file": "besieged-town.score.json"
+}

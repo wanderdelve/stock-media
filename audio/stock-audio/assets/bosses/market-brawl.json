@@ -1,0 +1,5 @@
+{
+  "name": "Market brawl",
+  "suits": ["town", "bandit", "brawl"],
+  "file": "market-brawl.boss.json"
+}

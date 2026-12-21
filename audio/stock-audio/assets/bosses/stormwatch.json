@@ -1,0 +1,5 @@
+{
+  "name": "Stormwatch",
+  "suits": ["coast", "storm", "lighthouse"],
+  "file": "stormwatch.boss.json"
+}

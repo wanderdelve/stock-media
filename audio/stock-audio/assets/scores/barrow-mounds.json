@@ -1,0 +1,5 @@
+{
+  "name": "Barrow mounds",
+  "suits": ["barrows", "graveyard", "tomb", "undead"],
+  "file": "barrow-mounds.score.json"
+}

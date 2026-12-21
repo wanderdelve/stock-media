@@ -1,0 +1,5 @@
+{
+  "name": "Tide caller",
+  "suits": ["elemental", "water", "sea", "coast"],
+  "file": "tide-caller.boss.json"
+}

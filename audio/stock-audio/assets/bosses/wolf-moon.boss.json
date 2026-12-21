@@ -1,0 +1,51 @@
+{
+  "name": "Wolf moon",
+  "description": "Strings and a flute over a stalking pulse and pizzicato: the pack leader under a full moon.",
+  "mood": [
+    "cold",
+    "wild",
+    "tense"
+  ],
+  "suits": [
+    "beast",
+    "wolf",
+    "forest",
+    "night"
+  ],
+  "instruments": [
+    "slow-strings",
+    "fretless-bass",
+    "pizzicato",
+    "celesta",
+    "flute",
+    "horn",
+    "oohs",
+    "glockenspiel"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 118,
+  "meter": [
+    4,
+    4
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    },
+    {
+      "loop": "phase-3.mid",
+      "bridge": "bridge-3.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "string-rise": "string-rise.mid",
+    "drum-hits": "drum-hits.mid"
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Bandit woods",
+  "suits": ["forest", "bandits", "road"],
+  "file": "bandit-woods.score.json"
+}

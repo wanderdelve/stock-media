@@ -1,0 +1,92 @@
+{
+  "name": "Reed fen",
+  "description": "Soft pizzicato that won't keep time, a flute's breathy low notes and harp harmonics; at dusk, marimba rolls and a low clarinet.",
+  "mood": [
+    "eerie",
+    "wary",
+    "still"
+  ],
+  "suits": [
+    "fen",
+    "marsh",
+    "wetland"
+  ],
+  "instruments": [
+    "flute",
+    "pizzicato",
+    "harp",
+    "marimba",
+    "clarinet"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "timing": {
+    "silence": [
+      90,
+      180
+    ]
+  },
+  "pieces": [
+    {
+      "file": "something-in-reeds.mid",
+      "title": "Something in the reeds",
+      "kind": "explore",
+      "when": "any"
+    },
+    {
+      "file": "fen-dusk.mid",
+      "title": "Fen at dusk",
+      "kind": "explore",
+      "when": "night"
+    },
+    {
+      "file": "enter-1.mid",
+      "title": "Coming in 1",
+      "kind": "enter"
+    },
+    {
+      "file": "enter-2.mid",
+      "title": "Coming in 2",
+      "kind": "enter"
+    },
+    {
+      "file": "enter-3.mid",
+      "title": "Coming in 3",
+      "kind": "enter"
+    },
+    {
+      "file": "quest-done-1.mid",
+      "title": "Quest done 1",
+      "kind": "questDone"
+    },
+    {
+      "file": "quest-done-2.mid",
+      "title": "Quest done 2",
+      "kind": "questDone"
+    },
+    {
+      "file": "quest-done-3.mid",
+      "title": "Quest done 3",
+      "kind": "questDone"
+    },
+    {
+      "file": "level-up-1.mid",
+      "title": "Level up 1",
+      "kind": "levelUp"
+    },
+    {
+      "file": "level-up-2.mid",
+      "title": "Level up 2",
+      "kind": "levelUp"
+    },
+    {
+      "file": "death-1.mid",
+      "title": "Death 1",
+      "kind": "death"
+    },
+    {
+      "file": "death-2.mid",
+      "title": "Death 2",
+      "kind": "death"
+    }
+  ]
+}

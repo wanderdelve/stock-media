@@ -1,0 +1,51 @@
+{
+  "name": "Warlord",
+  "description": "A broad minor march of brass and choir over snare: a general and their guard.",
+  "mood": [
+    "martial",
+    "grim",
+    "grand"
+  ],
+  "suits": [
+    "warlord",
+    "army",
+    "fort",
+    "castle"
+  ],
+  "instruments": [
+    "strings",
+    "contrabass",
+    "cello",
+    "horn",
+    "trombone",
+    "brass",
+    "choir"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 116,
+  "meter": [
+    4,
+    4
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    },
+    {
+      "loop": "phase-3.mid",
+      "bridge": "bridge-3.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "brass-stabs": "brass-stabs.mid",
+    "drum-hits": "drum-hits.mid",
+    "timpani-roll": "timpani-roll.mid"
+  }
+}

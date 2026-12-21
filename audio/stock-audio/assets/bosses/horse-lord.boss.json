@@ -1,0 +1,50 @@
+{
+  "name": "Horse lord",
+  "description": "A galloping four of shamisen, whistle and drums over a cello drone: a lord of the steppe.",
+  "mood": [
+    "wild",
+    "proud",
+    "urgent"
+  ],
+  "suits": [
+    "nomads",
+    "steppe",
+    "warlord"
+  ],
+  "instruments": [
+    "slow-strings",
+    "contrabass",
+    "shamisen",
+    "whistle",
+    "fiddle",
+    "brass",
+    "cello",
+    "agogo"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 144,
+  "meter": [
+    4,
+    4
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    },
+    {
+      "loop": "phase-3.mid",
+      "bridge": "bridge-3.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "drum-hits": "drum-hits.mid",
+    "brass-stabs": "brass-stabs.mid"
+  }
+}

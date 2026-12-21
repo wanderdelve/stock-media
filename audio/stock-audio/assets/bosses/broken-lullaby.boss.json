@@ -1,0 +1,45 @@
+{
+  "name": "Broken lullaby",
+  "description": "A music box waltz gone wrong over slow tremolo: a small ghost that won't rest.",
+  "mood": [
+    "eerie",
+    "sad",
+    "creepy"
+  ],
+  "suits": [
+    "ghost",
+    "haunted",
+    "manor"
+  ],
+  "instruments": [
+    "tremolo",
+    "cello",
+    "music-box",
+    "violin",
+    "viola",
+    "strings",
+    "voice-pad"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 96,
+  "meter": [
+    3,
+    4
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "shimmer": "shimmer.mid",
+    "string-rise": "string-rise.mid"
+  }
+}

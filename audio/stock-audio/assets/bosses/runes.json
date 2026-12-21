@@ -1,0 +1,5 @@
+{
+  "name": "Runes",
+  "suits": ["construct", "guardian", "ruins", "temple"],
+  "file": "runes.boss.json"
+}

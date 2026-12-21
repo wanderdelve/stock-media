@@ -1,0 +1,5 @@
+{
+  "name": "Tempest",
+  "suits": ["elemental", "storm", "sky", "coast"],
+  "file": "tempest.boss.json"
+}

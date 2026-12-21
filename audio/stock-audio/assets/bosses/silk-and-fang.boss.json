@@ -1,0 +1,50 @@
+{
+  "name": "Silk and fang",
+  "description": "Tremolo and bassoon over woodblock clicks in phrygian: a web, a nest, and its mother.",
+  "mood": [
+    "creepy",
+    "tense",
+    "close"
+  ],
+  "suits": [
+    "spider",
+    "cave",
+    "nest"
+  ],
+  "instruments": [
+    "tremolo",
+    "contrabass",
+    "cello",
+    "bassoon",
+    "tuba",
+    "oohs",
+    "church-organ",
+    "celesta"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 132,
+  "meter": [
+    4,
+    4
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    },
+    {
+      "loop": "phase-3.mid",
+      "bridge": "bridge-3.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "cluster-hit": "cluster-hit.mid",
+    "string-rise": "string-rise.mid"
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Wary farmstead",
+  "suits": ["farm", "homestead", "frontier", "settlement"],
+  "file": "wary-farmstead.score.json"
+}

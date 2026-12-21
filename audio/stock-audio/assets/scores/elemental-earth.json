@@ -1,0 +1,5 @@
+{
+  "name": "Plane of earth",
+  "suits": ["earth", "elemental", "underground"],
+  "file": "elemental-earth.score.json"
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Wild magic",
+  "suits": ["sorcerer", "tower", "arcane"],
+  "file": "wild-magic.boss.json"
+}

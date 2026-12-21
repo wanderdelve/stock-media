@@ -1,0 +1,51 @@
+{
+  "name": "Cold wyrm",
+  "description": "A wide three of horns, celesta and pale strings: a dragon of ice in a frozen hall.",
+  "mood": [
+    "cold",
+    "grand",
+    "ancient"
+  ],
+  "suits": [
+    "dragon",
+    "ice",
+    "glacier"
+  ],
+  "instruments": [
+    "slow-strings",
+    "fretless-bass",
+    "pizzicato",
+    "celesta",
+    "flute",
+    "horn",
+    "oohs",
+    "glockenspiel"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 108,
+  "meter": [
+    3,
+    4
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    },
+    {
+      "loop": "phase-3.mid",
+      "bridge": "bridge-3.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "choir-swell": "choir-swell.mid",
+    "shimmer": "shimmer.mid",
+    "timpani-roll": "timpani-roll.mid"
+  }
+}

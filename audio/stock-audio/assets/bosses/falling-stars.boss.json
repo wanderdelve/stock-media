@@ -1,0 +1,52 @@
+{
+  "name": "Falling stars",
+  "description": "Choir, brass and electric piano in a lydian blaze: a star mage, wondrous and deadly.",
+  "mood": [
+    "wondrous",
+    "grand",
+    "arcane"
+  ],
+  "suits": [
+    "sorcerer",
+    "observatory",
+    "sky"
+  ],
+  "instruments": [
+    "halo-pad",
+    "fretless-bass",
+    "electric-piano",
+    "synth-voice",
+    "vibraphone",
+    "brass",
+    "choir",
+    "sweep-pad",
+    "crystal"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 120,
+  "meter": [
+    4,
+    4
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    },
+    {
+      "loop": "phase-3.mid",
+      "bridge": "bridge-3.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "choir-swell": "choir-swell.mid",
+    "shimmer": "shimmer.mid",
+    "timpani-roll": "timpani-roll.mid"
+  }
+}

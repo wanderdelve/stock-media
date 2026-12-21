@@ -1,0 +1,50 @@
+{
+  "name": "Brass soldiers",
+  "description": "A bright mechanical march of brass, marimba and snare: an army of wind-up soldiers.",
+  "mood": [
+    "martial",
+    "mechanical",
+    "bold"
+  ],
+  "suits": [
+    "construct",
+    "clockwork",
+    "army"
+  ],
+  "instruments": [
+    "strings",
+    "pizzicato",
+    "marimba",
+    "harpsichord",
+    "clarinet",
+    "bassoon",
+    "brass",
+    "xylophone"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 120,
+  "meter": [
+    4,
+    4
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    },
+    {
+      "loop": "phase-3.mid",
+      "bridge": "bridge-3.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "brass-stabs": "brass-stabs.mid",
+    "drum-hits": "drum-hits.mid"
+  }
+}

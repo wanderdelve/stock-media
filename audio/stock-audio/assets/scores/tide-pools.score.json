@@ -1,0 +1,84 @@
+{
+  "name": "Tide pools",
+  "description": "Vibraphone and harp in slow ripples with a flute far out on the water, in a bright lydian. Sun on the rocks.",
+  "mood": [
+    "bright",
+    "calm",
+    "open"
+  ],
+  "suits": [
+    "coast",
+    "beach",
+    "shore"
+  ],
+  "instruments": [
+    "vibraphone",
+    "harp",
+    "flute"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "timing": {
+    "silence": [
+      120,
+      240
+    ]
+  },
+  "pieces": [
+    {
+      "file": "tide-pools.mid",
+      "title": "Tide pools",
+      "kind": "explore",
+      "when": "day"
+    },
+    {
+      "file": "enter-1.mid",
+      "title": "Coming in 1",
+      "kind": "enter"
+    },
+    {
+      "file": "enter-2.mid",
+      "title": "Coming in 2",
+      "kind": "enter"
+    },
+    {
+      "file": "enter-3.mid",
+      "title": "Coming in 3",
+      "kind": "enter"
+    },
+    {
+      "file": "quest-done-1.mid",
+      "title": "Quest done 1",
+      "kind": "questDone"
+    },
+    {
+      "file": "quest-done-2.mid",
+      "title": "Quest done 2",
+      "kind": "questDone"
+    },
+    {
+      "file": "quest-done-3.mid",
+      "title": "Quest done 3",
+      "kind": "questDone"
+    },
+    {
+      "file": "level-up-1.mid",
+      "title": "Level up 1",
+      "kind": "levelUp"
+    },
+    {
+      "file": "level-up-2.mid",
+      "title": "Level up 2",
+      "kind": "levelUp"
+    },
+    {
+      "file": "death-1.mid",
+      "title": "Death 1",
+      "kind": "death"
+    },
+    {
+      "file": "death-2.mid",
+      "title": "Death 2",
+      "kind": "death"
+    }
+  ]
+}

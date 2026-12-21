@@ -1,0 +1,5 @@
+{
+  "name": "Lantern town",
+  "suits": ["town", "settlement", "garden"],
+  "file": "lantern-town.score.json"
+}

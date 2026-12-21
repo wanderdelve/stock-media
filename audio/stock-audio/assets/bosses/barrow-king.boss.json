@@ -1,0 +1,49 @@
+{
+  "name": "Barrow king",
+  "description": "Tom drums and low flutes with a held cello: an old king under a mound, angry at the light.",
+  "mood": [
+    "ancient",
+    "grim",
+    "primal"
+  ],
+  "suits": [
+    "undead",
+    "barrow",
+    "hills"
+  ],
+  "instruments": [
+    "slow-strings",
+    "contrabass",
+    "bassoon",
+    "blown-bottle",
+    "trombone",
+    "oohs",
+    "cello"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 96,
+  "meter": [
+    4,
+    4
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    },
+    {
+      "loop": "phase-3.mid",
+      "bridge": "bridge-3.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "gong-wash": "gong-wash.mid",
+    "low-boom": "low-boom.mid"
+  }
+}

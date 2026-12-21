@@ -1,0 +1,5 @@
+{
+  "name": "Fireside inn",
+  "suits": ["inn", "tavern", "settlement"],
+  "file": "fireside-inn.score.json"
+}

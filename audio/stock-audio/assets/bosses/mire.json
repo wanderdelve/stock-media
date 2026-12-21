@@ -1,0 +1,5 @@
+{
+  "name": "Mire",
+  "suits": ["elemental", "swamp", "bog"],
+  "file": "mire.boss.json"
+}

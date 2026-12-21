@@ -1,0 +1,52 @@
+{
+  "name": "Lightning",
+  "description": "A very fast drive of synth brass, electric piano and drums: crackling and close.",
+  "mood": [
+    "electric",
+    "urgent",
+    "violent"
+  ],
+  "suits": [
+    "elemental",
+    "storm",
+    "arcane"
+  ],
+  "instruments": [
+    "halo-pad",
+    "fretless-bass",
+    "electric-piano",
+    "synth-voice",
+    "vibraphone",
+    "synth-brass",
+    "voice-pad",
+    "sweep-pad",
+    "crystal"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 168,
+  "meter": [
+    4,
+    4
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    },
+    {
+      "loop": "phase-3.mid",
+      "bridge": "bridge-3.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "drum-hits": "drum-hits.mid",
+    "shimmer": "shimmer.mid",
+    "cluster-hit": "cluster-hit.mid"
+  }
+}

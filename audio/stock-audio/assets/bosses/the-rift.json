@@ -1,0 +1,5 @@
+{
+  "name": "The rift",
+  "suits": ["void", "portal", "otherworld"],
+  "file": "the-rift.boss.json"
+}

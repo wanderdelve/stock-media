@@ -1,0 +1,46 @@
+{
+  "name": "Rot",
+  "description": "Bassoon and pizzicato oozing over a held cello note: plague in a body that should be dead.",
+  "mood": [
+    "foul",
+    "dread",
+    "slow"
+  ],
+  "suits": [
+    "undead",
+    "plague",
+    "swamp"
+  ],
+  "instruments": [
+    "slow-strings",
+    "contrabass",
+    "pizzicato",
+    "clarinet",
+    "bassoon",
+    "tuba",
+    "cello",
+    "kalimba"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 70,
+  "meter": [
+    4,
+    4
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "cluster-hit": "cluster-hit.mid",
+    "low-boom": "low-boom.mid"
+  }
+}

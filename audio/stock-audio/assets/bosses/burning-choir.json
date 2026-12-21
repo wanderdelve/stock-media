@@ -1,0 +1,5 @@
+{
+  "name": "Burning choir",
+  "suits": ["demon", "cult", "cathedral"],
+  "file": "burning-choir.boss.json"
+}

@@ -1,0 +1,45 @@
+{
+  "name": "Highway",
+  "description": "A fiddle reel over guitar and accordion in dorian: a bandit chief and their crew.",
+  "mood": [
+    "rowdy",
+    "bold",
+    "quick"
+  ],
+  "suits": [
+    "bandit",
+    "road",
+    "camp"
+  ],
+  "instruments": [
+    "accordion",
+    "acoustic-bass",
+    "guitar",
+    "fiddle",
+    "whistle",
+    "strings",
+    "dulcimer"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 140,
+  "meter": [
+    4,
+    4
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "drum-hits": "drum-hits.mid",
+    "string-rise": "string-rise.mid"
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Gears",
+  "suits": ["construct", "clockwork", "workshop"],
+  "file": "gears.boss.json"
+}

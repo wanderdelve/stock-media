@@ -1,0 +1,45 @@
+{
+  "name": "Daggers",
+  "description": "Skittering pizzicato and tremolo, fast and quiet: an assassin in the dark.",
+  "mood": [
+    "sneaky",
+    "urgent",
+    "tense"
+  ],
+  "suits": [
+    "assassin",
+    "thief",
+    "city"
+  ],
+  "instruments": [
+    "tremolo",
+    "contrabass",
+    "cello",
+    "bassoon",
+    "tuba",
+    "oohs",
+    "celesta"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 144,
+  "meter": [
+    4,
+    4
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "string-rise": "string-rise.mid",
+    "cluster-hit": "cluster-hit.mid"
+  }
+}

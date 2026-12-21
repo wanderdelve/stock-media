@@ -1,0 +1,50 @@
+{
+  "name": "Old wood wakes",
+  "description": "Tom drums under english horn and harp in dorian: the forest itself rising to fight.",
+  "mood": [
+    "primal",
+    "ancient",
+    "wild"
+  ],
+  "suits": [
+    "forest",
+    "nature",
+    "guardian"
+  ],
+  "instruments": [
+    "slow-strings",
+    "contrabass",
+    "harp",
+    "english-horn",
+    "horn",
+    "oohs",
+    "cello",
+    "celesta"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 100,
+  "meter": [
+    4,
+    4
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    },
+    {
+      "loop": "phase-3.mid",
+      "bridge": "bridge-3.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "gong-wash": "gong-wash.mid",
+    "choir-swell": "choir-swell.mid"
+  }
+}

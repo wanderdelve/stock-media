@@ -1,0 +1,5 @@
+{
+  "name": "Lantern ghosts",
+  "suits": ["ghost", "east", "festival"],
+  "file": "lantern-ghosts.boss.json"
+}

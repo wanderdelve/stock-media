@@ -1,0 +1,5 @@
+{
+  "name": "Dry country",
+  "suits": ["desert", "badlands", "steppe"],
+  "file": "dry-country.score.json"
+}

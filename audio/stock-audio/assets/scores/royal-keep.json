@@ -1,0 +1,5 @@
+{
+  "name": "Royal keep",
+  "suits": ["castle", "keep", "court"],
+  "file": "royal-keep.score.json"
+}

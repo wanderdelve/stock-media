@@ -1,0 +1,5 @@
+{
+  "name": "Cult",
+  "suits": ["cult", "temple", "dungeon"],
+  "file": "cult.boss.json"
+}

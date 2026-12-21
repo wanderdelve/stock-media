@@ -1,0 +1,5 @@
+{
+  "name": "Market town",
+  "suits": ["town", "market", "settlement"],
+  "file": "market-town.score.json"
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Bad reaction",
+  "suits": ["alchemist", "workshop", "construct"],
+  "file": "bad-reaction.boss.json"
+}

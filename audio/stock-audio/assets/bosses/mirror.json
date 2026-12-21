@@ -1,0 +1,5 @@
+{
+  "name": "Mirror",
+  "suits": ["mirror", "fae", "arcane"],
+  "file": "mirror.boss.json"
+}

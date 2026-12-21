@@ -1,0 +1,5 @@
+{
+  "name": "Den of teeth",
+  "suits": ["beast", "lair", "jungle"],
+  "file": "den-of-teeth.boss.json"
+}

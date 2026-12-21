@@ -1,0 +1,5 @@
+{
+  "name": "Cold wyrm",
+  "suits": ["dragon", "ice", "glacier"],
+  "file": "cold-wyrm.boss.json"
+}

@@ -1,0 +1,50 @@
+{
+  "name": "Rider in the fog",
+  "description": "A galloping six of tremolo and violin in harmonic minor: a dark rider coming out of fog.",
+  "mood": [
+    "eerie",
+    "urgent",
+    "chase"
+  ],
+  "suits": [
+    "undead",
+    "ghost",
+    "road",
+    "forest"
+  ],
+  "instruments": [
+    "tremolo",
+    "cello",
+    "music-box",
+    "violin",
+    "viola",
+    "strings",
+    "voice-pad"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 140,
+  "meter": [
+    6,
+    8
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    },
+    {
+      "loop": "phase-3.mid",
+      "bridge": "bridge-3.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "string-rise": "string-rise.mid",
+    "bell-toll": "bell-toll.mid"
+  }
+}

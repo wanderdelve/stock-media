@@ -1,0 +1,5 @@
+{
+  "name": "Crystal golem",
+  "suits": ["golem", "crystal", "cave"],
+  "file": "crystal-golem.boss.json"
+}

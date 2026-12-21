@@ -1,0 +1,50 @@
+{
+  "name": "From the pit",
+  "description": "A hammering drive of brass, tuba and choir in phrygian: something climbing out of fire.",
+  "mood": [
+    "infernal",
+    "urgent",
+    "violent"
+  ],
+  "suits": [
+    "demon",
+    "fire",
+    "abyss"
+  ],
+  "instruments": [
+    "brass",
+    "tuba",
+    "marimba",
+    "trumpet",
+    "horn",
+    "trombone",
+    "choir"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 150,
+  "meter": [
+    4,
+    4
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    },
+    {
+      "loop": "phase-3.mid",
+      "bridge": "bridge-3.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "brass-stabs": "brass-stabs.mid",
+    "choir-swell": "choir-swell.mid",
+    "drum-hits": "drum-hits.mid"
+  }
+}

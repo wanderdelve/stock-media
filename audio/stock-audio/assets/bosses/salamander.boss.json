@@ -1,0 +1,45 @@
+{
+  "name": "Salamander",
+  "description": "Marimba and trumpets in a quick phrygian dominant hunt: a fire lizard darting in the lava.",
+  "mood": [
+    "fiery",
+    "quick",
+    "wild"
+  ],
+  "suits": [
+    "fire",
+    "beast",
+    "volcano"
+  ],
+  "instruments": [
+    "brass",
+    "tuba",
+    "marimba",
+    "trumpet",
+    "horn",
+    "trombone",
+    "choir"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 146,
+  "meter": [
+    4,
+    4
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "drum-hits": "drum-hits.mid",
+    "brass-stabs": "brass-stabs.mid"
+  }
+}

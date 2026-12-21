@@ -1,0 +1,5 @@
+{
+  "name": "Fallen champion",
+  "suits": ["knight", "corrupted", "castle"],
+  "file": "fallen-champion.boss.json"
+}

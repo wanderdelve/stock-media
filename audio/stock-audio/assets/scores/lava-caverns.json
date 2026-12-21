@@ -1,0 +1,5 @@
+{
+  "name": "Lava caverns",
+  "suits": ["volcano", "cave", "fire"],
+  "file": "lava-caverns.score.json"
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Elder scales",
+  "suits": ["dragon", "ancient", "lair"],
+  "file": "elder-scales.boss.json"
+}

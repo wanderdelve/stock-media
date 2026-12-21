@@ -1,0 +1,5 @@
+{
+  "name": "Harbor watch",
+  "suits": ["harbor", "coast", "town", "siege"],
+  "file": "harbor-watch.score.json"
+}

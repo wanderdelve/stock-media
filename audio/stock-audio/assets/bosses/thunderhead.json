@@ -1,0 +1,5 @@
+{
+  "name": "Thunderhead",
+  "suits": ["giant", "storm", "sky", "mountain"],
+  "file": "thunderhead.boss.json"
+}

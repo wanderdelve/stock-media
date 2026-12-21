@@ -1,0 +1,5 @@
+{
+  "name": "Hive",
+  "suits": ["insect", "hive", "swamp", "cave"],
+  "file": "hive.boss.json"
+}

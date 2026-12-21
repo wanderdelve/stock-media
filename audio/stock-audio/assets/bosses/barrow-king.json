@@ -1,0 +1,5 @@
+{
+  "name": "Barrow king",
+  "suits": ["undead", "barrow", "hills"],
+  "file": "barrow-king.boss.json"
+}

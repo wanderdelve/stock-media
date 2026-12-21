@@ -1,0 +1,5 @@
+{
+  "name": "Warchief",
+  "suits": ["savage", "orc", "camp"],
+  "file": "warchief.boss.json"
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Arena",
+  "suits": ["arena", "champion", "city"],
+  "file": "arena.boss.json"
+}

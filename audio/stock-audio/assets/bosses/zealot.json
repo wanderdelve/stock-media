@@ -1,0 +1,5 @@
+{
+  "name": "Zealot",
+  "suits": ["cult", "temple", "inquisitor"],
+  "file": "zealot.boss.json"
+}

@@ -1,0 +1,51 @@
+{
+  "name": "Sun guardian",
+  "description": "A bright lydian of trumpet, choir and glockenspiel: a guardian of light, testing you.",
+  "mood": [
+    "heroic",
+    "bright",
+    "holy"
+  ],
+  "suits": [
+    "guardian",
+    "temple",
+    "celestial"
+  ],
+  "instruments": [
+    "strings",
+    "contrabass",
+    "cello",
+    "trumpet",
+    "horn",
+    "brass",
+    "choir",
+    "glockenspiel"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 116,
+  "meter": [
+    4,
+    4
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    },
+    {
+      "loop": "phase-3.mid",
+      "bridge": "bridge-3.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "choir-swell": "choir-swell.mid",
+    "brass-stabs": "brass-stabs.mid",
+    "shimmer": "shimmer.mid"
+  }
+}

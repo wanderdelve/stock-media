@@ -1,0 +1,47 @@
+{
+  "name": "Scarecrow",
+  "description": "A crooked harmonic waltz of pizzicato, bassoon and music box: the field's guardian, awake at harvest.",
+  "mood": [
+    "creepy",
+    "crooked",
+    "playful"
+  ],
+  "suits": [
+    "farm",
+    "construct",
+    "haunted"
+  ],
+  "instruments": [
+    "slow-strings",
+    "contrabass",
+    "pizzicato",
+    "clarinet",
+    "bassoon",
+    "tuba",
+    "cello",
+    "kalimba",
+    "music-box"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 126,
+  "meter": [
+    3,
+    4
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "string-rise": "string-rise.mid",
+    "cluster-hit": "cluster-hit.mid"
+  }
+}

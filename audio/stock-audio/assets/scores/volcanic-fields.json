@@ -1,0 +1,5 @@
+{
+  "name": "Volcanic fields",
+  "suits": ["volcano", "badlands", "fire"],
+  "file": "volcanic-fields.score.json"
+}

@@ -1,0 +1,51 @@
+{
+  "name": "Raised",
+  "description": "Driving cellos and brass in harmonic minor under a choir: a necromancer and what they raise.",
+  "mood": [
+    "urgent",
+    "dark",
+    "relentless"
+  ],
+  "suits": [
+    "undead",
+    "necromancer",
+    "crypt"
+  ],
+  "instruments": [
+    "tremolo",
+    "contrabass",
+    "cello",
+    "bassoon",
+    "tuba",
+    "choir",
+    "church-organ",
+    "celesta"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 138,
+  "meter": [
+    4,
+    4
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    },
+    {
+      "loop": "phase-3.mid",
+      "bridge": "bridge-3.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "choir-swell": "choir-swell.mid",
+    "brass-stabs": "brass-stabs.mid",
+    "cluster-hit": "cluster-hit.mid"
+  }
+}

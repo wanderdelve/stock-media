@@ -1,0 +1,46 @@
+{
+  "name": "Goblin king",
+  "description": "Fast skittering woodblocks, xylophone and bassoon: small, nasty and in charge.",
+  "mood": [
+    "quirky",
+    "frantic",
+    "sneaky"
+  ],
+  "suits": [
+    "goblin",
+    "warrens",
+    "savage"
+  ],
+  "instruments": [
+    "strings",
+    "pizzicato",
+    "marimba",
+    "harpsichord",
+    "clarinet",
+    "bassoon",
+    "brass",
+    "woodblock"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 156,
+  "meter": [
+    4,
+    4
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "drum-hits": "drum-hits.mid",
+    "cluster-hit": "cluster-hit.mid"
+  }
+}

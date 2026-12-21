@@ -1,0 +1,5 @@
+{
+  "name": "Low quarter",
+  "suits": ["city", "slums", "settlement"],
+  "file": "low-quarter.score.json"
+}

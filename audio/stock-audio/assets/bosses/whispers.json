@@ -1,0 +1,5 @@
+{
+  "name": "Whispers",
+  "suits": ["void", "aberration", "otherworld"],
+  "file": "whispers.boss.json"
+}

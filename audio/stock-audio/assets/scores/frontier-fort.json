@@ -1,0 +1,5 @@
+{
+  "name": "Frontier fort",
+  "suits": ["fort", "frontier", "camp"],
+  "file": "frontier-fort.score.json"
+}

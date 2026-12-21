@@ -1,0 +1,5 @@
+{
+  "name": "Smugglers' cove",
+  "suits": ["cove", "coast", "bandits"],
+  "file": "smugglers-cove.score.json"
+}

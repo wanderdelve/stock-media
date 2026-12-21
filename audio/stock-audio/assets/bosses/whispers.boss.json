@@ -1,0 +1,50 @@
+{
+  "name": "Whispers",
+  "description": "Bowed pads and a synth voice in a slow seven: something from outside, speaking.",
+  "mood": [
+    "alien",
+    "dread",
+    "unsettling"
+  ],
+  "suits": [
+    "void",
+    "aberration",
+    "otherworld"
+  ],
+  "instruments": [
+    "bowed-pad",
+    "contrabass",
+    "celesta",
+    "synth-voice",
+    "tuba",
+    "voice-pad",
+    "sweep-pad",
+    "echoes"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 72,
+  "meter": [
+    7,
+    4
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    },
+    {
+      "loop": "phase-3.mid",
+      "bridge": "bridge-3.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "cluster-hit": "cluster-hit.mid",
+    "shimmer": "shimmer.mid"
+  }
+}

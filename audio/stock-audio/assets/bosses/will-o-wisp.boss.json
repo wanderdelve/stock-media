@@ -1,0 +1,50 @@
+{
+  "name": "Will-o'-wisp",
+  "description": "Pizzicato and clarinet whirling in five over a cello drone: lights in the bog that lead you in.",
+  "mood": [
+    "eerie",
+    "magical",
+    "tricky"
+  ],
+  "suits": [
+    "swamp",
+    "fae",
+    "ghost"
+  ],
+  "instruments": [
+    "slow-strings",
+    "contrabass",
+    "pizzicato",
+    "clarinet",
+    "bassoon",
+    "tuba",
+    "cello",
+    "kalimba"
+  ],
+  "soundfont": "stock-soundfonts:orchestral",
+  "tempo": 112,
+  "meter": [
+    5,
+    4
+  ],
+  "intro": "intro.mid",
+  "phases": [
+    {
+      "loop": "phase-1.mid"
+    },
+    {
+      "loop": "phase-2.mid",
+      "bridge": "bridge-2.mid"
+    },
+    {
+      "loop": "phase-3.mid",
+      "bridge": "bridge-3.mid"
+    }
+  ],
+  "victory": "victory.mid",
+  "wipe": "wipe.mid",
+  "cues": {
+    "shimmer": "shimmer.mid",
+    "cluster-hit": "cluster-hit.mid"
+  }
+}
