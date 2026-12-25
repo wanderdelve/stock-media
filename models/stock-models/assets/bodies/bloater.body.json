@@ -1,0 +1,57 @@
+{
+ "skeleton": "revenant",
+ "scale": 1,
+ "reach": 3,
+ "shape": {
+  "kind": "bloater"
+ },
+ "look": {
+  "height": [
+   4.6,
+   4.6
+  ],
+  "build": [
+   0.4,
+   0.6
+  ]
+ },
+ "patterns": {
+  "standard": {
+   "colors": {},
+   "areas": {
+    "eyeWhites": "eyeWhites",
+    "dark": "dark",
+    "teeth": "teeth",
+    "mouth": "mouth",
+    "eyes": "eyes",
+    "hide": "hide"
+   }
+  }
+ },
+ "colorations": [
+  {
+   "name": "bile",
+   "pattern": "standard",
+   "colors": {
+    "eyeWhites": "#ede6d1",
+    "dark": "#140e0c",
+    "teeth": "#d8cfb4",
+    "hide": "#7a8a5a",
+    "mouth": "#4a3a30",
+    "eyes": "#c0ff40"
+   }
+  },
+  {
+   "name": "bruise",
+   "pattern": "standard",
+   "colors": {
+    "eyeWhites": "#ede6d1",
+    "dark": "#140e0c",
+    "teeth": "#d8cfb4",
+    "hide": "#7a6a80",
+    "mouth": "#3a3040",
+    "eyes": "#ffe080"
+   }
+  }
+ ]
+}

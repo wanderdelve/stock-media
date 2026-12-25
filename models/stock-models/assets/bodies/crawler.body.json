@@ -1,0 +1,57 @@
+{
+ "skeleton": "revenant",
+ "scale": 1,
+ "reach": 3,
+ "shape": {
+  "kind": "crawler"
+ },
+ "look": {
+  "height": [
+   2.1,
+   2.1
+  ],
+  "build": [
+   0.4,
+   0.6
+  ]
+ },
+ "patterns": {
+  "standard": {
+   "colors": {},
+   "areas": {
+    "eyeWhites": "eyeWhites",
+    "dark": "dark",
+    "teeth": "teeth",
+    "mouth": "mouth",
+    "eyes": "eyes",
+    "hide": "hide"
+   }
+  }
+ },
+ "colorations": [
+  {
+   "name": "grave",
+   "pattern": "standard",
+   "colors": {
+    "eyeWhites": "#ede6d1",
+    "dark": "#140e0c",
+    "teeth": "#d8cfb4",
+    "hide": "#8a9480",
+    "mouth": "#4a4a3a",
+    "eyes": "#a0ff80"
+   }
+  },
+  {
+   "name": "ash",
+   "pattern": "standard",
+   "colors": {
+    "eyeWhites": "#ede6d1",
+    "dark": "#140e0c",
+    "teeth": "#d8cfb4",
+    "hide": "#9a9a98",
+    "mouth": "#3a3434",
+    "eyes": "#ffd060"
+   }
+  }
+ ]
+}

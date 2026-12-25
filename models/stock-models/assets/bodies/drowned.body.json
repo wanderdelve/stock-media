@@ -1,0 +1,67 @@
+{
+ "skeleton": "humanoid",
+ "scale": 1.0,
+ "reach": 4.4,
+ "look": {
+  "build": [
+   0.35,
+   0.6
+  ],
+  "flesh": "drowned",
+  "gait": "shamble",
+  "unarmed": "claw",
+  "hair": "bald",
+  "expression": [
+   "frown",
+   "neutral"
+  ],
+  "colors": {
+   "primary": [
+    "#3a4a5a",
+    "#4a5040"
+   ],
+   "secondary": [
+    "#2a3038",
+    "#383a30"
+   ]
+  },
+  "loadouts": [
+   {
+    "weight": 3
+   },
+   {
+    "weapon": "axe",
+    "weaponStyle": "crude"
+   }
+  ]
+ },
+ "patterns": {
+  "standard": {
+   "areas": {
+    "skin": "skin",
+    "hair": "hair",
+    "eyes": "eyes"
+   }
+  }
+ },
+ "colorations": [
+  {
+   "name": "drowned 1",
+   "pattern": "standard",
+   "colors": {
+    "skin": "#7a9a90",
+    "hair": "#2f4a28",
+    "eyes": "#a0f0e0"
+   }
+  },
+  {
+   "name": "drowned 2",
+   "pattern": "standard",
+   "colors": {
+    "skin": "#8aa0a8",
+    "hair": "#3a4a20",
+    "eyes": "#d0ffff"
+   }
+  }
+ ]
+}

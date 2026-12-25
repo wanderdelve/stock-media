@@ -1,0 +1,57 @@
+{
+ "skeleton": "revenant",
+ "scale": 1,
+ "reach": 5,
+ "shape": {
+  "kind": "ossuary"
+ },
+ "look": {
+  "height": [
+   8.0,
+   8.0
+  ],
+  "build": [
+   0.4,
+   0.6
+  ]
+ },
+ "patterns": {
+  "standard": {
+   "colors": {},
+   "areas": {
+    "eyeWhites": "eyeWhites",
+    "dark": "dark",
+    "teeth": "teeth",
+    "mouth": "mouth",
+    "eyes": "eyes",
+    "hide": "hide"
+   }
+  }
+ },
+ "colorations": [
+  {
+   "name": "old bone",
+   "pattern": "standard",
+   "colors": {
+    "eyeWhites": "#ede6d1",
+    "dark": "#140e0c",
+    "teeth": "#cfc6a8",
+    "hide": "#8a8070",
+    "mouth": "#4a3a30",
+    "eyes": "#a0ff80"
+   }
+  },
+  {
+   "name": "charnel",
+   "pattern": "standard",
+   "colors": {
+    "eyeWhites": "#ede6d1",
+    "dark": "#140e0c",
+    "teeth": "#b8a888",
+    "hide": "#7a6a58",
+    "mouth": "#3a2a20",
+    "eyes": "#ff7040"
+   }
+  }
+ ]
+}

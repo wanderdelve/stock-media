@@ -1,0 +1,67 @@
+{
+ "skeleton": "humanoid",
+ "scale": 1.0,
+ "reach": 4.4,
+ "look": {
+  "build": [
+   0.15,
+   0.3
+  ],
+  "flesh": "shadow",
+  "lower": "vortex",
+  "unarmed": "claw",
+  "hair": "bald",
+  "colors": {
+   "primary": [
+    "#24242c",
+    "#1e2420"
+   ]
+  },
+  "armor": {
+   "chest": {
+    "type": "cloth",
+    "style": "tattered",
+    "colors": [
+     "#24242c",
+     "#1a1a20"
+    ]
+   },
+   "hands": {
+    "type": "cloth",
+    "colors": [
+     "#24242c",
+     "#1a1a20"
+    ]
+   }
+  }
+ },
+ "patterns": {
+  "standard": {
+   "areas": {
+    "skin": "skin",
+    "hair": "hair",
+    "eyes": "eyes"
+   }
+  }
+ },
+ "colorations": [
+  {
+   "name": "green flame",
+   "pattern": "standard",
+   "colors": {
+    "skin": "#141418",
+    "hair": "#141418",
+    "eyes": "#60ff90"
+   }
+  },
+  {
+   "name": "cold light",
+   "pattern": "standard",
+   "colors": {
+    "skin": "#141418",
+    "hair": "#141418",
+    "eyes": "#90c0ff"
+   }
+  }
+ ]
+}

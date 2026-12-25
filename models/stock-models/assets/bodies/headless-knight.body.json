@@ -1,0 +1,66 @@
+{
+ "skeleton": "humanoid",
+ "scale": 1.0,
+ "reach": 4.4,
+ "look": {
+  "build": [
+   0.5,
+   0.7
+  ],
+  "flesh": "rotting",
+  "headless": true,
+  "unarmed": "punch",
+  "hair": [
+   "short",
+   "long"
+  ],
+  "expression": "frown",
+  "weapon": "sword",
+  "weaponStyle": "crude",
+  "armor": {
+   "chest": {
+    "type": "plate",
+    "style": "tattered"
+   },
+   "legs": {
+    "type": "plate",
+    "style": "tattered"
+   },
+   "feet": {
+    "type": "plate"
+   },
+   "hands": {
+    "type": "plate"
+   }
+  }
+ },
+ "patterns": {
+  "standard": {
+   "areas": {
+    "skin": "skin",
+    "hair": "hair",
+    "eyes": "eyes"
+   }
+  }
+ },
+ "colorations": [
+  {
+   "name": "pale",
+   "pattern": "standard",
+   "colors": {
+    "skin": "#8a9088",
+    "hair": "#2a2420",
+    "eyes": "#e0e0a0"
+   }
+  },
+  {
+   "name": "grey",
+   "pattern": "standard",
+   "colors": {
+    "skin": "#7a7a80",
+    "hair": "#4a4440",
+    "eyes": "#c0ff60"
+   }
+  }
+ ]
+}

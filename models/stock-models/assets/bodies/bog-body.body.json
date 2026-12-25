@@ -1,0 +1,62 @@
+{
+ "skeleton": "humanoid",
+ "scale": 1.0,
+ "reach": 4.4,
+ "look": {
+  "build": [
+   0.15,
+   0.35
+  ],
+  "limbs": [
+   0.15,
+   0.3
+  ],
+  "flesh": "bog",
+  "gait": "shamble",
+  "unarmed": "claw",
+  "hair": [
+   "long",
+   "short"
+  ],
+  "expression": "neutral",
+  "colors": {
+   "primary": [
+    "#4a3a28",
+    "#3a3020"
+   ],
+   "secondary": [
+    "#3a3020",
+    "#2a2418"
+   ]
+  }
+ },
+ "patterns": {
+  "standard": {
+   "areas": {
+    "skin": "skin",
+    "hair": "hair",
+    "eyes": "eyes"
+   }
+  }
+ },
+ "colorations": [
+  {
+   "name": "peat",
+   "pattern": "standard",
+   "colors": {
+    "skin": "#5a3a22",
+    "hair": "#a0401c",
+    "eyes": "#e0c060"
+   }
+  },
+  {
+   "name": "tannin",
+   "pattern": "standard",
+   "colors": {
+    "skin": "#4a3020",
+    "hair": "#7a2a14",
+    "eyes": "#f0e080"
+   }
+  }
+ ]
+}
