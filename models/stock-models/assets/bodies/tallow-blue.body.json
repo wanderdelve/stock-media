@@ -1,0 +1,47 @@
+{
+ "skeleton": "ite",
+ "scale": 1,
+ "reach": 3,
+ "shape": {
+  "kind": "candle",
+  "element": "flame",
+  "glow": true
+ },
+ "look": {
+  "height": [
+   5.5,
+   5.5
+  ],
+  "build": [
+   0.5,
+   0.5
+  ]
+ },
+ "patterns": {
+  "standard": {
+   "colors": {},
+   "areas": {
+    "eyeWhites": "eyeWhites",
+    "dark": "dark",
+    "teeth": "teeth",
+    "mouth": "mouth",
+    "eyes": "eyes",
+    "hide": "hide"
+   }
+  }
+ },
+ "colorations": [
+  {
+   "name": "plain",
+   "pattern": "standard",
+   "colors": {
+    "eyeWhites": "#ede6d1",
+    "dark": "#0a0a20",
+    "teeth": "#3a3a4a",
+    "mouth": "#4080ff",
+    "eyes": "#d0e8ff",
+    "hide": "#808080"
+   }
+  }
+ ]
+}

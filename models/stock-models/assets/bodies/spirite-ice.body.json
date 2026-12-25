@@ -1,0 +1,47 @@
+{
+ "skeleton": "ite",
+ "scale": 1,
+ "reach": 3,
+ "shape": {
+  "kind": "spout",
+  "element": "liquid",
+  "glow": false
+ },
+ "look": {
+  "height": [
+   7,
+   7
+  ],
+  "build": [
+   0.5,
+   0.5
+  ]
+ },
+ "patterns": {
+  "standard": {
+   "colors": {},
+   "areas": {
+    "eyeWhites": "eyeWhites",
+    "dark": "dark",
+    "teeth": "teeth",
+    "mouth": "mouth",
+    "eyes": "eyes",
+    "hide": "hide"
+   }
+  }
+ },
+ "colorations": [
+  {
+   "name": "plain",
+   "pattern": "standard",
+   "colors": {
+    "eyeWhites": "#ede6d1",
+    "dark": "#2a4a6a",
+    "teeth": "#ffffff",
+    "mouth": "#808080",
+    "eyes": "#40c0ff",
+    "hide": "#c0e8f8"
+   }
+  }
+ ]
+}

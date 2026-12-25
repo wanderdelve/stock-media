@@ -1,0 +1,45 @@
+{
+ "skeleton": "ite",
+ "scale": 1,
+ "reach": 3,
+ "shape": {
+  "kind": "spider"
+ },
+ "look": {
+  "height": [
+   3.6,
+   3.6
+  ],
+  "build": [
+   0.5,
+   0.5
+  ]
+ },
+ "patterns": {
+  "standard": {
+   "colors": {},
+   "areas": {
+    "eyeWhites": "eyeWhites",
+    "dark": "dark",
+    "teeth": "teeth",
+    "mouth": "mouth",
+    "eyes": "eyes",
+    "hide": "hide"
+   }
+  }
+ },
+ "colorations": [
+  {
+   "name": "plain",
+   "pattern": "standard",
+   "colors": {
+    "eyeWhites": "#ede6d1",
+    "dark": "#1a1a2a",
+    "teeth": "#ebe6cc",
+    "mouth": "#a0e0ff",
+    "eyes": "#c0f0ff",
+    "hide": "#5a5560"
+   }
+  }
+ ]
+}

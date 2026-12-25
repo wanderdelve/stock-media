@@ -1,0 +1,45 @@
+{
+ "skeleton": "ite",
+ "scale": 1,
+ "reach": 3,
+ "shape": {
+  "kind": "cairn"
+ },
+ "look": {
+  "height": [
+   6,
+   6
+  ],
+  "build": [
+   0.5,
+   0.5
+  ]
+ },
+ "patterns": {
+  "standard": {
+   "colors": {},
+   "areas": {
+    "eyeWhites": "eyeWhites",
+    "dark": "dark",
+    "teeth": "teeth",
+    "mouth": "mouth",
+    "eyes": "eyes",
+    "hide": "hide"
+   }
+  }
+ },
+ "colorations": [
+  {
+   "name": "plain",
+   "pattern": "standard",
+   "colors": {
+    "eyeWhites": "#ede6d1",
+    "dark": "#14100c",
+    "teeth": "#ebe6cc",
+    "mouth": "#5a7a3a",
+    "eyes": "#60e0ff",
+    "hide": "#7a6a5a"
+   }
+  }
+ ]
+}

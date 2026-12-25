@@ -1,0 +1,74 @@
+{
+ "skeleton": "shaug",
+ "scale": 1,
+ "reach": 3,
+ "shape": {
+  "kind": "puppet"
+ },
+ "look": {
+  "height": [
+   11,
+   11
+  ],
+  "build": [
+   0.5,
+   0.5
+  ]
+ },
+ "patterns": {
+  "standard": {
+   "colors": {
+    "eyeWhites": "#ede6d1",
+    "dark": "#120a10",
+    "teeth": "#ebe6cc"
+   },
+   "areas": {
+    "hide": "hide",
+    "mouth": "mouth",
+    "eyes": "eyes",
+    "eyeWhites": "eyeWhites",
+    "dark": "dark",
+    "teeth": "teeth"
+   }
+  }
+ },
+ "colorations": [
+  {
+   "name": "abyss",
+   "pattern": "standard",
+   "weight": 2,
+   "colors": {
+    "hide": "#6a4a78",
+    "mouth": "#a0304a",
+    "eyes": "#ff8a20"
+   }
+  },
+  {
+   "name": "ember",
+   "pattern": "standard",
+   "colors": {
+    "hide": "#8a3a2a",
+    "mouth": "#c84a50",
+    "eyes": "#ffe040"
+   }
+  },
+  {
+   "name": "bile",
+   "pattern": "standard",
+   "colors": {
+    "hide": "#5a6a3a",
+    "mouth": "#7a2a4a",
+    "eyes": "#c0ff40"
+   }
+  },
+  {
+   "name": "pallid",
+   "pattern": "standard",
+   "colors": {
+    "hide": "#c8b8b0",
+    "mouth": "#8a3040",
+    "eyes": "#ff3030"
+   }
+  }
+ ]
+}
