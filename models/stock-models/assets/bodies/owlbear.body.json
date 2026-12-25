@@ -6,11 +6,17 @@
     "H": 2.6,
     "L": 2.5,
     "w": 0.45,
-    "neck": [0.15, 0.7],
+    "neck": [
+      0.15,
+      0.7
+    ],
     "head": 1.6,
     "muzzle": 0.3,
     "pitch": 0.1,
-    "girth": [1.5, 1.45],
+    "girth": [
+      1.5,
+      1.45
+    ],
     "neckGirth": 1.8,
     "limb": 2,
     "hump": 0.2,
@@ -21,7 +27,10 @@
     "feathered": true
   },
   "look": {
-    "build": [0.5, 0.8]
+    "build": [
+      0.5,
+      0.8
+    ]
   },
   "patterns": {
     "standard": {
@@ -44,7 +53,12 @@
         "nose": "nose",
         "ears": "back",
         "beak": "bare",
-        "head": "back"
+        "head": "back",
+        "disc": "disc",
+        "rim": {
+          "color": "coat",
+          "tone": 0.6
+        }
       }
     }
   },
@@ -58,7 +72,8 @@
         "back": "#8a7050",
         "belly": "#8a6849",
         "bare": "#d8b850",
-        "eyes": "#f0c020"
+        "eyes": "#f0c020",
+        "disc": "#b7a493"
       }
     },
     {
@@ -70,7 +85,8 @@
         "back": "#5a4a3a",
         "belly": "#9f8a68",
         "bare": "#d8b850",
-        "eyes": "#f0c020"
+        "eyes": "#f0c020",
+        "disc": "#c3b7a4"
       }
     },
     {
@@ -81,7 +97,8 @@
         "back": "#f0ece4",
         "belly": "#d0c8b8",
         "bare": "#d8b850",
-        "eyes": "#f0c020"
+        "eyes": "#f0c020",
+        "disc": "#ded9d0"
       }
     }
   ]

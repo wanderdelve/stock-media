@@ -1,0 +1,94 @@
+{
+  "skeleton": "crawler",
+  "scale": 1.2,
+  "reach": 3.4,
+  "shape": {
+    "kind": "spider",
+    "y": 1.5,
+    "legs": [
+      [
+        65,
+        0.55
+      ],
+      [
+        25,
+        0.25
+      ],
+      [
+        -15,
+        -0.05
+      ],
+      [
+        -50,
+        -0.3
+      ]
+    ],
+    "hipOut": 0.4,
+    "reach": 3.8,
+    "rise": 1.8,
+    "thick": 0.4,
+    "front": 0.8,
+    "abdomen": 0.8,
+    "long": 0.9,
+    "eyes": 0.35
+  },
+  "look": {
+    "build": [
+      0.4,
+      0.8
+    ],
+    "limbs": [
+      0.3,
+      0.6
+    ]
+  },
+  "patterns": {
+    "standard": {
+      "colors": {
+        "dark": "#120f0f",
+        "wings": "#d1dbe6"
+      },
+      "areas": {
+        "carapace": "carapace",
+        "markings": "markings",
+        "claws": "claws",
+        "eyes": "eyes",
+        "dark": "dark",
+        "wings": "wings"
+      }
+    }
+  },
+  "colorations": [
+    {
+      "name": "pale",
+      "pattern": "standard",
+      "colors": {
+        "carapace": "#c4bcac",
+        "markings": "#9a9080",
+        "claws": "#7a7060",
+        "eyes": "#e8e0d0"
+      },
+      "weight": 2
+    },
+    {
+      "name": "ghost",
+      "pattern": "standard",
+      "colors": {
+        "carapace": "#a8b4bc",
+        "markings": "#8494a0",
+        "claws": "#6a7884",
+        "eyes": "#e0f0ff"
+      }
+    },
+    {
+      "name": "bone",
+      "pattern": "standard",
+      "colors": {
+        "carapace": "#d8ccb0",
+        "markings": "#b0a080",
+        "claws": "#8a7a5a",
+        "eyes": "#f0e0c0"
+      }
+    }
+  ]
+}

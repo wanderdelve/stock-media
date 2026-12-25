@@ -17,8 +17,14 @@
     "feathered": true
   },
   "look": {
-    "build": [0.5, 0.9],
-    "head": [0.6, 0.9]
+    "build": [
+      0.5,
+      0.9
+    ],
+    "head": [
+      0.6,
+      0.9
+    ]
   },
   "patterns": {
     "standard": {
@@ -32,7 +38,12 @@
         "beak": "beak",
         "eyes": "eyes",
         "dark": "dark",
-        "comb": "comb"
+        "comb": "comb",
+        "disc": "disc",
+        "rim": {
+          "color": "plumage",
+          "tone": 0.6
+        }
       }
     },
     "speckled": {
@@ -64,7 +75,12 @@
         "beak": "beak",
         "eyes": "eyes",
         "dark": "dark",
-        "comb": "comb"
+        "comb": "comb",
+        "disc": "disc",
+        "rim": {
+          "color": "plumage",
+          "tone": 0.6
+        }
       }
     }
   },
@@ -77,7 +93,8 @@
         "plumage": "#7a5a3a",
         "belly": "#d8c8a8",
         "beak": "#3a3028",
-        "eyes": "#f0b020"
+        "eyes": "#f0b020",
+        "disc": "#e2d9c8"
       }
     },
     {
@@ -88,7 +105,8 @@
         "plumage": "#c8a070",
         "belly": "#f0e8d8",
         "beak": "#d8c8b0",
-        "eyes": "#101010"
+        "eyes": "#101010",
+        "disc": "#efebe2"
       }
     },
     {
@@ -98,7 +116,8 @@
         "plumage": "#8a7a6a",
         "belly": "#c8c0b4",
         "beak": "#504030",
-        "eyes": "#e08010"
+        "eyes": "#e08010",
+        "disc": "#d9d5ce"
       }
     },
     {
@@ -109,7 +128,8 @@
         "belly": "#f0ece4",
         "speck": "#2a2624",
         "beak": "#3a3028",
-        "eyes": "#f0c020"
+        "eyes": "#f0c020",
+        "disc": "#efede9"
       }
     }
   ]

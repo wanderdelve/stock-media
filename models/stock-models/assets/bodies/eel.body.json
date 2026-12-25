@@ -11,7 +11,10 @@
     "fin": true
   },
   "look": {
-    "build": [0.4, 0.7]
+    "build": [
+      0.4,
+      0.7
+    ]
   },
   "patterns": {
     "standard": {
@@ -20,7 +23,18 @@
         "teeth": "#ebe0c2"
       },
       "areas": {
-        "scales": "scales",
+        "scales": {
+          "color": "scales",
+          "marks": [
+            {
+              "kind": "patches",
+              "style": "mottled",
+              "color": "speck",
+              "amount": 0.6,
+              "size": 0.07
+            }
+          ]
+        },
         "belly": "belly",
         "markings": "markings",
         "eyes": "eyes",
@@ -40,8 +54,8 @@
             {
               "kind": "spots",
               "color": "spot",
-              "amount": 0.35,
-              "size": 0.025
+              "amount": 0.45,
+              "size": 0.06
             }
           ]
         },
@@ -62,7 +76,8 @@
         "scales": "#3a4a3a",
         "belly": "#a0a070",
         "markings": "#2a3428",
-        "eyes": "#e0c040"
+        "eyes": "#e0c040",
+        "speck": "#1c261c"
       }
     },
     {
@@ -83,7 +98,8 @@
         "scales": "#2a3a4a",
         "belly": "#c08040",
         "markings": "#2a3428",
-        "eyes": "#e0c040"
+        "eyes": "#e0c040",
+        "speck": "#1b2530"
       }
     }
   ]

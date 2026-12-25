@@ -11,7 +11,10 @@
     "maw": true
   },
   "look": {
-    "build": [0.4, 0.7]
+    "build": [
+      0.4,
+      0.7
+    ]
   },
   "patterns": {
     "standard": {
@@ -20,8 +23,28 @@
         "teeth": "#ebe0c2"
       },
       "areas": {
-        "scales": "scales",
-        "belly": "belly",
+        "scales": {
+          "color": "scales",
+          "marks": [
+            {
+              "kind": "spots",
+              "color": "speck",
+              "amount": 0.55,
+              "size": 0.03
+            }
+          ]
+        },
+        "belly": {
+          "color": "belly",
+          "marks": [
+            {
+              "kind": "spots",
+              "color": "speck",
+              "amount": 0.4,
+              "size": 0.025
+            }
+          ]
+        },
         "markings": "markings",
         "eyes": "eyes",
         "dark": "dark",
@@ -38,7 +61,8 @@
         "scales": "#b09060",
         "belly": "#d8c090",
         "markings": "#8a6a40",
-        "eyes": "#101010"
+        "eyes": "#101010",
+        "speck": "#89704a"
       }
     },
     {
@@ -48,7 +72,8 @@
         "scales": "#b0704a",
         "belly": "#d8a880",
         "markings": "#7a4a2a",
-        "eyes": "#101010"
+        "eyes": "#101010",
+        "speck": "#895739"
       }
     }
   ]
