@@ -1,0 +1,109 @@
+{
+ "skeleton": "humanoid",
+ "scale": 1.0,
+ "reach": 8.2,
+ "look": {
+  "build": [
+   0.75,
+   0.85
+  ],
+  "limbs": [
+   0.6,
+   0.8
+  ],
+  "shoulders": [
+   0.8,
+   1
+  ],
+  "waist": [
+   0.6,
+   0.8
+  ],
+  "arms": [
+   0.8,
+   0.9
+  ],
+  "legs": [
+   0.35,
+   0.45
+  ],
+  "head": [
+   0.2,
+   0.3
+  ],
+  "jaw": [
+   0.8,
+   1
+  ],
+  "ears": "pointed",
+  "nose": "troll",
+  "tusks": "large",
+  "hair": "bald",
+  "expression": [
+   "frown",
+   "neutral"
+  ],
+  "colors": {
+   "primary": [
+    "#5a4a3a",
+    "#4a4a3a"
+   ],
+   "secondary": [
+    "#4a4038",
+    "#3a3430"
+   ]
+  },
+  "trappings": [
+   "moss",
+   "trees",
+   "stone-knee",
+   "stone-hip"
+  ],
+  "height": [
+   11.399999999999999,
+   12.600000000000001
+  ],
+  "weapon": "none",
+  "offhand": "none",
+  "loadouts": [
+   {
+    "armor": {
+     "legs": {
+      "type": "leather",
+      "style": "tattered"
+     }
+    },
+    "weight": 1
+   }
+  ]
+ },
+ "patterns": {
+  "standard": {
+   "areas": {
+    "skin": "skin",
+    "hair": "hair",
+    "eyes": "eyes"
+   }
+  }
+ },
+ "colorations": [
+  {
+   "name": "moss",
+   "pattern": "standard",
+   "colors": {
+    "skin": "#6f7a55",
+    "hair": "#3f5a2a",
+    "eyes": "#e0c040"
+   }
+  },
+  {
+   "name": "lichen",
+   "pattern": "standard",
+   "colors": {
+    "skin": "#7d8070",
+    "hair": "#5a6a3a",
+    "eyes": "#d08030"
+   }
+  }
+ ]
+}

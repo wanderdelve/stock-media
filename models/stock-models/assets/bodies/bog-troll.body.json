@@ -1,0 +1,109 @@
+{
+ "skeleton": "humanoid",
+ "scale": 1.0,
+ "reach": 5.1,
+ "look": {
+  "build": [
+   0.15,
+   0.3
+  ],
+  "limbs": [
+   0.15,
+   0.3
+  ],
+  "shoulders": [
+   0.8,
+   1
+  ],
+  "waist": [
+   0.6,
+   0.8
+  ],
+  "arms": [
+   0.8,
+   0.9
+  ],
+  "legs": [
+   0.9,
+   1
+  ],
+  "head": [
+   0.2,
+   0.3
+  ],
+  "jaw": [
+   0.8,
+   1
+  ],
+  "ears": "pointed",
+  "nose": "broad",
+  "tusks": "large",
+  "hair": "bald",
+  "expression": [
+   "frown",
+   "neutral"
+  ],
+  "colors": {
+   "primary": [
+    "#5a4a3a",
+    "#4a4a3a"
+   ],
+   "secondary": [
+    "#4a4038",
+    "#3a3430"
+   ]
+  },
+  "hands": "webbed",
+  "muzzle": "frog",
+  "trappings": [
+   "reeds",
+   "stone-leg"
+  ],
+  "height": [
+   7.125,
+   7.875
+  ],
+  "weapon": "none",
+  "offhand": "none",
+  "loadouts": [
+   {
+    "armor": {
+     "legs": {
+      "type": "leather",
+      "style": "tattered"
+     }
+    },
+    "weight": 1
+   }
+  ]
+ },
+ "patterns": {
+  "standard": {
+   "areas": {
+    "skin": "skin",
+    "hair": "hair",
+    "eyes": "eyes"
+   }
+  }
+ },
+ "colorations": [
+  {
+   "name": "fen",
+   "pattern": "standard",
+   "colors": {
+    "skin": "#5f7448",
+    "hair": "#2f4a28",
+    "eyes": "#e05030"
+   }
+  },
+  {
+   "name": "peat",
+   "pattern": "standard",
+   "colors": {
+    "skin": "#5a5a40",
+    "hair": "#3a3020",
+    "eyes": "#e0c040"
+   }
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "skeleton": "humanoid",
+ "scale": 1.0,
+ "reach": 6.8,
+ "look": {
+  "build": [
+   0.85,
+   0.95
+  ],
+  "limbs": [
+   0.6,
+   0.8
+  ],
+  "shoulders": [
+   0.9,
+   1
+  ],
+  "waist": [
+   0.6,
+   0.8
+  ],
+  "arms": [
+   0.8,
+   0.9
+  ],
+  "legs": [
+   0.35,
+   0.45
+  ],
+  "head": [
+   0.2,
+   0.3
+  ],
+  "jaw": [
+   0.8,
+   1
+  ],
+  "ears": "pointed",
+  "nose": "troll",
+  "tusks": "large",
+  "hair": "bald",
+  "expression": [
+   "frown",
+   "neutral"
+  ],
+  "colors": {
+   "primary": [
+    "#5a4a3a",
+    "#4a4a3a"
+   ],
+   "secondary": [
+    "#4a4038",
+    "#3a3430"
+   ]
+  },
+  "hands": "great",
+  "trappings": [
+   "plank",
+   "pouch",
+   "stone-shoulder",
+   "stone-hip"
+  ],
+  "height": [
+   9.5,
+   10.5
+  ],
+  "weapon": "none",
+  "offhand": "none",
+  "loadouts": [
+   {
+    "armor": {
+     "legs": {
+      "type": "leather",
+      "style": "tattered"
+     }
+    },
+    "weight": 1
+   }
+  ]
+ },
+ "patterns": {
+  "standard": {
+   "areas": {
+    "skin": "skin",
+    "hair": "hair",
+    "eyes": "eyes"
+   }
+  }
+ },
+ "colorations": [
+  {
+   "name": "river",
+   "pattern": "standard",
+   "colors": {
+    "skin": "#7a7f62",
+    "hair": "#3a3a30",
+    "eyes": "#e05030"
+   }
+  },
+  {
+   "name": "slate",
+   "pattern": "standard",
+   "colors": {
+    "skin": "#6f7478",
+    "hair": "#2a2a2a",
+    "eyes": "#e0c040"
+   }
+  }
+ ]
+}

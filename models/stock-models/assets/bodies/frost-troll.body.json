@@ -1,0 +1,108 @@
+{
+ "skeleton": "humanoid",
+ "scale": 1.0,
+ "reach": 6.5,
+ "look": {
+  "build": [
+   0.65,
+   0.8
+  ],
+  "limbs": [
+   0.6,
+   0.8
+  ],
+  "shoulders": [
+   0.8,
+   1
+  ],
+  "waist": [
+   0.6,
+   0.8
+  ],
+  "arms": [
+   0.8,
+   0.9
+  ],
+  "legs": [
+   0.35,
+   0.45
+  ],
+  "head": [
+   0.2,
+   0.3
+  ],
+  "jaw": [
+   0.8,
+   1
+  ],
+  "ears": "pointed",
+  "nose": "broad",
+  "tusks": "large",
+  "hair": "long",
+  "expression": [
+   "frown",
+   "neutral"
+  ],
+  "colors": {
+   "primary": [
+    "#5a4a3a",
+    "#4a4a3a"
+   ],
+   "secondary": [
+    "#4a4038",
+    "#3a3430"
+   ]
+  },
+  "trappings": [
+   "shag",
+   "icicles",
+   "stone-shoulder"
+  ],
+  "height": [
+   9.025,
+   9.975
+  ],
+  "weapon": "none",
+  "offhand": "none",
+  "loadouts": [
+   {
+    "armor": {
+     "legs": {
+      "type": "leather",
+      "style": "tattered"
+     }
+    },
+    "weight": 1
+   }
+  ]
+ },
+ "patterns": {
+  "standard": {
+   "areas": {
+    "skin": "skin",
+    "hair": "hair",
+    "eyes": "eyes"
+   }
+  }
+ },
+ "colorations": [
+  {
+   "name": "glacier",
+   "pattern": "standard",
+   "colors": {
+    "skin": "#8fa6b8",
+    "hair": "#e8eef0",
+    "eyes": "#e05030"
+   }
+  },
+  {
+   "name": "rime",
+   "pattern": "standard",
+   "colors": {
+    "skin": "#a8b4bc",
+    "hair": "#d8dcd8",
+    "eyes": "#60c0ff"
+   }
+  }
+ ]
+}

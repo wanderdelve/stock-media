@@ -1,0 +1,57 @@
+{
+ "skeleton": "giant",
+ "scale": 1,
+ "reach": 8,
+ "shape": {
+  "kind": "elder"
+ },
+ "look": {
+  "height": [
+   16,
+   16
+  ],
+  "build": [
+   0.4,
+   0.6
+  ]
+ },
+ "patterns": {
+  "standard": {
+   "colors": {},
+   "areas": {
+    "eyeWhites": "eyeWhites",
+    "dark": "dark",
+    "teeth": "teeth",
+    "mouth": "mouth",
+    "eyes": "eyes",
+    "hide": "hide"
+   }
+  }
+ },
+ "colorations": [
+  {
+   "name": "hill",
+   "pattern": "standard",
+   "colors": {
+    "eyeWhites": "#ede6d1",
+    "dark": "#140e0c",
+    "teeth": "#5a4632",
+    "hide": "#7a7560",
+    "mouth": "#4f6a30",
+    "eyes": "#e0c040"
+   }
+  },
+  {
+   "name": "winter",
+   "pattern": "standard",
+   "colors": {
+    "eyeWhites": "#ede6d1",
+    "dark": "#140e0c",
+    "teeth": "#4a3a2c",
+    "hide": "#8a8a86",
+    "mouth": "#3f5a3a",
+    "eyes": "#a0d0ff"
+   }
+  }
+ ]
+}

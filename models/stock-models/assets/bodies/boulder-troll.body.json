@@ -1,0 +1,109 @@
+{
+ "skeleton": "humanoid",
+ "scale": 1.0,
+ "reach": 7.5,
+ "look": {
+  "build": [
+   0.95,
+   1
+  ],
+  "limbs": [
+   0.6,
+   0.8
+  ],
+  "shoulders": [
+   0.8,
+   1
+  ],
+  "waist": [
+   0.6,
+   0.8
+  ],
+  "arms": [
+   0.8,
+   0.9
+  ],
+  "legs": [
+   0.15,
+   0.25
+  ],
+  "head": [
+   0.2,
+   0.3
+  ],
+  "jaw": [
+   0.8,
+   1
+  ],
+  "ears": "pointed",
+  "nose": "broad",
+  "tusks": "large",
+  "hair": "bald",
+  "expression": [
+   "frown",
+   "neutral"
+  ],
+  "colors": {
+   "primary": [
+    "#5a4a3a",
+    "#4a4a3a"
+   ],
+   "secondary": [
+    "#4a4038",
+    "#3a3430"
+   ]
+  },
+  "trappings": [
+   "rockface",
+   "stone-shoulder",
+   "stone-arm",
+   "stone-knee"
+  ],
+  "height": [
+   10.45,
+   11.55
+  ],
+  "weapon": "none",
+  "offhand": "none",
+  "loadouts": [
+   {
+    "armor": {
+     "legs": {
+      "type": "leather",
+      "style": "tattered"
+     }
+    },
+    "weight": 1
+   }
+  ]
+ },
+ "patterns": {
+  "standard": {
+   "areas": {
+    "skin": "skin",
+    "hair": "hair",
+    "eyes": "eyes"
+   }
+  }
+ },
+ "colorations": [
+  {
+   "name": "granite",
+   "pattern": "standard",
+   "colors": {
+    "skin": "#8a7d6a",
+    "hair": "#3a3430",
+    "eyes": "#e0a030"
+   }
+  },
+  {
+   "name": "basalt",
+   "pattern": "standard",
+   "colors": {
+    "skin": "#5f5a55",
+    "hair": "#2a2a2a",
+    "eyes": "#e06030"
+   }
+  }
+ ]
+}

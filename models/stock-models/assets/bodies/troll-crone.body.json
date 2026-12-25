@@ -1,0 +1,109 @@
+{
+ "skeleton": "humanoid",
+ "scale": 1.0,
+ "reach": 4.8,
+ "look": {
+  "build": [
+   0.25,
+   0.35
+  ],
+  "limbs": [
+   0.15,
+   0.3
+  ],
+  "shoulders": [
+   0.8,
+   1
+  ],
+  "waist": [
+   0.6,
+   0.8
+  ],
+  "arms": [
+   0.8,
+   0.9
+  ],
+  "legs": [
+   0.35,
+   0.45
+  ],
+  "head": [
+   0.2,
+   0.3
+  ],
+  "jaw": [
+   0.8,
+   1
+  ],
+  "ears": "pointed",
+  "nose": "troll",
+  "tusks": "large",
+  "hair": "long",
+  "expression": [
+   "frown",
+   "neutral"
+  ],
+  "colors": {
+   "primary": [
+    "#5a4a3a",
+    "#4a4a3a"
+   ],
+   "secondary": [
+    "#4a4038",
+    "#3a3430"
+   ]
+  },
+  "bodyType": "female",
+  "trappings": [
+   "cauldron",
+   "ladle",
+   "stone-back"
+  ],
+  "height": [
+   6.6499999999999995,
+   7.3500000000000005
+  ],
+  "weapon": "none",
+  "offhand": "none",
+  "loadouts": [
+   {
+    "armor": {
+     "legs": {
+      "type": "leather",
+      "style": "tattered"
+     }
+    },
+    "weight": 1
+   }
+  ]
+ },
+ "patterns": {
+  "standard": {
+   "areas": {
+    "skin": "skin",
+    "hair": "hair",
+    "eyes": "eyes"
+   }
+  }
+ },
+ "colorations": [
+  {
+   "name": "hag",
+   "pattern": "standard",
+   "colors": {
+    "skin": "#8a8a6a",
+    "hair": "#c8c8c0",
+    "eyes": "#e0c040"
+   }
+  },
+  {
+   "name": "withy",
+   "pattern": "standard",
+   "colors": {
+    "skin": "#7a8060",
+    "hair": "#9a9a90",
+    "eyes": "#a0e040"
+   }
+  }
+ ]
+}

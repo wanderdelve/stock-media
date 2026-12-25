@@ -1,0 +1,57 @@
+{
+ "skeleton": "giant",
+ "scale": 1,
+ "reach": 6,
+ "shape": {
+  "kind": "longarm"
+ },
+ "look": {
+  "height": [
+   9,
+   9
+  ],
+  "build": [
+   0.4,
+   0.6
+  ]
+ },
+ "patterns": {
+  "standard": {
+   "colors": {},
+   "areas": {
+    "eyeWhites": "eyeWhites",
+    "dark": "dark",
+    "teeth": "teeth",
+    "mouth": "mouth",
+    "eyes": "eyes",
+    "hide": "hide"
+   }
+  }
+ },
+ "colorations": [
+  {
+   "name": "moss",
+   "pattern": "standard",
+   "colors": {
+    "eyeWhites": "#ede6d1",
+    "dark": "#140e0c",
+    "teeth": "#d8cfb4",
+    "hide": "#6f7458",
+    "mouth": "#3e4a2a",
+    "eyes": "#e0c040"
+   }
+  },
+  {
+   "name": "ash",
+   "pattern": "standard",
+   "colors": {
+    "eyeWhites": "#ede6d1",
+    "dark": "#140e0c",
+    "teeth": "#d8cfb4",
+    "hide": "#7d7670",
+    "mouth": "#4a403a",
+    "eyes": "#ff9a40"
+   }
+  }
+ ]
+}
