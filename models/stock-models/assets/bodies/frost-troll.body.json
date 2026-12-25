@@ -1,6 +1,6 @@
 {
  "skeleton": "humanoid",
- "scale": 1.0,
+ "scale": 1.583,
  "reach": 6.5,
  "look": {
   "build": [
@@ -57,10 +57,6 @@
    "shag",
    "icicles",
    "stone-shoulder"
-  ],
-  "height": [
-   9.025,
-   9.975
   ],
   "weapon": "none",
   "offhand": "none",

@@ -1,15 +1,11 @@
 {
  "skeleton": "revenant",
- "scale": 1,
+ "scale": 1.212,
  "reach": 5,
  "shape": {
   "kind": "ossuary"
  },
  "look": {
-  "height": [
-   8.0,
-   8.0
-  ],
   "build": [
    0.4,
    0.6

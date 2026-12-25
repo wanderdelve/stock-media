@@ -1,6 +1,6 @@
 {
  "skeleton": "humanoid",
- "scale": 1.0,
+ "scale": 2.0,
  "reach": 8.2,
  "look": {
   "build": [
@@ -58,10 +58,6 @@
    "trees",
    "stone-knee",
    "stone-hip"
-  ],
-  "height": [
-   11.399999999999999,
-   12.600000000000001
   ],
   "weapon": "none",
   "offhand": "none",

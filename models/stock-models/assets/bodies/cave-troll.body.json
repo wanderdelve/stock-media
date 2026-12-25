@@ -1,6 +1,6 @@
 {
  "skeleton": "humanoid",
- "scale": 1.0,
+ "scale": 1.333,
  "reach": 5.5,
  "look": {
   "build": [
@@ -58,10 +58,6 @@
    "worms",
    "stone-crown",
    "stone-shoulder"
-  ],
-  "height": [
-   7.6,
-   8.4
   ],
   "weapon": "none",
   "offhand": "none",

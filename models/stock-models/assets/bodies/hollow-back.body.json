@@ -1,6 +1,6 @@
 {
  "skeleton": "humanoid",
- "scale": 1.0,
+ "scale": 1.5,
  "reach": 6.1,
  "look": {
   "build": [
@@ -61,10 +61,6 @@
   "trappings": [
    "hollow",
    "stone-hip"
-  ],
-  "height": [
-   8.549999999999999,
-   9.450000000000001
   ],
   "weapon": "none",
   "offhand": "none",
