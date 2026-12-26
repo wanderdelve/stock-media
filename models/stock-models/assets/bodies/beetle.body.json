@@ -4,24 +4,24 @@
   "reach": 3,
   "shape": {
     "kind": "beetle",
-    "y": 1,
+    "y": 0.62,
     "legs": [
       [
-        45,
+        50,
         0.5
       ],
       [
-        0,
-        -0.1
+        -5,
+        0.1
       ],
       [
-        -45,
-        -0.6
+        -55,
+        -0.3
       ]
     ],
-    "hipOut": 0.5,
-    "reach": 1.55,
-    "rise": 0.5,
+    "hipOut": 0.35,
+    "reach": 1.35,
+    "rise": 0.18,
     "thick": 1.4
   },
   "look": {
@@ -81,7 +81,7 @@
       "weight": 2,
       "colors": {
         "carapace": "#1a1a1a",
-        "markings": "#2a5a3a",
+        "markings": "#2a3830",
         "claws": "#2a2420",
         "eyes": "#c0a020"
       }
@@ -91,7 +91,7 @@
       "pattern": "standard",
       "colors": {
         "carapace": "#2a6a5a",
-        "markings": "#c0a030",
+        "markings": "#3a8a6a",
         "claws": "#2a2420",
         "eyes": "#c0a020"
       }
@@ -101,7 +101,7 @@
       "pattern": "standard",
       "colors": {
         "carapace": "#6a4a20",
-        "markings": "#c08a30",
+        "markings": "#8a5a26",
         "claws": "#3a3028",
         "eyes": "#d04020"
       }
