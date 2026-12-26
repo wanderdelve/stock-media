@@ -39,9 +39,9 @@
   "nose": "troll",
   "tusks": "large",
   "hair": [
-   "mohawk",
    "bald",
-   "spiky"
+   "bald",
+   "mohawk"
   ],
   "expression": [
    "frown",
@@ -90,8 +90,8 @@
    "name": "oak",
    "pattern": "standard",
    "colors": {
-    "skin": "#7d7058",
-    "hair": "#4a3a28",
+    "skin": "#69735a",
+    "hair": "#2f3a2a",
     "eyes": "#e0c040"
    }
   },
@@ -99,8 +99,8 @@
    "name": "birch",
    "pattern": "standard",
    "colors": {
-    "skin": "#8a8478",
-    "hair": "#5a5040",
+    "skin": "#868a7e",
+    "hair": "#3a3a34",
     "eyes": "#e05030"
    }
   }

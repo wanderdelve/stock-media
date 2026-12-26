@@ -36,12 +36,12 @@
    1
   ],
   "ears": "pointed",
-  "nose": "broad",
+  "nose": "troll",
   "tusks": "large",
   "hair": [
-   "mohawk",
    "bald",
-   "spiky"
+   "bald",
+   "mohawk"
   ],
   "expression": [
    "frown",
@@ -74,7 +74,8 @@
     },
     "weight": 1
    }
-  ]
+  ],
+  "hands": "great"
  },
  "patterns": {
   "standard": {
@@ -90,8 +91,8 @@
    "name": "heath",
    "pattern": "standard",
    "colors": {
-    "skin": "#7a6a55",
-    "hair": "#3a2e22",
+    "skin": "#6f7a5a",
+    "hair": "#2f3a2a",
     "eyes": "#e05030"
    }
   },
@@ -99,8 +100,8 @@
    "name": "dun",
    "pattern": "standard",
    "colors": {
-    "skin": "#80775f",
-    "hair": "#2a2420",
+    "skin": "#77786c",
+    "hair": "#2a2a26",
     "eyes": "#e0c040"
    }
   }
