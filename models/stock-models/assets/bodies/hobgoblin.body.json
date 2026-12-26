@@ -1,0 +1,123 @@
+{
+ "skeleton": "humanoid",
+ "scale": 1.167,
+ "reach": 5.2,
+ "look": {
+  "build": [
+   0.75,
+   0.85
+  ],
+  "limbs": [
+   0.7,
+   0.8
+  ],
+  "shoulders": [
+   0.8,
+   0.9
+  ],
+  "arms": [
+   0.75,
+   0.85
+  ],
+  "legs": [
+   0.2,
+   0.3
+  ],
+  "head": [
+   0.8,
+   0.9
+  ],
+  "jaw": [
+   0.3,
+   0.6
+  ],
+  "ears": "lofty",
+  "nose": "long",
+  "hair": "bald",
+  "expression": [
+   "frown"
+  ],
+  "colors": {
+   "primary": [
+    "#6b5a3a",
+    "#5a4a3a"
+   ],
+   "secondary": [
+    "#4a4038",
+    "#3a3430"
+   ]
+  },
+  "weapon": "axe",
+  "offhand": "shield",
+  "trappings": [
+   "charms"
+  ],
+  "tusks": "small",
+  "weaponStyle": "crude",
+  "offhandStyle": "crude",
+  "loadouts": [
+   {
+    "armor": {
+     "chest": {
+      "type": "leather",
+      "style": "savage",
+      "colors": [
+       "#5a4030",
+       "#3a2a20"
+      ]
+     },
+     "legs": {
+      "type": "leather",
+      "style": "savage",
+      "colors": [
+       "#5a4030",
+       "#3a2a20"
+      ]
+     },
+     "feet": {
+      "type": "leather",
+      "style": "savage",
+      "colors": [
+       "#5a4030",
+       "#3a2a20"
+      ]
+     }
+    },
+    "weight": 1,
+    "weapon": "axe",
+    "weaponStyle": "crude",
+    "offhand": "shield",
+    "offhandStyle": "crude"
+   }
+  ]
+ },
+ "patterns": {
+  "standard": {
+   "areas": {
+    "skin": "skin",
+    "hair": "hair",
+    "eyes": "eyes"
+   }
+  }
+ },
+ "colorations": [
+  {
+   "name": "rust",
+   "pattern": "standard",
+   "colors": {
+    "skin": "#a8683a",
+    "hair": "#1b1310",
+    "eyes": "#d0a020"
+   }
+  },
+  {
+   "name": "ochre",
+   "pattern": "standard",
+   "colors": {
+    "skin": "#b08040",
+    "hair": "#2a1c14",
+    "eyes": "#c06020"
+   }
+  }
+ ]
+}

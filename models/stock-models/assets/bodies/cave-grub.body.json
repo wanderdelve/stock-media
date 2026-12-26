@@ -1,0 +1,112 @@
+{
+ "skeleton": "humanoid",
+ "scale": 0.533,
+ "reach": 2.4,
+ "look": {
+  "build": [
+   0.25,
+   0.45
+  ],
+  "limbs": [
+   0.2,
+   0.35
+  ],
+  "shoulders": [
+   0.3,
+   0.5
+  ],
+  "arms": [
+   0.75,
+   0.85
+  ],
+  "legs": [
+   0.2,
+   0.3
+  ],
+  "head": [
+   0.8,
+   0.9
+  ],
+  "jaw": [
+   0.3,
+   0.6
+  ],
+  "ears": "long",
+  "nose": "long",
+  "hair": "bald",
+  "expression": [
+   "smirk",
+   "neutral"
+  ],
+  "colors": {
+   "primary": [
+    "#6b5a3a",
+    "#5a4a3a"
+   ],
+   "secondary": [
+    "#4a4038",
+    "#3a3430"
+   ]
+  },
+  "weapon": "none",
+  "offhand": "none",
+  "trappings": [
+   "mushroom-cap",
+   "spores"
+  ],
+  "loadouts": [
+   {
+    "armor": {
+     "legs": {
+      "type": "leather",
+      "style": "tattered",
+      "colors": [
+       "#5a4030",
+       "#3a2a20"
+      ]
+     },
+     "feet": {
+      "type": "cloth",
+      "style": "tattered",
+      "colors": [
+       "#6a5a44",
+       "#4a3e30"
+      ]
+     }
+    },
+    "weight": 1,
+    "weapon": "none",
+    "offhand": "none"
+   }
+  ]
+ },
+ "patterns": {
+  "standard": {
+   "areas": {
+    "skin": "skin",
+    "hair": "hair",
+    "eyes": "eyes"
+   }
+  }
+ },
+ "colorations": [
+  {
+   "name": "pale",
+   "pattern": "standard",
+   "colors": {
+    "skin": "#c9c8b4",
+    "hair": "#1b1310",
+    "eyes": "#e0e0d0"
+   }
+  },
+  {
+   "name": "blue",
+   "pattern": "standard",
+   "colors": {
+    "skin": "#a8b4b8",
+    "hair": "#2a1c14",
+    "eyes": "#c0e0f0"
+   }
+  }
+ ]
+}
