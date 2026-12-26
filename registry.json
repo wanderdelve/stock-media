@@ -1,0 +1,487 @@
+{
+  "address": "https://github.com/wanderdelve/stock-media/releases/download/{tag}/{file}",
+  "packages": [
+    {
+      "manifest": {
+        "slug": "stock-audio",
+        "name": "Stock audio",
+        "version": "1.0",
+        "format": 1,
+        "dependencies": [
+          {
+            "slug": "stock-soundfonts",
+            "version": "1.0"
+          }
+        ],
+        "holds": {
+          "records": [],
+          "lands": [],
+          "assets": [
+            "bosses",
+            "scores",
+            "sounds"
+          ]
+        }
+      },
+      "hash": "a1ab5a03667ca8081b1b357d7fbf85b2e322052de84ce921d94a3297b450366d",
+      "size": 7561503,
+      "url": "https://github.com/wanderdelve/stock-media/releases/download/audio/stock-audio-1.0/stock-audio-1.0-a1ab5a03.zip"
+    },
+    {
+      "manifest": {
+        "slug": "stock-models",
+        "name": "Stock models",
+        "version": "1.0",
+        "format": 1,
+        "dependencies": [],
+        "holds": {
+          "records": [],
+          "lands": [],
+          "assets": [
+            "bodies",
+            "clips",
+            "models",
+            "sizes",
+            "weapons"
+          ]
+        }
+      },
+      "hash": "8b314b5c0c898a4e091a6009995e016a0a06304bb01c888dfada66ab69f9c619",
+      "size": 9183612,
+      "url": "https://github.com/wanderdelve/stock-media/releases/download/models/stock-models-1.0/stock-models-1.0-8b314b5c.zip"
+    },
+    {
+      "manifest": {
+        "slug": "stock-soundfonts",
+        "name": "Stock soundfonts",
+        "version": "1.0",
+        "format": 1,
+        "dependencies": [],
+        "holds": {
+          "records": [],
+          "lands": [],
+          "assets": [
+            "soundfonts"
+          ]
+        }
+      },
+      "hash": "c76468d32e013e414ce282899f023073ee50f7a5a782ccb048176f025c7149a3",
+      "size": 29325586,
+      "url": "https://github.com/wanderdelve/stock-media/releases/download/audio/stock-soundfonts-1.0/stock-soundfonts-1.0-c76468d3.zip"
+    },
+    {
+      "manifest": {
+        "slug": "stock-models",
+        "name": "Stock models",
+        "version": "1.1",
+        "format": "1.8",
+        "dependencies": [],
+        "holds": {
+          "records": [],
+          "lands": [],
+          "assets": [
+            "bodies",
+            "clips",
+            "models",
+            "sizes",
+            "weapons"
+          ]
+        }
+      },
+      "hash": "ac717e5c69b09ecc916931de13273a5c84d8f81ecd8cbd49c5ea757280afead6",
+      "size": 12740279,
+      "url": "https://github.com/wanderdelve/stock-media/releases/download/models/stock-models-1.1/stock-models-1.1-ac717e5c.zip"
+    },
+    {
+      "manifest": {
+        "slug": "stock-models",
+        "name": "Stock models",
+        "version": "1.2",
+        "format": "1.8",
+        "dependencies": [],
+        "holds": {
+          "records": [],
+          "lands": [],
+          "assets": [
+            "bodies",
+            "clips",
+            "models",
+            "sizes",
+            "weapons"
+          ]
+        }
+      },
+      "hash": "fbfa730d253b58d70e060db0f934e666db299a56e2375b9758c4b9e9de779aaa",
+      "size": 20058867,
+      "url": "https://github.com/wanderdelve/stock-media/releases/download/models/stock-models-1.2/stock-models-1.2-fbfa730d.zip"
+    },
+    {
+      "manifest": {
+        "slug": "stock-models",
+        "name": "Stock models",
+        "version": "1.3",
+        "format": "1.8",
+        "dependencies": [],
+        "holds": {
+          "records": [],
+          "lands": [],
+          "assets": [
+            "bodies",
+            "clips",
+            "models",
+            "sizes",
+            "weapons"
+          ]
+        }
+      },
+      "hash": "8e223a39708d3bfacf75c0925b6417659cb99cbfd31fea508d73bcef19f36eb8",
+      "size": 22474432,
+      "url": "https://github.com/wanderdelve/stock-media/releases/download/models/stock-models-1.3/stock-models-1.3-8e223a39.zip"
+    },
+    {
+      "manifest": {
+        "slug": "stock-models",
+        "name": "Stock models",
+        "version": "1.4",
+        "format": "1.8",
+        "dependencies": [],
+        "holds": {
+          "records": [],
+          "lands": [],
+          "assets": [
+            "bodies",
+            "clips",
+            "models",
+            "sizes",
+            "weapons"
+          ]
+        }
+      },
+      "hash": "ef52ddab29b0fc6de36db1f8f0dca5445c8a1840505f85fa8b4e45f619639189",
+      "size": 22520770,
+      "url": "https://github.com/wanderdelve/stock-media/releases/download/models/stock-models-1.4/stock-models-1.4-ef52ddab.zip"
+    },
+    {
+      "manifest": {
+        "slug": "stock-models",
+        "name": "Stock models",
+        "version": "1.5",
+        "format": "1.10",
+        "dependencies": [],
+        "holds": {
+          "records": [],
+          "lands": [],
+          "assets": [
+            "bodies",
+            "clips",
+            "models",
+            "sizes",
+            "weapons"
+          ]
+        }
+      },
+      "hash": "b0c42562f0352c533d6c820da26d70e124df826492d0f159eeca6b659bc5083f",
+      "size": 22874180,
+      "url": "https://github.com/wanderdelve/stock-media/releases/download/models/stock-models-1.5/stock-models-1.5-b0c42562.zip"
+    },
+    {
+      "manifest": {
+        "slug": "stock-models",
+        "name": "Stock models",
+        "version": "1.6",
+        "format": "1.10",
+        "dependencies": [],
+        "holds": {
+          "records": [],
+          "lands": [],
+          "assets": [
+            "bodies",
+            "clips",
+            "models",
+            "sizes",
+            "weapons"
+          ]
+        }
+      },
+      "hash": "d1dc0a320b405ff4da9206afe247bde4ab4d9d0b04857033cb276bae8bc9db24",
+      "size": 23111966,
+      "url": "https://github.com/wanderdelve/stock-media/releases/download/models/stock-models-1.6/stock-models-1.6-d1dc0a32.zip"
+    },
+    {
+      "manifest": {
+        "slug": "stock-models",
+        "name": "Stock models",
+        "version": "1.7",
+        "format": "1.10",
+        "dependencies": [],
+        "holds": {
+          "records": [],
+          "lands": [],
+          "assets": [
+            "bodies",
+            "clips",
+            "models",
+            "sizes",
+            "weapons"
+          ]
+        }
+      },
+      "hash": "2738b720ec061df6b8a5f3a106df258cb42361cb797fe8c962363809892f2dbf",
+      "size": 23111965,
+      "url": "https://github.com/wanderdelve/stock-media/releases/download/models/stock-models-1.7/stock-models-1.7-2738b720.zip"
+    },
+    {
+      "manifest": {
+        "slug": "stock-models",
+        "name": "Stock models",
+        "version": "1.8",
+        "format": "1.10",
+        "dependencies": [],
+        "holds": {
+          "records": [],
+          "lands": [],
+          "assets": [
+            "bodies",
+            "clips",
+            "models",
+            "sizes",
+            "weapons"
+          ]
+        }
+      },
+      "hash": "785e68880be0862d206279fc4f79e3dc66164f1dcc970260252fd55a5b821083",
+      "size": 23111771,
+      "url": "https://github.com/wanderdelve/stock-media/releases/download/models/stock-models-1.8/stock-models-1.8-785e6888.zip"
+    },
+    {
+      "manifest": {
+        "slug": "stock-models",
+        "name": "Stock models",
+        "version": "1.9",
+        "format": "1.10",
+        "dependencies": [],
+        "holds": {
+          "records": [],
+          "lands": [],
+          "assets": [
+            "bodies",
+            "clips",
+            "models",
+            "sizes",
+            "weapons"
+          ]
+        }
+      },
+      "hash": "cb8c8b73f0bb1c04b1d4422033cdd1819283c104b452a2ce7799aeaf8e5f4357",
+      "size": 23120187,
+      "url": "https://github.com/wanderdelve/stock-media/releases/download/models/stock-models-1.9/stock-models-1.9-cb8c8b73.zip"
+    },
+    {
+      "manifest": {
+        "slug": "stock-models",
+        "name": "Stock models",
+        "version": "1.10",
+        "format": "1.10",
+        "dependencies": [],
+        "holds": {
+          "records": [],
+          "lands": [],
+          "assets": [
+            "bodies",
+            "clips",
+            "models",
+            "sizes",
+            "weapons"
+          ]
+        }
+      },
+      "hash": "b112b7f0c0022b166827ee26c6a0aa17dac9736de2be406716786e30656f8b4e",
+      "size": 23130437,
+      "url": "https://github.com/wanderdelve/stock-media/releases/download/models/stock-models-1.10/stock-models-1.10-b112b7f0.zip"
+    },
+    {
+      "manifest": {
+        "slug": "stock-models",
+        "name": "Stock models",
+        "version": "1.11",
+        "format": "1.10",
+        "dependencies": [],
+        "holds": {
+          "records": [],
+          "lands": [],
+          "assets": [
+            "bodies",
+            "clips",
+            "models",
+            "sizes",
+            "weapons"
+          ]
+        }
+      },
+      "hash": "db28a420adb0b2518f1370be9c970ee53ce0ae9fe50a18b5afbcba22c77248f0",
+      "size": 23130619,
+      "url": "https://github.com/wanderdelve/stock-media/releases/download/models/stock-models-1.11/stock-models-1.11-db28a420.zip"
+    },
+    {
+      "manifest": {
+        "slug": "stock-models",
+        "name": "Stock models",
+        "version": "1.12",
+        "format": "1.10",
+        "dependencies": [],
+        "holds": {
+          "records": [],
+          "lands": [],
+          "assets": [
+            "bodies",
+            "clips",
+            "models",
+            "sizes",
+            "weapons"
+          ]
+        }
+      },
+      "hash": "b025a8d1d46d6d744e7f55d4febdace94afbff25e605007a3751d0f037e7f47b",
+      "size": 23132277,
+      "url": "https://github.com/wanderdelve/stock-media/releases/download/models/stock-models-1.12/stock-models-1.12-b025a8d1.zip"
+    },
+    {
+      "manifest": {
+        "slug": "stock-models",
+        "name": "Stock models",
+        "version": "1.13",
+        "format": "1.10",
+        "dependencies": [],
+        "holds": {
+          "records": [],
+          "lands": [],
+          "assets": [
+            "bodies",
+            "clips",
+            "models",
+            "sizes",
+            "weapons"
+          ]
+        }
+      },
+      "hash": "61738d8446e2996315a5a695bc31e9d57831a39a09ac916c713d05a641e46a91",
+      "size": 23142933,
+      "url": "https://github.com/wanderdelve/stock-media/releases/download/models/stock-models-1.13/stock-models-1.13-61738d84.zip"
+    },
+    {
+      "manifest": {
+        "slug": "stock-models",
+        "name": "Stock models",
+        "version": "1.14",
+        "format": "1.10",
+        "dependencies": [],
+        "holds": {
+          "records": [],
+          "lands": [],
+          "assets": [
+            "bodies",
+            "clips",
+            "models",
+            "sizes",
+            "weapons"
+          ]
+        }
+      },
+      "hash": "fdffcc87a5eac09ad827b16cae887a0d39a597605ae672278bd38d4839b7b35c",
+      "size": 23142908,
+      "url": "https://github.com/wanderdelve/stock-media/releases/download/models/stock-models-1.14/stock-models-1.14-fdffcc87.zip"
+    },
+    {
+      "manifest": {
+        "slug": "stock-models",
+        "name": "Stock models",
+        "version": "1.15",
+        "format": "1.10",
+        "dependencies": [],
+        "holds": {
+          "records": [],
+          "lands": [],
+          "assets": [
+            "bodies",
+            "clips",
+            "models",
+            "sizes",
+            "weapons"
+          ]
+        }
+      },
+      "hash": "9094335d67520bd6eb8f795bece79fabdc6347b75b1c168c3c1e1e4e1c4b2cec",
+      "size": 23152595,
+      "url": "https://github.com/wanderdelve/stock-media/releases/download/models/stock-models-1.15/stock-models-1.15-9094335d.zip"
+    },
+    {
+      "manifest": {
+        "slug": "stock-models",
+        "name": "Stock models",
+        "version": "1.16",
+        "format": "1.10",
+        "dependencies": [],
+        "holds": {
+          "records": [],
+          "lands": [],
+          "assets": [
+            "bodies",
+            "clips",
+            "models",
+            "sizes",
+            "weapons"
+          ]
+        }
+      },
+      "hash": "18dc16f2d0bab384e242f689cd87049855a141319014ffc354285ebd4fc7142b",
+      "size": 23153176,
+      "url": "https://github.com/wanderdelve/stock-media/releases/download/models/stock-models-1.16/stock-models-1.16-18dc16f2.zip"
+    },
+    {
+      "manifest": {
+        "slug": "stock-models",
+        "name": "Stock models",
+        "version": "1.17",
+        "format": "1.10",
+        "dependencies": [],
+        "holds": {
+          "records": [],
+          "lands": [],
+          "assets": [
+            "bodies",
+            "clips",
+            "models",
+            "sizes",
+            "weapons"
+          ]
+        }
+      },
+      "hash": "e6fa221f77c28c5dc2bbc0c96a39f1f8b7ab45f5e7c8e72accf2ab3dbd6037b9",
+      "size": 23153182,
+      "url": "https://github.com/wanderdelve/stock-media/releases/download/models/stock-models-1.17/stock-models-1.17-e6fa221f.zip"
+    },
+    {
+      "manifest": {
+        "slug": "stock-models",
+        "name": "Stock models",
+        "version": "1.18",
+        "format": "1.10",
+        "dependencies": [],
+        "holds": {
+          "records": [],
+          "lands": [],
+          "assets": [
+            "bodies",
+            "clips",
+            "models",
+            "sizes",
+            "weapons"
+          ]
+        }
+      },
+      "hash": "62949dee242044a6377d2dffb37755a152324051d39a6a85a684e363b1d89a1e",
+      "size": 23157042,
+      "url": "https://github.com/wanderdelve/stock-media/releases/download/models/stock-models-1.18/stock-models-1.18-62949dee.zip"
+    }
+  ]
+}
