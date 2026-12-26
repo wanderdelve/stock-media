@@ -1,0 +1,158 @@
+{
+ "skeleton": "humanoid",
+ "scale": 1.67,
+ "reach": 6.5,
+ "look": {
+  "build": [
+   0.95,
+   1
+  ],
+  "limbs": [
+   0.9,
+   1
+  ],
+  "shoulders": [
+   0.85,
+   1
+  ],
+  "waist": [
+   0.95,
+   1
+  ],
+  "hips": [
+   0.9,
+   1
+  ],
+  "arms": [
+   0.65,
+   0.75
+  ],
+  "legs": [
+   0.15,
+   0.25
+  ],
+  "head": [
+   0.25,
+   0.35
+  ],
+  "jaw": [
+   0.9,
+   1
+  ],
+  "ears": "round",
+  "nose": "bulbous",
+  "tusks": "none",
+  "hair": "bald",
+  "expression": [
+   "frown",
+   "grin",
+   "neutral"
+  ],
+  "eyeStyle": "one",
+  "weapon": "none",
+  "offhand": "none",
+  "unarmed": "claw",
+  "colors": {
+   "primary": [
+    "#5a4a3a"
+   ],
+   "secondary": [
+    "#4a4038"
+   ]
+  },
+  "trappings": [
+   "bare",
+   "loincloth",
+   "fat",
+   "gut",
+   "stone-axe",
+   "brute-head"
+  ]
+ },
+ "patterns": {
+  "standard": {
+   "areas": {
+    "skin": {
+     "color": "skin",
+     "marks": [
+      {
+       "kind": "patches",
+       "style": "mottled",
+       "color": "blotch",
+       "amount": 0.25,
+       "size": 0.18
+      }
+     ]
+    },
+    "hair": "hair",
+    "eyes": "eyes"
+   }
+  }
+ },
+ "colorations": [
+  {
+   "name": "putty",
+   "pattern": "standard",
+   "colors": {
+    "skin": "#b8968a",
+    "blotch": "#a18479",
+    "hair": "#2a1c14",
+    "eyes": "#1a1410"
+   },
+   "range": {
+    "skin": [
+     "#b8968a",
+     "#a08070"
+    ]
+   }
+  },
+  {
+   "name": "pink",
+   "pattern": "standard",
+   "colors": {
+    "skin": "#c08a82",
+    "blotch": "#a87972",
+    "hair": "#2a1c14",
+    "eyes": "#1a1410"
+   },
+   "range": {
+    "skin": [
+     "#c08a82",
+     "#b07a72"
+    ]
+   }
+  },
+  {
+   "name": "slate",
+   "pattern": "standard",
+   "colors": {
+    "skin": "#8a8580",
+    "blotch": "#797570",
+    "hair": "#2a1c14",
+    "eyes": "#1a1410"
+   },
+   "range": {
+    "skin": [
+     "#8a8580",
+     "#7a7670"
+    ]
+   }
+  },
+  {
+   "name": "tan",
+   "pattern": "standard",
+   "colors": {
+    "skin": "#a8907a",
+    "blotch": "#937e6b",
+    "hair": "#2a1c14",
+    "eyes": "#1a1410"
+   },
+   "range": {
+    "skin": [
+     "#a8907a",
+     "#987e68"
+    ]
+   }
+  }
+ ]
+}
