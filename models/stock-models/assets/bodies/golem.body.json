@@ -3,22 +3,52 @@
   "scale": 1.83,
   "reach": 7,
   "look": {
-    "build": [0.95, 1],
-    "limbs": [0.95, 1],
-    "shoulders": [0.95, 1],
-    "waist": [0.9, 1],
-    "arms": [0.75, 0.85],
-    "legs": [0.25, 0.35],
-    "head": [0.15, 0.25],
-    "jaw": [0.9, 1],
+    "build": [
+      0.95,
+      1
+    ],
+    "limbs": [
+      0.95,
+      1
+    ],
+    "shoulders": [
+      0.95,
+      1
+    ],
+    "waist": [
+      0.9,
+      1
+    ],
+    "arms": [
+      0.75,
+      0.85
+    ],
+    "legs": [
+      0.25,
+      0.35
+    ],
+    "head": [
+      0.15,
+      0.25
+    ],
+    "jaw": [
+      0.9,
+      1
+    ],
     "flesh": "stone",
     "hair": "bald",
     "expression": "neutral",
     "lips": "thin",
     "colors": {
-      "primary": ["#8a8a88", "#7a7a80"],
-      "secondary": ["#7a7a7a"]
-    }
+      "primary": [
+        "#8a8a88",
+        "#7a7a80"
+      ],
+      "secondary": [
+        "#7a7a7a"
+      ]
+    },
+    "eyeStyle": "solid"
   },
   "patterns": {
     "standard": {

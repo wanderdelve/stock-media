@@ -4,19 +4,39 @@
   "reach": 6,
   "look": {
     "unarmed": "claw",
-    "build": [0.55, 0.75],
-    "limbs": [0.5, 0.7],
-    "shoulders": [0.7, 0.9],
-    "head": [0.5, 0.6],
+    "build": [
+      0.55,
+      0.75
+    ],
+    "limbs": [
+      0.5,
+      0.7
+    ],
+    "shoulders": [
+      0.7,
+      0.9
+    ],
+    "head": [
+      0.5,
+      0.6
+    ],
     "lower": "drake",
     "muzzle": "reptile",
     "horns": "swept",
-    "wings": ["bat", "none"],
+    "wings": [
+      "bat",
+      "none"
+    ],
     "flesh": "shell",
     "hair": "bald",
     "colors": {
-      "primary": ["#3a2a2a", "#5a4a3a"],
-      "secondary": ["#3a3430"]
+      "primary": [
+        "#3a2a2a",
+        "#5a4a3a"
+      ],
+      "secondary": [
+        "#3a3430"
+      ]
     },
     "loadouts": [
       {
@@ -72,6 +92,12 @@
         "skin": "#8a2a1e",
         "eyes": "#f0c020",
         "horn": "#d8ccb0"
+      },
+      "range": {
+        "skin": [
+          "#9f1b3b",
+          "#6e3118"
+        ]
       }
     },
     {
@@ -81,6 +107,12 @@
         "skin": "#2a2a30",
         "eyes": "#e06020",
         "horn": "#3a3430"
+      },
+      "range": {
+        "skin": [
+          "#312e37",
+          "#222226"
+        ]
       }
     },
     {
@@ -90,6 +122,12 @@
         "skin": "#2a4a7a",
         "eyes": "#f0c020",
         "horn": "#d8ccb0"
+      },
+      "range": {
+        "skin": [
+          "#29758c",
+          "#223062"
+        ]
       }
     },
     {
@@ -99,6 +137,12 @@
         "skin": "#3a6a34",
         "eyes": "#e06020",
         "horn": "#3a3430"
+      },
+      "range": {
+        "skin": [
+          "#367a47",
+          "#36552a"
+        ]
       }
     },
     {
@@ -108,6 +152,12 @@
         "skin": "#9a6a2a",
         "eyes": "#f0c020",
         "horn": "#d8ccb0"
+      },
+      "range": {
+        "skin": [
+          "#b14527",
+          "#7b6522"
+        ]
       }
     },
     {
@@ -117,6 +167,57 @@
         "skin": "#c8c8c4",
         "eyes": "#60a0e0",
         "horn": "#3a3430"
+      },
+      "range": {
+        "skin": [
+          "#e0e6d6",
+          "#a09f9d"
+        ]
+      }
+    },
+    {
+      "name": "drakesh 7",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#5a2a6a",
+        "eyes": "#f0c020",
+        "horn": "#d8ccb0"
+      },
+      "range": {
+        "skin": [
+          "#492a7a",
+          "#512255"
+        ]
+      }
+    },
+    {
+      "name": "drakesh 8",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#a07a3a",
+        "eyes": "#e06020",
+        "horn": "#3a3430"
+      },
+      "range": {
+        "skin": [
+          "#b8b639",
+          "#80532e"
+        ]
+      }
+    },
+    {
+      "name": "drakesh 9",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#2a6a6a",
+        "eyes": "#f0c020",
+        "horn": "#d8ccb0"
+      },
+      "range": {
+        "skin": [
+          "#2a7a5d",
+          "#224c55"
+        ]
       }
     }
   ]

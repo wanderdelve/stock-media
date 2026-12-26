@@ -3,17 +3,38 @@
   "scale": 0.9,
   "reach": 4.1,
   "look": {
-    "build": [0.4, 0.65],
-    "limbs": [0.3, 0.5],
-    "legs": [0.3, 0.4],
-    "arms": [0.65, 0.8],
-    "head": [0.6, 0.7],
+    "build": [
+      0.4,
+      0.65
+    ],
+    "limbs": [
+      0.3,
+      0.5
+    ],
+    "legs": [
+      0.3,
+      0.4
+    ],
+    "arms": [
+      0.65,
+      0.8
+    ],
+    "head": [
+      0.6,
+      0.7
+    ],
     "muzzle": "frog",
     "hair": "bald",
     "unarmed": "claw",
     "colors": {
-      "primary": ["#5a6a3a", "#4a5a4a"],
-      "secondary": ["#5a6a3a", "#3a4a3a"]
+      "primary": [
+        "#5a6a3a",
+        "#4a5a4a"
+      ],
+      "secondary": [
+        "#5a6a3a",
+        "#3a4a3a"
+      ]
     },
     "loadouts": [
       {
@@ -55,6 +76,12 @@
       "colors": {
         "skin": "#5a8a3a",
         "eyes": "#e0c040"
+      },
+      "range": {
+        "skin": [
+          "#879f3b",
+          "#3c6e2e"
+        ]
       }
     },
     {
@@ -63,6 +90,12 @@
       "colors": {
         "skin": "#4a7a5a",
         "eyes": "#e06020"
+      },
+      "range": {
+        "skin": [
+          "#4e8c79",
+          "#3b6241"
+        ]
       }
     },
     {
@@ -71,6 +104,12 @@
       "colors": {
         "skin": "#7a8a3a",
         "eyes": "#e0c040"
+      },
+      "range": {
+        "skin": [
+          "#9f8f3b",
+          "#566e2e"
+        ]
       }
     },
     {
@@ -79,6 +118,12 @@
       "colors": {
         "skin": "#3a6a6a",
         "eyes": "#e06020"
+      },
+      "range": {
+        "skin": [
+          "#3d647a",
+          "#2e554e"
+        ]
       }
     },
     {
@@ -87,6 +132,12 @@
       "colors": {
         "skin": "#6a6a3a",
         "eyes": "#e0c040"
+      },
+      "range": {
+        "skin": [
+          "#7a643d",
+          "#4e552e"
+        ]
       }
     },
     {
@@ -95,6 +146,68 @@
       "colors": {
         "skin": "#4a5a8a",
         "eyes": "#e06020"
+      },
+      "range": {
+        "skin": [
+          "#564d9f",
+          "#3b516e"
+        ]
+      }
+    },
+    {
+      "name": "amphen 7",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#c0a020",
+        "eyes": "#e0c040"
+      },
+      "range": {
+        "skin": [
+          "#dd701a",
+          "#9a971a"
+        ]
+      }
+    },
+    {
+      "name": "amphen 8",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#c06020",
+        "eyes": "#e06020"
+      },
+      "range": {
+        "skin": [
+          "#ddae1a",
+          "#9a361a"
+        ]
+      }
+    },
+    {
+      "name": "amphen 9",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#2a6ac0",
+        "eyes": "#e0c040"
+      },
+      "range": {
+        "skin": [
+          "#25b6dd",
+          "#223f9a"
+        ]
+      }
+    },
+    {
+      "name": "amphen 10",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#8a2a5a",
+        "eyes": "#e06020"
+      },
+      "range": {
+        "skin": [
+          "#9f2839",
+          "#6e2256"
+        ]
       }
     }
   ]

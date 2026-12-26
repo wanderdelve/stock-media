@@ -4,19 +4,46 @@
   "reach": 4.7,
   "look": {
     "unarmed": "claw",
-    "build": [0.4, 0.6],
-    "limbs": [0.4, 0.55],
-    "shoulders": [0.55, 0.75],
+    "build": [
+      0.4,
+      0.6
+    ],
+    "limbs": [
+      0.4,
+      0.55
+    ],
+    "shoulders": [
+      0.55,
+      0.75
+    ],
     "lower": "hocked",
     "ears": "pointed",
     "horns": "ram",
     "tail": "thin",
-    "hair": ["short", "long", "mohawk"],
-    "beard": ["goatee", "goatee", "none"],
-    "expression": ["grin", "smirk"],
+    "hair": [
+      "short",
+      "long",
+      "mohawk"
+    ],
+    "beard": [
+      "goatee",
+      "goatee",
+      "none"
+    ],
+    "expression": [
+      "grin",
+      "smirk"
+    ],
     "colors": {
-      "primary": ["#5a2a3a", "#3a2a2a"],
-      "secondary": ["#3a2a20", "#4a3020", "#2a2020"]
+      "primary": [
+        "#5a2a3a",
+        "#3a2a2a"
+      ],
+      "secondary": [
+        "#3a2a20",
+        "#4a3020",
+        "#2a2020"
+      ]
     },
     "loadouts": [
       {
@@ -41,7 +68,8 @@
         "weapon": "bow",
         "weaponStyle": "savage"
       }
-    ]
+    ],
+    "eyeStyle": "solid"
   },
   "patterns": {
     "standard": {

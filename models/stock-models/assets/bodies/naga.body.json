@@ -3,14 +3,32 @@
   "scale": 1.33,
   "reach": 5.5,
   "look": {
-    "build": [0.4, 0.6],
-    "limbs": [0.4, 0.55],
+    "build": [
+      0.4,
+      0.6
+    ],
+    "limbs": [
+      0.4,
+      0.55
+    ],
     "lower": "serpent",
-    "ears": ["pointed", "long"],
-    "hair": ["long", "braids", "dreadlocks"],
+    "ears": [
+      "pointed",
+      "long"
+    ],
+    "hair": [
+      "long",
+      "braids",
+      "dreadlocks"
+    ],
     "colors": {
-      "primary": ["#3a5a6a", "#4a3a5a"],
-      "secondary": ["#3a5a6a"]
+      "primary": [
+        "#3a5a6a",
+        "#4a3a5a"
+      ],
+      "secondary": [
+        "#3a5a6a"
+      ]
     },
     "loadouts": [
       {
@@ -62,6 +80,12 @@
         "skin": "#3a7a6a",
         "hair": "#1a3a4a",
         "eyes": "#e0c040"
+      },
+      "range": {
+        "skin": [
+          "#3c8c5b",
+          "#2e625e"
+        ]
       }
     },
     {
@@ -71,6 +95,12 @@
         "skin": "#4a6a8a",
         "hair": "#2a4a3a",
         "eyes": "#40e0c0"
+      },
+      "range": {
+        "skin": [
+          "#4d599f",
+          "#3b5e6e"
+        ]
       }
     },
     {
@@ -80,6 +110,12 @@
         "skin": "#5a8a5a",
         "hair": "#3a2a4a",
         "eyes": "#e0c040"
+      },
+      "range": {
+        "skin": [
+          "#769f60",
+          "#486e4f"
+        ]
       }
     },
     {
@@ -89,6 +125,12 @@
         "skin": "#6a5a3a",
         "hair": "#1a1a1a",
         "eyes": "#e0c040"
+      },
+      "range": {
+        "skin": [
+          "#787a3d",
+          "#55412e"
+        ]
       }
     },
     {
@@ -98,6 +140,12 @@
         "skin": "#2a5a7a",
         "hair": "#1a3a4a",
         "eyes": "#40e0c0"
+      },
+      "range": {
+        "skin": [
+          "#29888c",
+          "#223c62"
+        ]
       }
     },
     {
@@ -107,6 +155,12 @@
         "skin": "#7a8a4a",
         "hair": "#2a4a3a",
         "eyes": "#e0c040"
+      },
+      "range": {
+        "skin": [
+          "#6d9f4d",
+          "#6b6e3b"
+        ]
       }
     },
     {
@@ -116,6 +170,57 @@
         "skin": "#5a4a6a",
         "hair": "#3a2a4a",
         "eyes": "#e0c040"
+      },
+      "range": {
+        "skin": [
+          "#554f7a",
+          "#4d3b55"
+        ]
+      }
+    },
+    {
+      "name": "naga 8",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#a08a2a",
+        "hair": "#1a3a4a",
+        "eyes": "#e0c040"
+      },
+      "range": {
+        "skin": [
+          "#9fb827",
+          "#805d22"
+        ]
+      }
+    },
+    {
+      "name": "naga 9",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#7a2a3a",
+        "hair": "#2a4a3a",
+        "eyes": "#40e0c0"
+      },
+      "range": {
+        "skin": [
+          "#8c2961",
+          "#622223"
+        ]
+      }
+    },
+    {
+      "name": "naga 10",
+      "pattern": "standard",
+      "colors": {
+        "skin": "#2a7a4a",
+        "hair": "#3a2a4a",
+        "eyes": "#e0c040"
+      },
+      "range": {
+        "skin": [
+          "#298c75",
+          "#226230"
+        ]
       }
     }
   ]

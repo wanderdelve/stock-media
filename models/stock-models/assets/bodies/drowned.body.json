@@ -33,7 +33,8 @@
     "weapon": "axe",
     "weaponStyle": "crude"
    }
-  ]
+  ],
+  "eyeStyle": "solid"
  },
  "patterns": {
   "standard": {

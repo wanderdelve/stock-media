@@ -3,16 +3,32 @@
   "scale": 1.33,
   "reach": 5.5,
   "look": {
-    "build": [0.6, 0.8],
-    "limbs": [0.6, 0.8],
-    "shoulders": [0.75, 0.95],
-    "head": [0.4, 0.5],
+    "build": [
+      0.6,
+      0.8
+    ],
+    "limbs": [
+      0.6,
+      0.8
+    ],
+    "shoulders": [
+      0.75,
+      0.95
+    ],
+    "head": [
+      0.4,
+      0.5
+    ],
     "flesh": "molten",
     "hair": "spiky",
     "expression": "grin",
     "colors": {
-      "primary": ["#3a2a24"],
-      "secondary": ["#3a2a24"]
+      "primary": [
+        "#3a2a24"
+      ],
+      "secondary": [
+        "#3a2a24"
+      ]
     },
     "loadouts": [
       {
@@ -22,12 +38,18 @@
           "chest": {
             "type": "plate",
             "style": "savage",
-            "colors": ["#2a2420", "#a04020"]
+            "colors": [
+              "#2a2420",
+              "#a04020"
+            ]
           },
           "shoulders": {
             "type": "plate",
             "style": "savage",
-            "colors": ["#2a2420", "#a04020"]
+            "colors": [
+              "#2a2420",
+              "#a04020"
+            ]
           }
         },
         "weight": 2
@@ -39,16 +61,23 @@
           "chest": {
             "type": "plate",
             "style": "savage",
-            "colors": ["#2a2420", "#a04020"]
+            "colors": [
+              "#2a2420",
+              "#a04020"
+            ]
           },
           "head": {
             "type": "plate",
             "style": "savage",
-            "colors": ["#2a2420", "#a04020"]
+            "colors": [
+              "#2a2420",
+              "#a04020"
+            ]
           }
         }
       }
-    ]
+    ],
+    "eyeStyle": "solid"
   },
   "patterns": {
     "standard": {

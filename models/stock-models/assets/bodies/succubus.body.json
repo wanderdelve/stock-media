@@ -4,22 +4,55 @@
   "reach": 4.7,
   "look": {
     "unarmed": "claw",
-    "build": [0.2, 0.35],
-    "limbs": [0.2, 0.35],
-    "waist": [0.1, 0.25],
-    "hips": [0.6, 0.8],
-    "bust": [0.5, 0.8],
-    "rear": [0.5, 0.8],
+    "build": [
+      0.2,
+      0.35
+    ],
+    "limbs": [
+      0.2,
+      0.35
+    ],
+    "waist": [
+      0.1,
+      0.25
+    ],
+    "hips": [
+      0.6,
+      0.8
+    ],
+    "bust": [
+      0.5,
+      0.8
+    ],
+    "rear": [
+      0.5,
+      0.8
+    ],
     "ears": "pointed",
-    "horns": ["swept", "ram"],
+    "horns": [
+      "swept",
+      "ram"
+    ],
     "wings": "bat",
     "tail": "thin",
-    "hair": ["long", "ponytail", "bob"],
+    "hair": [
+      "long",
+      "ponytail",
+      "bob"
+    ],
     "expression": "smirk",
-    "lips": ["full", "default"],
+    "lips": [
+      "full",
+      "default"
+    ],
     "colors": {
-      "primary": ["#2a1a2a", "#5a1a2a"],
-      "secondary": ["#2a1a2a"]
+      "primary": [
+        "#2a1a2a",
+        "#5a1a2a"
+      ],
+      "secondary": [
+        "#2a1a2a"
+      ]
     },
     "loadouts": [
       {
@@ -28,7 +61,10 @@
         "armor": {
           "chest": {
             "type": "leather",
-            "colors": ["#2a1a2a", "#a04040"]
+            "colors": [
+              "#2a1a2a",
+              "#a04040"
+            ]
           }
         },
         "weight": 2
@@ -37,7 +73,8 @@
         "weapon": "wand",
         "weaponStyle": "fine"
       }
-    ]
+    ],
+    "eyeStyle": "solid"
   },
   "patterns": {
     "standard": {

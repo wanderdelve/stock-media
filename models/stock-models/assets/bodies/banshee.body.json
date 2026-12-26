@@ -4,18 +4,40 @@
   "reach": 4.4,
   "look": {
     "unarmed": "claw",
-    "build": [0.1, 0.25],
-    "limbs": [0.1, 0.25],
-    "bust": [0.3, 0.5],
+    "build": [
+      0.1,
+      0.25
+    ],
+    "limbs": [
+      0.1,
+      0.25
+    ],
+    "bust": [
+      0.3,
+      0.5
+    ],
     "lower": "vortex",
     "flesh": "spirit",
-    "hair": ["long", "long", "dreadlocks"],
+    "hair": [
+      "long",
+      "long",
+      "dreadlocks"
+    ],
     "expression": "neutral",
-    "lips": ["full", "default"],
+    "lips": [
+      "full",
+      "default"
+    ],
     "colors": {
-      "primary": ["#a0b8c8", "#b0c0d0"],
-      "secondary": ["#a0b8c8"]
-    }
+      "primary": [
+        "#a0b8c8",
+        "#b0c0d0"
+      ],
+      "secondary": [
+        "#a0b8c8"
+      ]
+    },
+    "eyeStyle": "solid"
   },
   "patterns": {
     "standard": {
