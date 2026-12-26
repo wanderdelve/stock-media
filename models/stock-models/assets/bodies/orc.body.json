@@ -3,19 +3,43 @@
   "scale": 1.1,
   "reach": 4.8,
   "look": {
-    "build": [0.65, 0.9],
-    "limbs": [0.6, 0.8],
-    "shoulders": [0.7, 0.95],
-    "jaw": [0.7, 1],
-    "head": [0.45, 0.6],
+    "build": [
+      0.65,
+      0.9
+    ],
+    "limbs": [
+      0.6,
+      0.8
+    ],
+    "shoulders": [
+      0.7,
+      0.95
+    ],
+    "jaw": [
+      0.7,
+      1
+    ],
+    "head": [
+      0.45,
+      0.6
+    ],
     "ears": "pointed",
-    "nose": "broad",
-    "tusks": ["small", "large"],
-    "hair": ["mohawk", "topknot", "bald", "braids"],
-    "expression": ["frown", "neutral"],
+    "nose": "flat",
+    "tusks": "cheek",
+    "hair": "bald",
+    "expression": [
+      "frown",
+      "neutral"
+    ],
     "colors": {
-      "primary": ["#5a4a3a", "#6b3a2a"],
-      "secondary": ["#3a3430", "#4a4038"]
+      "primary": [
+        "#5a4a3a",
+        "#6b3a2a"
+      ],
+      "secondary": [
+        "#3a3430",
+        "#4a4038"
+      ]
     },
     "loadouts": [
       {
@@ -26,11 +50,19 @@
         "armor": {
           "chest": {
             "type": "plate",
-            "style": "savage"
+            "style": "savage",
+            "colors": [
+              "#4a4644",
+              "#2a2624"
+            ]
           },
           "shoulders": {
             "type": "plate",
-            "style": "savage"
+            "style": "savage",
+            "colors": [
+              "#4a4644",
+              "#2a2624"
+            ]
           }
         },
         "weight": 2
@@ -41,11 +73,19 @@
         "armor": {
           "chest": {
             "type": "leather",
-            "style": "savage"
+            "style": "savage",
+            "colors": [
+              "#3a3430",
+              "#2a2624"
+            ]
           },
           "shoulders": {
             "type": "leather",
-            "style": "savage"
+            "style": "savage",
+            "colors": [
+              "#3a3430",
+              "#2a2624"
+            ]
           }
         },
         "weight": 2
@@ -58,7 +98,11 @@
         "armor": {
           "chest": {
             "type": "chain",
-            "style": "tattered"
+            "style": "tattered",
+            "colors": [
+              "#4a4644",
+              "#2a2624"
+            ]
           }
         }
       },
@@ -68,20 +112,60 @@
         "armor": {
           "chest": {
             "type": "cloth",
-            "style": "savage"
+            "style": "savage",
+            "colors": [
+              "#3a3430",
+              "#2a2624"
+            ]
           },
           "head": {
             "type": "leather",
-            "style": "savage"
+            "style": "savage",
+            "colors": [
+              "#3a3430",
+              "#2a2624"
+            ]
           }
         }
       }
+    ],
+    "arms": [
+      0.9,
+      1
+    ],
+    "legs": [
+      0.25,
+      0.35
+    ],
+    "eyeStyle": "solid",
+    "trappings": [
+      "muscle",
+      "piercings"
     ]
   },
   "patterns": {
     "standard": {
       "areas": {
-        "skin": "skin",
+        "skin": {
+          "color": "skin",
+          "marks": [
+            {
+              "kind": "patches",
+              "style": "mottled",
+              "color": "mottle",
+              "amount": 0.55,
+              "size": 0.12
+            },
+            {
+              "kind": "stripes",
+              "style": "tattoo",
+              "color": "ink",
+              "width": 0.02,
+              "gap": 0.06,
+              "break": 0.3
+            }
+          ]
+        },
         "hair": "hair",
         "eyes": "eyes"
       }
@@ -89,75 +173,41 @@
   },
   "colorations": [
     {
-      "name": "orc 1",
+      "name": "rust",
       "pattern": "standard",
       "colors": {
-        "skin": "#5a7a3a",
-        "hair": "#1b1310",
-        "eyes": "#c02a1a"
+        "skin": "#8a4a38",
+        "mottle": "#6a3028",
+        "ink": "#1c1214",
+        "hair": "#1a1210",
+        "eyes": "#ff2a3a"
+      },
+      "range": {
+        "eyes": [
+          "#ff2a3a",
+          "#c040ff"
+        ],
+        "skin": [
+          "#9a4a34",
+          "#6e3a34"
+        ]
       }
     },
     {
-      "name": "orc 2",
+      "name": "clay",
       "pattern": "standard",
       "colors": {
-        "skin": "#6a7a40",
-        "hair": "#2a1c14",
-        "eyes": "#d0a020"
-      }
-    },
-    {
-      "name": "orc 3",
-      "pattern": "standard",
-      "colors": {
-        "skin": "#7a6a50",
-        "hair": "#3a2a1a",
-        "eyes": "#e06020"
-      }
-    },
-    {
-      "name": "orc 4",
-      "pattern": "standard",
-      "colors": {
-        "skin": "#4a6a3a",
-        "hair": "#6a6a6a",
-        "eyes": "#c02a1a"
-      }
-    },
-    {
-      "name": "orc 5",
-      "pattern": "standard",
-      "colors": {
-        "skin": "#7a5a48",
-        "hair": "#1b1310",
-        "eyes": "#d0a020"
-      }
-    },
-    {
-      "name": "orc 6",
-      "pattern": "standard",
-      "colors": {
-        "skin": "#8a6a5a",
-        "hair": "#1b1310",
-        "eyes": "#e06020"
-      }
-    },
-    {
-      "name": "orc 7",
-      "pattern": "standard",
-      "colors": {
-        "skin": "#5a5a3a",
-        "hair": "#2a1c14",
-        "eyes": "#c02a1a"
-      }
-    },
-    {
-      "name": "orc 8",
-      "pattern": "standard",
-      "colors": {
-        "skin": "#6a4a3a",
-        "hair": "#3a2a1a",
-        "eyes": "#d0a020"
+        "skin": "#7a4232",
+        "mottle": "#9a5a40",
+        "ink": "#1c1214",
+        "hair": "#1a1210",
+        "eyes": "#c040ff"
+      },
+      "range": {
+        "eyes": [
+          "#ff4020",
+          "#b030ff"
+        ]
       }
     }
   ]
