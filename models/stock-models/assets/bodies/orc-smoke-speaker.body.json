@@ -1,0 +1,143 @@
+{
+ "skeleton": "humanoid",
+ "scale": 1.12,
+ "reach": 5,
+ "look": {
+  "build": [
+   0.7,
+   0.7
+  ],
+  "limbs": [
+   0.6,
+   0.6
+  ],
+  "shoulders": [
+   0.9,
+   0.9
+  ],
+  "arms": [
+   1,
+   1
+  ],
+  "legs": [
+   0.3,
+   0.3
+  ],
+  "head": [
+   0.5,
+   0.5
+  ],
+  "jaw": [
+   0.8,
+   0.8
+  ],
+  "ears": "pointed",
+  "nose": "flat",
+  "hair": "bald",
+  "expression": [
+   "frown"
+  ],
+  "weapon": "none",
+  "offhand": "none",
+  "colors": {
+   "primary": [
+    "#3a3430"
+   ],
+   "secondary": [
+    "#2a2624"
+   ]
+  },
+  "loadouts": [
+   {
+    "armor": {
+     "legs": {
+      "type": "leather",
+      "style": "savage",
+      "colors": [
+       "#3a3430",
+       "#2a2624"
+      ]
+     }
+    },
+    "weight": 1
+   }
+  ],
+  "tusks": "cheek",
+  "eyeStyle": "solid",
+  "trappings": [
+   "bare",
+   "piercings",
+   "bones",
+   "hood",
+   "censer"
+  ]
+ },
+ "patterns": {
+  "standard": {
+   "areas": {
+    "skin": {
+     "color": "skin",
+     "marks": [
+      {
+       "kind": "patches",
+       "style": "mottled",
+       "color": "mottle",
+       "amount": 0.55,
+       "size": 0.12
+      },
+      {
+       "kind": "stripes",
+       "style": "tattoo",
+       "color": "ink",
+       "width": 0.03,
+       "gap": 0.045,
+       "break": 0.1
+      }
+     ]
+    },
+    "hair": "hair",
+    "eyes": "eyes"
+   }
+  }
+ },
+ "colorations": [
+  {
+   "name": "rust",
+   "pattern": "standard",
+   "colors": {
+    "skin": "#8a4a38",
+    "mottle": "#6a3028",
+    "ink": "#1c1214",
+    "hair": "#1a1210",
+    "eyes": "#ff2a3a"
+   },
+   "range": {
+    "eyes": [
+     "#ff2a3a",
+     "#c040ff"
+    ],
+    "skin": [
+     "#9a4a34",
+     "#6e3a34"
+    ]
+   }
+  },
+  {
+   "name": "clay",
+   "pattern": "standard",
+   "colors": {
+    "skin": "#7a4232",
+    "mottle": "#9a5a40",
+    "ink": "#1c1214",
+    "hair": "#1a1210",
+    "eyes": "#c040ff"
+   },
+   "range": {
+    "eyes": [
+     "#ff4020",
+     "#b030ff"
+    ]
+   }
+  }
+ ]
+}
