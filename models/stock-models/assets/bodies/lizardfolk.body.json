@@ -1,222 +1,245 @@
 {
-  "skeleton": "humanoid",
-  "scale": 1.08,
-  "reach": 4.7,
-  "look": {
-    "unarmed": "claw",
-    "build": [
-      0.45,
-      0.65
-    ],
-    "limbs": [
-      0.45,
-      0.6
-    ],
-    "head": [
-      0.5,
-      0.6
-    ],
-    "ears": "round",
-    "muzzle": "reptile",
-    "tail": "reptile",
-    "hair": "bald",
-    "colors": {
-      "primary": [
-        "#6b5a3a",
-        "#3a5a4a"
-      ],
-      "secondary": [
-        "#4a4038"
-      ]
+ "skeleton": "humanoid",
+ "scale": 1.08,
+ "reach": 4.7,
+ "look": {
+  "unarmed": "claw",
+  "build": [
+   0.45,
+   0.65
+  ],
+  "limbs": [
+   0.45,
+   0.6
+  ],
+  "head": [
+   0.5,
+   0.6
+  ],
+  "ears": "round",
+  "muzzle": "reptile",
+  "tail": "reptile",
+  "hair": "bald",
+  "colors": {
+   "primary": [
+    "#6b5a3a",
+    "#3a5a4a"
+   ],
+   "secondary": [
+    "#4a4038"
+   ]
+  },
+  "loadouts": [
+   {
+    "weapon": "polearm",
+    "weaponStyle": "crude",
+    "offhand": "none",
+    "weight": 2
+   },
+   {
+    "weapon": "mace",
+    "weaponStyle": "crude",
+    "offhand": "shield",
+    "offhandStyle": "crude",
+    "armor": {
+     "chest": {
+      "type": "leather",
+      "style": "tattered"
+     }
     },
-    "loadouts": [
+    "weight": 2
+   },
+   {
+    "weapon": "thrown",
+    "weaponStyle": "crude"
+   }
+  ],
+  "eyeStyle": "slit"
+ },
+ "patterns": {
+  "standard": {
+   "areas": {
+    "skin": {
+     "color": "skin",
+     "marks": [
       {
-        "weapon": "polearm",
-        "weaponStyle": "crude",
-        "offhand": "none",
-        "weight": 2
-      },
-      {
-        "weapon": "mace",
-        "weaponStyle": "crude",
-        "offhand": "shield",
-        "offhandStyle": "crude",
-        "armor": {
-          "chest": {
-            "type": "leather",
-            "style": "tattered"
-          }
-        },
-        "weight": 2
-      },
-      {
-        "weapon": "thrown",
-        "weaponStyle": "crude"
+       "kind": "spots",
+       "style": "reticulated",
+       "color": "scale",
+       "amount": 0.5,
+       "size": 0.045
       }
+     ]
+    },
+    "eyes": "eyes"
+   }
+  }
+ },
+ "colorations": [
+  {
+   "name": "lizardfolk 1",
+   "pattern": "standard",
+   "colors": {
+    "skin": "#4a7a4a",
+    "eyes": "#e0c040",
+    "scale": "#355735"
+   },
+   "range": {
+    "skin": [
+     "#648c4e",
+     "#3b6242"
     ]
+   }
   },
-  "patterns": {
-    "standard": {
-      "areas": {
-        "skin": "skin",
-        "eyes": "eyes"
-      }
-    }
+  {
+   "name": "lizardfolk 2",
+   "pattern": "standard",
+   "colors": {
+    "skin": "#3a6a5a",
+    "eyes": "#e06020",
+    "scale": "#294c40"
+   },
+   "range": {
+    "skin": [
+     "#3d787a",
+     "#2e5541"
+    ]
+   }
   },
-  "colorations": [
-    {
-      "name": "lizardfolk 1",
-      "pattern": "standard",
-      "colors": {
-        "skin": "#4a7a4a",
-        "eyes": "#e0c040"
-      },
-      "range": {
-        "skin": [
-          "#648c4e",
-          "#3b6242"
-        ]
-      }
-    },
-    {
-      "name": "lizardfolk 2",
-      "pattern": "standard",
-      "colors": {
-        "skin": "#3a6a5a",
-        "eyes": "#e06020"
-      },
-      "range": {
-        "skin": [
-          "#3d787a",
-          "#2e5541"
-        ]
-      }
-    },
-    {
-      "name": "lizardfolk 3",
-      "pattern": "standard",
-      "colors": {
-        "skin": "#6a7a3a",
-        "eyes": "#c0e040"
-      },
-      "range": {
-        "skin": [
-          "#8c833c",
-          "#4c622e"
-        ]
-      }
-    },
-    {
-      "name": "lizardfolk 4",
-      "pattern": "standard",
-      "colors": {
-        "skin": "#5a5a3a",
-        "eyes": "#e0c040"
-      },
-      "range": {
-        "skin": [
-          "#58683e",
-          "#48432e"
-        ]
-      }
-    },
-    {
-      "name": "lizardfolk 5",
-      "pattern": "standard",
-      "colors": {
-        "skin": "#3a5a6a",
-        "eyes": "#e06020"
-      },
-      "range": {
-        "skin": [
-          "#3d7a78",
-          "#2e4155"
-        ]
-      }
-    },
-    {
-      "name": "lizardfolk 6",
-      "pattern": "standard",
-      "colors": {
-        "skin": "#7a6a3a",
-        "eyes": "#c0e040"
-      },
-      "range": {
-        "skin": [
-          "#838c3c",
-          "#624c2e"
-        ]
-      }
-    },
-    {
-      "name": "lizardfolk 7",
-      "pattern": "standard",
-      "colors": {
-        "skin": "#4a4a5a",
-        "eyes": "#e0c040"
-      },
-      "range": {
-        "skin": [
-          "#505868",
-          "#3e3b48"
-        ]
-      }
-    },
-    {
-      "name": "lizardfolk 8",
-      "pattern": "standard",
-      "colors": {
-        "skin": "#2a8a3a",
-        "eyes": "#e0c040"
-      },
-      "range": {
-        "skin": [
-          "#289f67",
-          "#236e22"
-        ]
-      }
-    },
-    {
-      "name": "lizardfolk 9",
-      "pattern": "standard",
-      "colors": {
-        "skin": "#2a6a8a",
-        "eyes": "#e06020"
-      },
-      "range": {
-        "skin": [
-          "#289f9c",
-          "#22476e"
-        ]
-      }
-    },
-    {
-      "name": "lizardfolk 10",
-      "pattern": "standard",
-      "colors": {
-        "skin": "#8a3a2a",
-        "eyes": "#c0e040"
-      },
-      "range": {
-        "skin": [
-          "#9f6728",
-          "#6e2223"
-        ]
-      }
-    },
-    {
-      "name": "lizardfolk 11",
-      "pattern": "standard",
-      "colors": {
-        "skin": "#a08a2a",
-        "eyes": "#e0c040"
-      },
-      "range": {
-        "skin": [
-          "#b86927",
-          "#807f22"
-        ]
-      }
-    }
-  ]
+  {
+   "name": "lizardfolk 3",
+   "pattern": "standard",
+   "colors": {
+    "skin": "#6a7a3a",
+    "eyes": "#c0e040",
+    "scale": "#4c5729"
+   },
+   "range": {
+    "skin": [
+     "#8c833c",
+     "#4c622e"
+    ]
+   }
+  },
+  {
+   "name": "lizardfolk 4",
+   "pattern": "standard",
+   "colors": {
+    "skin": "#5a5a3a",
+    "eyes": "#e0c040",
+    "scale": "#404029"
+   },
+   "range": {
+    "skin": [
+     "#58683e",
+     "#48432e"
+    ]
+   }
+  },
+  {
+   "name": "lizardfolk 5",
+   "pattern": "standard",
+   "colors": {
+    "skin": "#3a5a6a",
+    "eyes": "#e06020",
+    "scale": "#29404c"
+   },
+   "range": {
+    "skin": [
+     "#3d7a78",
+     "#2e4155"
+    ]
+   }
+  },
+  {
+   "name": "lizardfolk 6",
+   "pattern": "standard",
+   "colors": {
+    "skin": "#7a6a3a",
+    "eyes": "#c0e040",
+    "scale": "#574c29"
+   },
+   "range": {
+    "skin": [
+     "#838c3c",
+     "#624c2e"
+    ]
+   }
+  },
+  {
+   "name": "lizardfolk 7",
+   "pattern": "standard",
+   "colors": {
+    "skin": "#4a4a5a",
+    "eyes": "#e0c040",
+    "scale": "#353540"
+   },
+   "range": {
+    "skin": [
+     "#505868",
+     "#3e3b48"
+    ]
+   }
+  },
+  {
+   "name": "lizardfolk 8",
+   "pattern": "standard",
+   "colors": {
+    "skin": "#2a8a3a",
+    "eyes": "#e0c040",
+    "scale": "#1e6329"
+   },
+   "range": {
+    "skin": [
+     "#289f67",
+     "#236e22"
+    ]
+   }
+  },
+  {
+   "name": "lizardfolk 9",
+   "pattern": "standard",
+   "colors": {
+    "skin": "#2a6a8a",
+    "eyes": "#e06020",
+    "scale": "#1e4c63"
+   },
+   "range": {
+    "skin": [
+     "#289f9c",
+     "#22476e"
+    ]
+   }
+  },
+  {
+   "name": "lizardfolk 10",
+   "pattern": "standard",
+   "colors": {
+    "skin": "#8a3a2a",
+    "eyes": "#c0e040",
+    "scale": "#63291e"
+   },
+   "range": {
+    "skin": [
+     "#9f6728",
+     "#6e2223"
+    ]
+   }
+  },
+  {
+   "name": "lizardfolk 11",
+   "pattern": "standard",
+   "colors": {
+    "skin": "#a08a2a",
+    "eyes": "#e0c040",
+    "scale": "#73631e"
+   },
+   "range": {
+    "skin": [
+     "#b86927",
+     "#807f22"
+    ]
+   }
+  }
+ ]
 }
