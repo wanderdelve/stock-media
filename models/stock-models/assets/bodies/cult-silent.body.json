@@ -1,0 +1,140 @@
+{
+ "skeleton": "humanoid",
+ "scale": 1.0,
+ "reach": 4.5,
+ "look": {
+  "build": [
+   0.3,
+   0.6
+  ],
+  "limbs": [
+   0.3,
+   0.55
+  ],
+  "shoulders": [
+   0.6,
+   0.85
+  ],
+  "head": [
+   0.4,
+   0.55
+  ],
+  "ears": "round",
+  "hair": "bald",
+  "expression": [
+   "neutral",
+   "frown"
+  ],
+  "weapon": "none",
+  "offhand": "none",
+  "unarmed": "fist",
+  "colors": {
+   "primary": [
+    "#241f1c"
+   ],
+   "secondary": [
+    "#2a2420"
+   ]
+  },
+  "trappings": [
+   "habit",
+   "cowl",
+   "sewn-mouth",
+   "palm-mouth",
+   "cut-scars",
+   "ritual-knife",
+   "no-ears"
+  ],
+  "loadouts": [
+   {
+    "weapon": "none",
+    "offhand": "none",
+    "armor": {
+     "chest": {
+      "type": "cloth",
+      "style": "plain",
+      "colors": [
+       "#4d453b",
+       "#4a3e30"
+      ]
+     }
+    }
+   }
+  ],
+  "waist": [
+   0.7,
+   0.9
+  ]
+ },
+ "patterns": {
+  "standard": {
+   "areas": {
+    "skin": "skin",
+    "hair": "hair",
+    "eyes": "eyes"
+   }
+  }
+ },
+ "colorations": [
+  {
+   "name": "pallid",
+   "pattern": "standard",
+   "colors": {
+    "skin": "#d8c4b4",
+    "hair": "#141016",
+    "eyes": "#3a2a4a"
+   },
+   "range": {
+    "skin": [
+     "#d8c4b4",
+     "#c8b0a0"
+    ]
+   }
+  },
+  {
+   "name": "sallow",
+   "pattern": "standard",
+   "colors": {
+    "skin": "#c0a080",
+    "hair": "#141016",
+    "eyes": "#3a2a4a"
+   },
+   "range": {
+    "skin": [
+     "#c0a080",
+     "#a88a6c"
+    ]
+   }
+  },
+  {
+   "name": "umber",
+   "pattern": "standard",
+   "colors": {
+    "skin": "#8c6a52",
+    "hair": "#141016",
+    "eyes": "#3a2a4a"
+   },
+   "range": {
+    "skin": [
+     "#8c6a52",
+     "#7a5a44"
+    ]
+   }
+  },
+  {
+   "name": "dusk",
+   "pattern": "standard",
+   "colors": {
+    "skin": "#5e4434",
+    "hair": "#141016",
+    "eyes": "#3a2a4a"
+   },
+   "range": {
+    "skin": [
+     "#5e4434",
+     "#4e382a"
+    ]
+   }
+  }
+ ]
+}
