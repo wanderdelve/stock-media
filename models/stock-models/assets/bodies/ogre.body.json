@@ -3,13 +3,12 @@
   "scale": 1.63,
   "reach": 6.4,
   "look": {
-    "unarmed": "claw",
     "build": [
-      0.9,
+      0.95,
       1
     ],
     "limbs": [
-      0.85,
+      0.9,
       1
     ],
     "shoulders": [
@@ -17,80 +16,58 @@
       1
     ],
     "waist": [
-      0.9,
+      0.95,
       1
     ],
     "hips": [
-      0.8,
+      0.9,
       1
     ],
     "arms": [
-      0.6,
+      0.65,
       0.75
     ],
     "legs": [
-      0.2,
-      0.3
+      0.15,
+      0.25
     ],
     "head": [
-      0.3,
-      0.4
+      0.25,
+      0.35
     ],
     "jaw": [
       0.9,
       1
     ],
     "ears": "round",
-    "nose": "broad",
-    "tusks": [
-      "small",
-      "none"
-    ],
-    "hair": [
-      "bald",
-      "bald",
-      "topknot"
-    ],
+    "nose": "bulbous",
+    "tusks": "none",
+    "hair": "bald",
     "expression": [
       "frown",
-      "grin"
+      "grin",
+      "neutral"
     ],
+    "eyeStyle": "beady",
+    "weapon": "none",
+    "offhand": "none",
+    "unarmed": "claw",
     "colors": {
       "primary": [
-        "#5a4a3a",
-        "#6b5a3a"
+        "#5a4a3a"
       ],
       "secondary": [
-        "#4a4038",
-        "#3a3430"
+        "#4a4038"
       ]
     },
-    "loadouts": [
-      {
-        "weapon": "maul",
-        "weaponStyle": "crude",
-        "armor": {
-          "legs": {
-            "type": "leather",
-            "style": "tattered"
-          }
-        },
-        "weight": 2
-      },
-      {
-        "weapon": "mace",
-        "weaponStyle": "savage",
-        "armor": {
-          "chest": {
-            "type": "leather",
-            "style": "tattered"
-          },
-          "shoulders": {
-            "type": "leather",
-            "style": "savage"
-          }
-        }
-      }
+    "trappings": [
+      "bare",
+      "loincloth",
+      "fat",
+      "gut",
+      "hide",
+      "log-club",
+      "brute-head"
     ]
   },
   "patterns": {
@@ -100,13 +77,11 @@
           "color": "skin",
           "marks": [
             {
-              "kind": "stripes",
-              "style": "tattoo",
-              "color": "ink",
-              "width": 0.02,
-              "gap": 0.1,
-              "break": 0.5,
-              "often": 0.33
+              "kind": "patches",
+              "style": "mottled",
+              "color": "blotch",
+              "amount": 0.25,
+              "size": 0.18
             }
           ]
         },
@@ -117,63 +92,67 @@
   },
   "colorations": [
     {
-      "name": "ogre 1",
+      "name": "putty",
       "pattern": "standard",
       "colors": {
-        "skin": "#a08a6a",
+        "skin": "#b8968a",
+        "blotch": "#a18479",
         "hair": "#2a1c14",
-        "eyes": "#d0a020",
-        "ink": "#1a1c2a"
+        "eyes": "#1a1410"
+      },
+      "range": {
+        "skin": [
+          "#b8968a",
+          "#a08070"
+        ]
       }
     },
     {
-      "name": "ogre 2",
+      "name": "pink",
       "pattern": "standard",
       "colors": {
-        "skin": "#8a9a6a",
-        "hair": "#4a3020",
-        "eyes": "#c04020",
-        "ink": "#1a1c2a"
-      }
-    },
-    {
-      "name": "ogre 3",
-      "pattern": "standard",
-      "colors": {
-        "skin": "#9a7a6a",
-        "hair": "#1b1310",
-        "eyes": "#d0a020",
-        "ink": "#1a1c2a"
-      }
-    },
-    {
-      "name": "ogre 4",
-      "pattern": "standard",
-      "colors": {
-        "skin": "#b0906a",
+        "skin": "#c08a82",
+        "blotch": "#a87972",
         "hair": "#2a1c14",
-        "eyes": "#c04020",
-        "ink": "#1a1c2a"
+        "eyes": "#1a1410"
+      },
+      "range": {
+        "skin": [
+          "#c08a82",
+          "#b07a72"
+        ]
       }
     },
     {
-      "name": "ogre 5",
+      "name": "slate",
       "pattern": "standard",
       "colors": {
-        "skin": "#7a8a5a",
+        "skin": "#8a8580",
+        "blotch": "#797570",
         "hair": "#2a1c14",
-        "eyes": "#d0a020",
-        "ink": "#1a1c2a"
+        "eyes": "#1a1410"
+      },
+      "range": {
+        "skin": [
+          "#8a8580",
+          "#7a7670"
+        ]
       }
     },
     {
-      "name": "ogre 6",
+      "name": "tan",
       "pattern": "standard",
       "colors": {
-        "skin": "#9a8a8a",
-        "hair": "#4a3020",
-        "eyes": "#c04020",
-        "ink": "#1a1c2a"
+        "skin": "#a8907a",
+        "blotch": "#937e6b",
+        "hair": "#2a1c14",
+        "eyes": "#1a1410"
+      },
+      "range": {
+        "skin": [
+          "#a8907a",
+          "#987e68"
+        ]
       }
     }
   ]
