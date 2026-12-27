@@ -8,6 +8,8 @@
 
 **Source:** [Universal Animation Library](https://quaternius.com/packs/universalanimationlibrary.html) by Quaternius, baked onto our humanoid skeleton. The models in `assets/models` are posed by them. CC0 doesn't require credit, so this is a courtesy.
 
+The melee clips `TwoHand_Strike`, `TwoHand_Thrust`, `TwoHand_Spin`, `TwoHand_Pommel`, `TwoHand_Slam`, `Sword_Stab`, `Sword_Spin`, `Sword_Pommel`, `Sword_Slam`, `Dual_Spin`, `Punch_Offhand`, `Punch_Spin`, `Punch_Slam`, `Kick_Front` and `Shield_Shove` are the WanderDelve authors' own, key-posed by hand, and are CC0 too.
+
 ## Creature models
 
 **Where:** `assets/models`, every creature but `humanoid`
