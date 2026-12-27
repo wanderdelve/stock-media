@@ -6,7 +6,7 @@
         "slug": "stock-audio",
         "name": "Stock audio",
         "version": "1.0",
-        "format": 1,
+        "format": "1.0",
         "dependencies": [
           {
             "slug": "stock-soundfonts",
@@ -32,7 +32,7 @@
         "slug": "stock-models",
         "name": "Stock models",
         "version": "1.0",
-        "format": 1,
+        "format": "1.0",
         "dependencies": [],
         "holds": {
           "records": [],
@@ -55,7 +55,7 @@
         "slug": "stock-soundfonts",
         "name": "Stock soundfonts",
         "version": "1.0",
-        "format": 1,
+        "format": "1.0",
         "dependencies": [],
         "holds": {
           "records": [],
@@ -482,6 +482,29 @@
       "hash": "62949dee242044a6377d2dffb37755a152324051d39a6a85a684e363b1d89a1e",
       "size": 23157042,
       "url": "https://github.com/wanderdelve/stock-media/releases/download/models/stock-models-1.18/stock-models-1.18-62949dee.zip"
+    },
+    {
+      "manifest": {
+        "slug": "stock-models",
+        "name": "Stock models",
+        "version": "1.19",
+        "format": "1.10",
+        "dependencies": [],
+        "holds": {
+          "records": [],
+          "lands": [],
+          "assets": [
+            "bodies",
+            "clips",
+            "models",
+            "sizes",
+            "weapons"
+          ]
+        }
+      },
+      "hash": "41c94b77bf3b7e6119c9af1403557c69a77ea2f2b34893b08e3560573bccf2c1",
+      "size": 23193254,
+      "url": "https://github.com/wanderdelve/stock-media/releases/download/models/stock-models-1.19/stock-models-1.19-41c94b77.zip"
     }
   ]
 }
