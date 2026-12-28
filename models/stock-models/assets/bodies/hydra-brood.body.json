@@ -1,0 +1,83 @@
+{
+ "skeleton": "dragon",
+ "scale": 0.55,
+ "reach": 3,
+ "shape": {
+  "H": 2.6,
+  "L": 4.2,
+  "w": 0.95,
+  "legs": 4,
+  "tilt": 0,
+  "neck": 1.0,
+  "tail": 0.9,
+  "head": 0.95,
+  "horns": "none",
+  "tip": "",
+  "heads": 3,
+  "breath": false,
+  "neckGirth": 0.55
+ },
+ "look": {
+  "build": [
+   0.6,
+   0.9
+  ],
+  "limbs": [
+   0.6,
+   0.9
+  ],
+  "head": [
+   0.5,
+   0.7
+  ]
+ },
+ "colorations": [
+  {
+   "name": "marsh",
+   "pattern": "standard",
+   "weight": 2,
+   "colors": {
+    "scales": "#3a5a3a",
+    "belly": "#a0a070",
+    "horns": "#2a3a2a",
+    "eyes": "#e0c020"
+   }
+  },
+  {
+   "name": "teal",
+   "pattern": "standard",
+   "colors": {
+    "scales": "#2a4a4a",
+    "belly": "#8a9a70",
+    "horns": "#3a2a3a",
+    "eyes": "#d04010"
+   }
+  },
+  {
+   "name": "violet",
+   "pattern": "standard",
+   "colors": {
+    "scales": "#4a3a5a",
+    "belly": "#a0a070",
+    "horns": "#2a3a2a",
+    "eyes": "#e0c020"
+   }
+  }
+ ],
+ "patterns": {
+  "standard": {
+   "colors": {
+    "dark": "#141212",
+    "teeth": "#ebe6d1"
+   },
+   "areas": {
+    "scales": "scales",
+    "belly": "belly",
+    "horns": "horns",
+    "eyes": "eyes",
+    "dark": "dark",
+    "teeth": "teeth"
+   }
+  }
+ }
+}

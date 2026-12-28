@@ -58,6 +58,7 @@
  "horse": {"height":7.4,"reach":5.2},
  "housecat": {"height":1.36,"reach":1.05},
  "hydra": {"height":8,"reach":6},
+ "hydra-brood": {"height":3.6,"reach":3},
  "hyena": {"height":4.55,"reach":3.37},
  "imp": {"height":4.32,"reach":3.3},
  "jelly": {"height":4.68,"reach":3.46},
