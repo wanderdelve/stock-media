@@ -51,6 +51,7 @@
   },
   "weapon": "mace",
   "offhand": "none",
+  "hands": "bare",
   "trappings": [
    "gut",
    "brawn"

@@ -49,6 +49,7 @@
     },
     "weapon": "axe",
     "offhand": "shield",
+    "hands": "bare",
     "trappings": [
       "charms"
     ],

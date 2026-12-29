@@ -51,6 +51,7 @@
   },
   "weapon": "none",
   "offhand": "none",
+  "hands": "bare",
   "trappings": [
    "gearpack",
    "toolbelt",
