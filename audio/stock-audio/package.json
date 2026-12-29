@@ -1,7 +1,7 @@
 {
   "slug": "stock-audio",
   "name": "Stock audio",
-  "version": "1.1",
+  "version": "1.2",
   "format": "2.0",
   "dependencies": [
     {
