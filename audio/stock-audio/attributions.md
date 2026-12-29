@@ -16,6 +16,14 @@
 
 **Source:** [Footsteps wearing sneakers walking on sand](https://freesound.org/s/705747/) by felix.blume, on Freesound
 
+## Splashes
+
+**Where:** `assets/sounds/splash-*.mp3`, filtered to 200 Hz to 4 kHz, cut into single steps and evened out to the footsteps' loudness
+
+**License:** [CC0](https://creativecommons.org/publicdomain/zero/1.0/)
+
+**Source:** [Footsteps Water 01](https://freesound.org/s/265582/) by aglinder, on Freesound
+
 ## Level-up chime
 
 **Where:** `assets/sounds/level-up-1.*.mp3`, trimmed, filtered above 200 Hz and evened out in loudness
