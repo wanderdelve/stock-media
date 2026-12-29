@@ -596,6 +596,32 @@
       "hash": "e45acaef98a1f5508bf03f01da7d076b5e169de226ba7f371be3e93aceea2685",
       "size": 7561506,
       "url": "https://github.com/wanderdelve/stock-media/releases/download/audio/stock-audio-1.1/stock-audio-1.1-e45acaef.zip"
+    },
+    {
+      "manifest": {
+        "slug": "stock-audio",
+        "name": "Stock audio",
+        "version": "1.2",
+        "format": "2.6",
+        "dependencies": [
+          {
+            "slug": "stock-soundfonts",
+            "version": "1.0"
+          }
+        ],
+        "holds": {
+          "records": [],
+          "lands": [],
+          "assets": [
+            "bosses",
+            "scores",
+            "sounds"
+          ]
+        }
+      },
+      "hash": "cc779c7b9b87f1849ee554079ffe26290bdbe47089086bc739a2a15cb20cd172",
+      "size": 7575417,
+      "url": "https://github.com/wanderdelve/stock-media/releases/download/audio/stock-audio-1.2/stock-audio-1.2-cc779c7b.zip"
     }
   ]
 }
