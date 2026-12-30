@@ -41,8 +41,7 @@
    "habit",
    "cowl",
    "finger-hand",
-   "eye-sigil",
-   "face-seams"
+   "eye-sigil"
   ],
   "loadouts": [
    {
@@ -68,7 +67,17 @@
  "patterns": {
   "standard": {
    "areas": {
-    "skin": "skin",
+    "skin": {
+     "color": "skin",
+     "marks": [
+      {
+       "kind": "seams",
+       "color": "thread",
+       "width": 0.012,
+       "gap": 0.088
+      }
+     ]
+    },
     "hair": "hair",
     "eyes": "eyes"
    }
@@ -81,7 +90,8 @@
    "colors": {
     "skin": "#d8c4b4",
     "hair": "#141016",
-    "eyes": "#3a2a4a"
+    "eyes": "#3a2a4a",
+    "thread": "#6b0d0d"
    },
    "range": {
     "skin": [
@@ -96,7 +106,8 @@
    "colors": {
     "skin": "#c0a080",
     "hair": "#141016",
-    "eyes": "#3a2a4a"
+    "eyes": "#3a2a4a",
+    "thread": "#6b0d0d"
    },
    "range": {
     "skin": [
@@ -111,7 +122,8 @@
    "colors": {
     "skin": "#8c6a52",
     "hair": "#141016",
-    "eyes": "#3a2a4a"
+    "eyes": "#3a2a4a",
+    "thread": "#6b0d0d"
    },
    "range": {
     "skin": [
@@ -126,7 +138,8 @@
    "colors": {
     "skin": "#5e4434",
     "hair": "#141016",
-    "eyes": "#3a2a4a"
+    "eyes": "#3a2a4a",
+    "thread": "#6b0d0d"
    },
    "range": {
     "skin": [

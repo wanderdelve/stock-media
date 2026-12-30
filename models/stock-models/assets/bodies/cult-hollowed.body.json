@@ -43,7 +43,6 @@
    "wrong-arm",
    "stilt-leg",
    "cut-scars",
-   "face-cracks",
    "no-ears",
    "no-nose"
   ],
@@ -71,7 +70,18 @@
  "patterns": {
   "standard": {
    "areas": {
-    "skin": "skin",
+    "skin": {
+     "color": "skin",
+     "marks": [
+      {
+       "kind": "cracks",
+       "color": "glow",
+       "width": 0.006,
+       "gap": 0.054,
+       "break": 0.3
+      }
+     ]
+    },
     "hair": "hair",
     "eyes": "eyes"
    }
@@ -84,7 +94,8 @@
    "colors": {
     "skin": "#d8c4b4",
     "hair": "#141016",
-    "eyes": "#3a2a4a"
+    "eyes": "#3a2a4a",
+    "glow": "#c81a14"
    },
    "range": {
     "skin": [
@@ -99,7 +110,8 @@
    "colors": {
     "skin": "#c0a080",
     "hair": "#141016",
-    "eyes": "#3a2a4a"
+    "eyes": "#3a2a4a",
+    "glow": "#c81a14"
    },
    "range": {
     "skin": [
@@ -114,7 +126,8 @@
    "colors": {
     "skin": "#8c6a52",
     "hair": "#141016",
-    "eyes": "#3a2a4a"
+    "eyes": "#3a2a4a",
+    "glow": "#c81a14"
    },
    "range": {
     "skin": [
@@ -129,7 +142,8 @@
    "colors": {
     "skin": "#5e4434",
     "hair": "#141016",
-    "eyes": "#3a2a4a"
+    "eyes": "#3a2a4a",
+    "glow": "#c81a14"
    },
    "range": {
     "skin": [
