@@ -3,10 +3,11 @@
   "scale": 3,
   "reach": 10.5,
   "look": {
+    "eyeStyle": "glare",
     "build": [0.6, 0.85],
     "limbs": [0.6, 0.8],
     "shoulders": [0.7, 0.9],
-    "head": [0.35, 0.45],
+    "head": [-0.293, -0.209],
     "jaw": [0.6, 0.9],
     "hair": ["long", "braids", "bald"],
     "beard": ["full", "long", "none"],

@@ -3,6 +3,9 @@
   "scale": 0.88,
   "reach": 4,
   "look": {
+    "head": -0.167,
+    "bodyType": "female",
+    "eyeStyle": "glare",
     "unarmed": "claw",
     "build": [0.15, 0.3],
     "limbs": [0.15, 0.3],

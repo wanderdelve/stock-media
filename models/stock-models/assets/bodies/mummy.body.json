@@ -3,6 +3,8 @@
   "scale": 1.02,
   "reach": 4.6,
   "look": {
+    "head": -0.167,
+    "eyeStyle": "glare",
     "unarmed": "claw",
     "gait": "shamble",
     "flesh": "wrapped",

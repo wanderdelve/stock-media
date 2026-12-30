@@ -3,10 +3,11 @@
   "scale": 1.08,
   "reach": 4.7,
   "look": {
+    "eyeStyle": "glare",
     "unarmed": "claw",
     "build": [0.6, 0.85],
     "limbs": [0.6, 0.8],
-    "head": [0.45, 0.55],
+    "head": [-0.209, -0.125],
     "ears": "pointed",
     "horns": ["swept", "ram"],
     "wings": "bat",

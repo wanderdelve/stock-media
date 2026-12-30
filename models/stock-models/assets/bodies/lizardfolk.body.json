@@ -12,10 +12,7 @@
    0.45,
    0.6
   ],
-  "head": [
-   0.5,
-   0.6
-  ],
+  "head": [-0.167, -0.083],
   "ears": "round",
   "muzzle": "reptile",
   "tail": "reptile",

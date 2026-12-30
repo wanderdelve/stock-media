@@ -3,6 +3,8 @@
  "scale": 1.0,
  "reach": 4.4,
  "look": {
+  "head": -0.167,
+  "eyeStyle": "glare",
   "build": [
    0.15,
    0.35

@@ -3,6 +3,8 @@
   "scale": 1.4,
   "reach": 5.7,
   "look": {
+    "head": -0.167,
+    "eyeStyle": "glare",
     "build": [0.45, 0.7],
     "limbs": [0.45, 0.65],
     "shoulders": [0.55, 0.8],

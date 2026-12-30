@@ -3,6 +3,7 @@
  "scale": 1.0,
  "reach": 4.5,
  "look": {
+  "eyeStyle": "glare",
   "build": [
    0.3,
    0.6
@@ -15,10 +16,7 @@
    0.6,
    0.85
   ],
-  "head": [
-   0.4,
-   0.55
-  ],
+  "head": [-0.251, -0.125],
   "ears": "round",
   "hair": "bald",
   "expression": [

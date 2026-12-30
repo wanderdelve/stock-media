@@ -3,10 +3,11 @@
   "scale": 0.85,
   "reach": 3.8,
   "look": {
+    "eyeStyle": "glare",
     "build": [0.3, 0.5],
     "limbs": [0.25, 0.45],
     "legs": [0.3, 0.4],
-    "head": [0.55, 0.65],
+    "head": [-0.125, -0.041],
     "flesh": "fungal",
     "hair": "cap",
     "expression": ["neutral", "smile", "frown"],

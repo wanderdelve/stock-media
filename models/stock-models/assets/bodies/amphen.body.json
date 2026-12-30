@@ -3,6 +3,7 @@
   "scale": 0.9,
   "reach": 4.1,
   "look": {
+    "eyeStyle": "glare",
     "build": [
       0.4,
       0.65
@@ -19,10 +20,7 @@
       0.65,
       0.8
     ],
-    "head": [
-      0.6,
-      0.7
-    ],
+    "head": [-0.083, 0.001],
     "muzzle": "frog",
     "hair": "bald",
     "unarmed": "claw",

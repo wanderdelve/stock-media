@@ -3,6 +3,8 @@
   "scale": 0.98,
   "reach": 4.4,
   "look": {
+    "head": -0.167,
+    "bodyType": "female",
     "unarmed": "claw",
     "build": [
       0.1,

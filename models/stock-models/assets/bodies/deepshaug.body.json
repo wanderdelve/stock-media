@@ -3,6 +3,7 @@
   "scale": 1.42,
   "reach": 5.8,
   "look": {
+    "eyeStyle": "glare",
     "unarmed": "claw",
     "build": [
       0.6,
@@ -20,10 +21,7 @@
       0.75,
       0.85
     ],
-    "head": [
-      0.3,
-      0.4
-    ],
+    "head": [-0.335, -0.251],
     "lower": "vortex",
     "flesh": "shadow",
     "hair": "bald",

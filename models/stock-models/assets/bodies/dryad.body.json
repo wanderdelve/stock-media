@@ -3,6 +3,9 @@
   "scale": 1.22,
   "reach": 5.2,
   "look": {
+    "head": -0.167,
+    "bodyType": "female",
+    "eyeStyle": "glare",
     "build": [0.15, 0.3],
     "limbs": [0.15, 0.3],
     "shoulders": [0.3, 0.45],
