@@ -2,7 +2,7 @@
   "slug": "stock-audio",
   "name": "Stock audio",
   "version": "1.2",
-  "format": "2.0",
+  "format": "3.1",
   "dependencies": [
     {
       "slug": "stock-soundfonts",
