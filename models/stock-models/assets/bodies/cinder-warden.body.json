@@ -1,0 +1,149 @@
+{
+ "skeleton": "humanoid",
+ "scale": 1.0,
+ "reach": 4.5,
+ "look": {
+  "eyeStyle": "glare",
+  "build": [
+   0.5,
+   0.8
+  ],
+  "limbs": [
+   0.3,
+   0.55
+  ],
+  "shoulders": [
+   0.75,
+   1.0
+  ],
+  "head": [
+   -0.251,
+   -0.125
+  ],
+  "ears": "round",
+  "hair": "bald",
+  "expression": [
+   "neutral",
+   "frown"
+  ],
+  "weapon": "none",
+  "offhand": "none",
+  "unarmed": "fist",
+  "colors": {
+   "primary": [
+    "#171414"
+   ],
+   "secondary": [
+    "#6b1008"
+   ]
+  },
+  "hands": "bare",
+  "trappings": [
+   "flame-mask",
+   "ember-hood",
+   "flame-sigil",
+   "brass-bracers",
+   "ember-sash",
+   "censer-flail"
+  ],
+  "loadouts": [
+   {
+    "weapon": "none",
+    "offhand": "none",
+    "armor": {
+     "chest": {
+      "type": "plate",
+      "style": "plain",
+      "colors": [
+       "#2a2624",
+       "#b08a3a"
+      ]
+     },
+     "legs": {
+      "type": "leather",
+      "style": "plain",
+      "colors": [
+       "#221c1a",
+       "#6b1008"
+      ]
+     }
+    }
+   }
+  ],
+  "waist": [
+   0.7,
+   0.9
+  ]
+ },
+ "patterns": {
+  "standard": {
+   "areas": {
+    "skin": "skin",
+    "hair": "hair",
+    "eyes": "eyes"
+   }
+  }
+ },
+ "colorations": [
+  {
+   "name": "sand",
+   "pattern": "standard",
+   "colors": {
+    "skin": "#c49a72",
+    "hair": "#141010",
+    "eyes": "#ff8a20"
+   },
+   "range": {
+    "skin": [
+     "#c49a72",
+     "#b08660"
+    ]
+   }
+  },
+  {
+   "name": "bronze",
+   "pattern": "standard",
+   "colors": {
+    "skin": "#a8784e",
+    "hair": "#141010",
+    "eyes": "#ff8a20"
+   },
+   "range": {
+    "skin": [
+     "#a8784e",
+     "#946a44"
+    ]
+   }
+  },
+  {
+   "name": "umber",
+   "pattern": "standard",
+   "colors": {
+    "skin": "#8c6a52",
+    "hair": "#141010",
+    "eyes": "#ff8a20"
+   },
+   "range": {
+    "skin": [
+     "#8c6a52",
+     "#7a5a44"
+    ]
+   }
+  },
+  {
+   "name": "dusk",
+   "pattern": "standard",
+   "colors": {
+    "skin": "#5e4434",
+    "hair": "#141010",
+    "eyes": "#ff8a20"
+   },
+   "range": {
+    "skin": [
+     "#5e4434",
+     "#4e382a"
+    ]
+   }
+  }
+ ]
+}
