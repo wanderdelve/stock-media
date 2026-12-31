@@ -3,6 +3,7 @@
   "scale": 1.167,
   "reach": 5.2,
   "look": {
+    "people": "goblin",
     "eyeStyle": "glare",
     "build": [
       0.75,

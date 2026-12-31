@@ -3,6 +3,7 @@
  "scale": 1.25,
  "reach": 5.1,
  "look": {
+  "people": "troll",
   "eyeStyle": "glare",
   "build": [
    0.15,

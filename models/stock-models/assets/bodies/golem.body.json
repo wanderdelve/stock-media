@@ -3,6 +3,7 @@
   "scale": 1.83,
   "reach": 7,
   "look": {
+    "people": "beastfolk",
     "build": [
       0.95,
       1

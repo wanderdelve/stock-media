@@ -3,6 +3,7 @@
   "scale": 1.42,
   "reach": 5.8,
   "look": {
+    "people": "undead",
     "eyeStyle": "glare",
     "unarmed": "claw",
     "build": [

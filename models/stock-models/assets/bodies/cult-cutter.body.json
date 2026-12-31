@@ -3,6 +3,7 @@
  "scale": 1.05,
  "reach": 4.5,
  "look": {
+  "people": "cult",
   "eyeStyle": "glare",
   "build": [
    0.6,

@@ -3,6 +3,7 @@
  "scale": 1.33,
  "reach": 5,
  "look": {
+  "people": "orc",
   "build": [
    1,
    1

@@ -3,6 +3,7 @@
   "scale": 1.22,
   "reach": 5.2,
   "look": {
+    "people": "beastfolk",
     "head": -0.167,
     "bodyType": "female",
     "eyeStyle": "glare",

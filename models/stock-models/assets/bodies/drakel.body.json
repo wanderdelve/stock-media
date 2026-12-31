@@ -3,6 +3,7 @@
  "scale": 1.18,
  "reach": 5,
  "look": {
+  "people": "beastfolk",
   "unarmed": "claw",
   "build": [
    0.55,

@@ -3,6 +3,7 @@
  "scale": 2.33,
  "reach": 9.1,
  "look": {
+  "people": "ogre",
   "build": [
    0.95,
    1
