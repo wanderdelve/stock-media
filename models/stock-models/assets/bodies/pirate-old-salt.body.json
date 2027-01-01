@@ -1,0 +1,229 @@
+{
+ "skeleton": "humanoid",
+ "scale": 1.0,
+ "reach": 4.5,
+ "look": {
+  "people": "outlaw",
+  "eyeStyle": "glare",
+  "hair": [
+   "bald",
+   "receding",
+   "long"
+  ],
+  "beard": [
+   "full",
+   "long"
+  ],
+  "expression": [
+   "frown"
+  ],
+  "lips": [
+   "thin",
+   "default"
+  ],
+  "jewelry": [
+   "earrings"
+  ],
+  "build": [
+   0.25,
+   0.45
+  ],
+  "fat": [
+   0.1,
+   0.3
+  ],
+  "limbs": [
+   0.2,
+   0.35
+  ],
+  "face": [
+   "eyepatch"
+  ],
+  "colors": {
+   "primary": [
+    "#d8d0bc",
+    "#b8b0a0",
+    "#c8bca0",
+    "#8a2a22",
+    "#3a4a5e"
+   ],
+   "secondary": [
+    "#2e3e5a",
+    "#3a4a5e",
+    "#2a3240",
+    "#4a4a42"
+   ],
+   "paint": [
+    "#8a2a22"
+   ]
+  },
+  "loadouts": [
+   {
+    "weapon": "mace",
+    "weaponStyle": "crude",
+    "trappings": [
+     "knit-cap",
+     "peg-leg",
+     "crutch",
+     "parrot"
+    ]
+   },
+   {
+    "weapon": "mace",
+    "weaponStyle": "crude",
+    "trappings": [
+     "knit-cap",
+     "hook-hand",
+     "parrot",
+     "bottle"
+    ]
+   }
+  ]
+ },
+ "patterns": {
+  "standard": {
+   "areas": {
+    "skin": "skin",
+    "hair": "hair",
+    "eyes": "eyes"
+   }
+  }
+ },
+ "colorations": [
+  {
+   "name": "tone0",
+   "pattern": "standard",
+   "colors": {
+    "skin": "#f3d6bd",
+    "hair": "#8a8a86",
+    "eyes": "#3a2418"
+   },
+   "range": {
+    "skin": [
+     "#f3d6bd",
+     "#f3d6bd"
+    ]
+   }
+  },
+  {
+   "name": "tone1",
+   "pattern": "standard",
+   "colors": {
+    "skin": "#e8c2a0",
+    "hair": "#a8a8a2",
+    "eyes": "#3a2418"
+   },
+   "range": {
+    "skin": [
+     "#e8c2a0",
+     "#e8c2a0"
+    ]
+   }
+  },
+  {
+   "name": "tone2",
+   "pattern": "standard",
+   "colors": {
+    "skin": "#e0b48c",
+    "hair": "#c8c6c0",
+    "eyes": "#3a2418"
+   },
+   "range": {
+    "skin": [
+     "#e0b48c",
+     "#e0b48c"
+    ]
+   }
+  },
+  {
+   "name": "tone3",
+   "pattern": "standard",
+   "colors": {
+    "skin": "#d1a077",
+    "hair": "#6b6b6b",
+    "eyes": "#3a2418"
+   },
+   "range": {
+    "skin": [
+     "#d1a077",
+     "#d1a077"
+    ]
+   }
+  },
+  {
+   "name": "tone4",
+   "pattern": "standard",
+   "colors": {
+    "skin": "#be8558",
+    "hair": "#8a8a86",
+    "eyes": "#3a2418"
+   },
+   "range": {
+    "skin": [
+     "#be8558",
+     "#be8558"
+    ]
+   }
+  },
+  {
+   "name": "tone5",
+   "pattern": "standard",
+   "colors": {
+    "skin": "#a56d48",
+    "hair": "#a8a8a2",
+    "eyes": "#3a2418"
+   },
+   "range": {
+    "skin": [
+     "#a56d48",
+     "#a56d48"
+    ]
+   }
+  },
+  {
+   "name": "tone6",
+   "pattern": "standard",
+   "colors": {
+    "skin": "#8d5a3a",
+    "hair": "#c8c6c0",
+    "eyes": "#3a2418"
+   },
+   "range": {
+    "skin": [
+     "#8d5a3a",
+     "#8d5a3a"
+    ]
+   }
+  },
+  {
+   "name": "tone7",
+   "pattern": "standard",
+   "colors": {
+    "skin": "#6b4029",
+    "hair": "#6b6b6b",
+    "eyes": "#3a2418"
+   },
+   "range": {
+    "skin": [
+     "#6b4029",
+     "#6b4029"
+    ]
+   }
+  },
+  {
+   "name": "tone8",
+   "pattern": "standard",
+   "colors": {
+    "skin": "#4f2f1f",
+    "hair": "#8a8a86",
+    "eyes": "#3a2418"
+   },
+   "range": {
+    "skin": [
+     "#4f2f1f",
+     "#4f2f1f"
+    ]
+   }
+  }
+ ]
+}
