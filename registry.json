@@ -736,6 +736,29 @@
       "hash": "504e55c6f23efdc0396354adab8962ef2e3a930bcaa0724751b1b48ae7190475",
       "size": 31825178,
       "url": "https://github.com/wanderdelve/stock-media/releases/download/models/stock-models-1.24/stock-models-1.24-504e55c6.zip"
+    },
+    {
+      "manifest": {
+        "slug": "stock-models",
+        "name": "Stock models",
+        "version": "1.25",
+        "format": "3.11",
+        "dependencies": [],
+        "holds": {
+          "records": [],
+          "lands": [],
+          "assets": [
+            "bodies",
+            "clips",
+            "models",
+            "sizes",
+            "weapons"
+          ]
+        }
+      },
+      "hash": "6be52b0324b877fcb044083eacfb5a70601266cffcb779b6db746ab6d82d3d8b",
+      "size": 34265508,
+      "url": "https://github.com/wanderdelve/stock-media/releases/download/models/stock-models-1.25/stock-models-1.25-6be52b03.zip"
     }
   ]
 }
